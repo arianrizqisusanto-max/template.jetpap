@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jetpap Templates — Free Editable Templates, Zero Signup</title>
+    <meta name="description" content="Free, modern, instantly editable templates for resumes, invoices, planners, invitations, and everyday work. 100% browser-based, no signup, no watermarks.">
+    <link rel="canonical" href="https://template.jetpap.com/">
+    <meta property="og:title" content="Jetpap Templates — Free Editable Templates">
+    <meta property="og:description" content="Beautiful free templates you can customize right in your browser and export cleanly — zero signup, zero watermarks.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-violet: #7c3aed;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.08), transparent 36%),
+                radial-gradient(circle at 88% 12%, rgba(124, 58, 237, 0.08), transparent 38%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            text-decoration: none;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-size: 1.35rem;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--brand-blue);
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 0.2rem 0.55rem;
+            border-radius: 999px;
+        }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--ink);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .nav-btn:hover {
+            border-color: rgba(37, 99, 235, 0.35);
+            color: var(--brand-blue);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+        }
+        main {
+            flex: 1;
+            max-width: 1160px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 3.5rem 1.5rem 4rem;
+        }
+        .hero {
+            text-align: center;
+            max-width: 780px;
+            margin: 0 auto 3.25rem;
+        }
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            color: var(--brand-blue);
+            font-size: 0.78rem;
+            font-weight: 700;
+            margin-bottom: 1.15rem;
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.08);
+        }
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10b981;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+        }
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2.15rem, 5vw, 3.35rem);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 1rem;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-blue) 52%, var(--brand-violet) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            color: var(--muted);
+            font-size: 1.06rem;
+            line-height: 1.65;
+            max-width: 620px;
+            margin: 0 auto 1.6rem;
+        }
+        .trust-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.65rem;
+        }
+        .trust-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.42rem 0.85rem;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #334155;
+        }
+        .section-heading {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+            flex-wrap: wrap;
+        }
+        .section-heading h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        .section-heading span {
+            font-size: 0.82rem;
+            color: var(--muted);
+            font-weight: 600;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.25rem;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 1.45rem;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 34px rgba(15, 23, 42, 0.08);
+            border-color: rgba(37, 99, 235, 0.24);
+        }
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+        }
+        .soon-tag {
+            font-size: 0.68rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 0.22rem 0.55rem;
+            border-radius: 6px;
+            background: #f1f5f9;
+            color: #475569;
+        }
+        .card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.08rem;
+            font-weight: 800;
+        }
+        .card p {
+            font-size: 0.88rem;
+            color: var(--muted);
+            line-height: 1.55;
+        }
+        .cta-box {
+            margin-top: 2.75rem;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #4f46e5 100%);
+            color: #ffffff;
+            border-radius: 22px;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            box-shadow: 0 16px 36px rgba(15, 23, 42, 0.16);
+        }
+        .cta-box h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 800;
+            margin-bottom: 0.35rem;
+        }
+        .cta-box p {
+            font-size: 0.92rem;
+            color: rgba(255, 255, 255, 0.82);
+            max-width: 560px;
+            line-height: 1.55;
+        }
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.78rem 1.3rem;
+            border-radius: 12px;
+            background: #ffffff;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+        }
+        footer {
+            border-top: 1px solid var(--border);
+            background: #ffffff;
+            text-align: center;
+            padding: 1.25rem 1.5rem;
+            color: var(--muted);
+            font-size: 0.84rem;
+        }
+        footer a {
+            color: var(--brand-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="/" class="brand">
+                <span>JET<span class="brand-orange">PAP</span></span>
+                <span class="brand-pill">Templates</span>
+            </a>
+            <a href="https://jetpap.com" class="nav-btn">
+                <i class="fa-solid fa-arrow-left"></i> Back to Jetpap Tools
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                template.jetpap.com &bull; Curated Library In Progress
+            </div>
+            <h1>Free, Ready-to-Use <span class="gradient-text">Templates</span> Built for Instant Results</h1>
+            <p>
+                We are crafting a brand-new standalone template hub by Jetpap — clean, visual, effortless to customize directly in your browser, with zero sign-up and zero watermarks.
+            </p>
+            <div class="trust-row">
+                <span class="trust-chip"><i class="fa-solid fa-gift" style="color:#ee4d2d;"></i> 100% Free Forever</span>
+                <span class="trust-chip"><i class="fa-solid fa-user-slash" style="color:#2563eb;"></i> Zero Sign-Up</span>
+                <span class="trust-chip"><i class="fa-solid fa-shield-halved" style="color:#10b981;"></i> Client-Side Private</span>
+                <span class="trust-chip"><i class="fa-solid fa-wand-magic-sparkles" style="color:#7c3aed;"></i> Instant Export</span>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-heading">
+                <h2>Upcoming Template Collections</h2>
+                <span>Handcrafted for speed &amp; visual polish</span>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <div class="card-top">
+                        <div class="card-icon" style="background:rgba(37,99,235,0.1); color:#2563eb;">
+                            <i class="fa-solid fa-file-invoice"></i>
+                        </div>
+                        <span class="soon-tag">Coming Soon</span>
+                    </div>
+                    <h3>Career &amp; Resume Kits</h3>
+                    <p>Modern ATS-friendly CVs, matching cover letters, and one-page portfolio templates designed to stand out.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <div class="card-icon" style="background:rgba(16,185,129,0.1); color:#059669;">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <span class="soon-tag">Coming Soon</span>
+                    </div>
+                    <h3>Business &amp; Freelance Docs</h3>
+                    <p>Crisp invoices, quotations, receipts, and simple client proposals ready to brand and export in seconds.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <div class="card-icon" style="background:rgba(124,58,237,0.1); color:#7c3aed;">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <span class="soon-tag">Coming Soon</span>
+                    </div>
+                    <h3>Planners &amp; Printables</h3>
+                    <p>Aesthetic daily schedules, weekly planners, habit trackers, and budget sheets ready for print or tablet.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <div class="card-icon" style="background:rgba(238,77,45,0.1); color:#ee4d2d;">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <span class="soon-tag">Coming Soon</span>
+                    </div>
+                    <h3>Invitations &amp; Event Cards</h3>
+                    <p>Instant customizable cards for weddings, birthdays, corporate events, and social announcements.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-box">
+            <div>
+                <h3>Need PDF &amp; Document Tools Right Now?</h3>
+                <p>While our standalone template gallery is being crafted, explore 30+ free privacy-first tools on Jetpap.com.</p>
+            </div>
+            <a href="https://jetpap.com" class="cta-btn">
+                Open Jetpap.com <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; Standalone Template Hub at <strong>template.jetpap.com</strong></p>
+    </footer>
+</body>
+</html>
