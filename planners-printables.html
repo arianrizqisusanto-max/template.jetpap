@@ -1,0 +1,2237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planners &amp; Printables — Free Editable Templates | Jetpap</title>
+    <meta name="description" content="9 free, printable A4 daily planners, weekly spreads, 31-day habit trackers, 90-day goal sheets, and auto-calculating monthly budgets. Click to edit or check boxes live and export clean PDF or PNG.">
+    <link rel="canonical" href="https://template.jetpap.com/planners-printables">
+    <meta property="og:title" content="Planners & Printables — Free Editable Templates | Jetpap">
+    <meta property="og:description" content="Click any planner, customize tasks, tick habit cells, auto-calculate budgets, and export crisp A4 PDF or PNG — zero signup, no watermarks.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/planners-printables">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-violet: #7c3aed;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(124, 58, 237, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(37, 99, 235, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Slim Navbar matching template.jetpap.com */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0.28rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-size: 1.3rem;
+            line-height: 1;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 800;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--brand-blue);
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 0.14rem 0.45rem;
+            border-radius: 6px;
+        }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #334155;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            padding: 0.26rem 0.72rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--ink);
+            font-size: 0.8rem;
+            font-weight: 700;
+            line-height: 1.1;
+            text-decoration: none;
+            transition: all 0.18s ease;
+        }
+        .nav-btn:hover {
+            border-color: rgba(124, 58, 237, 0.38);
+            color: var(--brand-violet);
+            transform: translateY(-1px);
+        }
+        .nav-btn.primary {
+            background: #f5f3ff;
+            border-color: #ddd6fe;
+            color: #6d28d9;
+        }
+
+        /* Compact Header + Filter Bar */
+        .page-bar {
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1rem 1.5rem 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .page-bar-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+        .page-bar h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            line-height: 1.15;
+        }
+        .page-bar-hint {
+            font-size: 0.82rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.38rem;
+        }
+        .filter-pill {
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: #475569;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.36rem 0.78rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .filter-pill:hover {
+            border-color: #c4b5fd;
+            color: var(--brand-violet);
+        }
+        .filter-pill.active {
+            background: #0f172a;
+            border-color: #0f172a;
+            color: #ffffff;
+        }
+        .filter-count {
+            font-size: 0.68rem;
+            opacity: 0.78;
+        }
+
+        /* Visual Template Gallery Grid */
+        main {
+            flex: 1;
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0.25rem 1.5rem 2.5rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+        @media (max-width: 980px) {
+            .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 620px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .nav-sep, .nav-crumb { display: none; }
+        }
+
+        .tpl-showcase-card {
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+            cursor: pointer;
+        }
+        .tpl-showcase-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+            border-color: rgba(124, 58, 237, 0.38);
+        }
+
+        /* Scaled Live A4 Thumbnail Stage */
+        .thumb-stage {
+            position: relative;
+            height: 292px;
+            background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            padding-top: 14px;
+        }
+        .thumb-paper-scaler {
+            width: 794px;
+            height: 1123px;
+            transform: scale(0.325);
+            transform-origin: top center;
+            pointer-events: none;
+            user-select: none;
+            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22);
+            border-radius: 4px;
+            overflow: hidden;
+            background: #ffffff;
+            flex-shrink: 0;
+        }
+        .thumb-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 14px;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill {
+            background: #ffffff;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.8rem;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .thumb-cat-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.2rem 0.52rem;
+            border-radius: 6px;
+            background: rgba(15, 23, 42, 0.82);
+            color: #ffffff;
+            backdrop-filter: blur(4px);
+        }
+        .thumb-saved-dot {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 0.18rem 0.48rem;
+            border-radius: 6px;
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #86efac;
+        }
+
+        .card-foot {
+            padding: 0.8rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            border-top: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.2;
+        }
+        .card-foot p {
+            font-size: 0.76rem;
+            color: var(--muted);
+            margin-top: 0.16rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .card-use-btn {
+            flex-shrink: 0;
+            border: 1px solid #ddd6fe;
+            background: #f5f3ff;
+            color: #6d28d9;
+            font-family: inherit;
+            font-size: 0.76rem;
+            font-weight: 800;
+            padding: 0.36rem 0.72rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+        }
+        .tpl-showcase-card:hover .card-use-btn {
+            background: var(--brand-violet);
+            border-color: var(--brand-violet);
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           A4 PLANNER & PRINTABLE TEMPLATES (794px x 1123px)
+           ========================================================= */
+        .a4-sheet {
+            --accent: #7c3aed;
+            --doc-font: 'Inter', sans-serif;
+            --head-font: 'Outfit', sans-serif;
+            width: 794px;
+            min-height: 1123px;
+            background: #ffffff;
+            color: #1e293b;
+            font-family: var(--doc-font);
+            line-height: 1.45;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .a4-sheet [contenteditable="true"] {
+            outline: none;
+            border-radius: 3px;
+            transition: background 0.14s ease, box-shadow 0.14s ease;
+        }
+        .a4-sheet [contenteditable="true"]:hover {
+            background: rgba(124, 58, 237, 0.08);
+        }
+        .a4-sheet [contenteditable="true"]:focus {
+            background: rgba(124, 58, 237, 0.13);
+            box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.28);
+        }
+
+        .pl-top-bar { height: 10px; background: var(--accent); }
+        .pl-pad {
+            padding: 40px 46px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .pl-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 20px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .pl-kicker {
+            font-size: 10.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--accent);
+        }
+        .pl-title {
+            font-family: var(--head-font);
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            color: #0f172a;
+            line-height: 1.08;
+            margin-top: 2px;
+        }
+        .pl-date-box {
+            text-align: right;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 9px;
+            padding: 8px 14px;
+            min-width: 190px;
+        }
+        .pl-date-lbl {
+            font-size: 9.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #64748b;
+        }
+        .pl-date-val {
+            font-family: var(--head-font);
+            font-size: 14px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-top: 2px;
+        }
+
+        .pl-sec-head {
+            font-family: var(--head-font);
+            font-size: 11.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 5px;
+            border-bottom: 1.5px solid #e2e8f0;
+            margin-bottom: 10px;
+        }
+        .pl-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 13px 15px;
+        }
+        .pl-card-accent {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-top: 3.5px solid var(--accent);
+            border-radius: 10px;
+            padding: 13px 15px;
+        }
+
+        /* Interactive Checkboxes & Circles */
+        .pl-check-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 6px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 12.4px;
+            color: #1e293b;
+        }
+        .pl-check-row:last-child { border-bottom: none; }
+        .pl-box {
+            width: 16px;
+            height: 16px;
+            border-radius: 4px;
+            border: 1.8px solid #94a3b8;
+            background: #ffffff;
+            flex-shrink: 0;
+            margin-top: 2px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 900;
+            color: #ffffff;
+            transition: all 0.14s ease;
+            user-select: none;
+        }
+        .pl-box.checked {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+        .pl-box.checked::after { content: '✓'; }
+        .pl-check-row.done .pl-check-text {
+            text-decoration: line-through;
+            color: #94a3b8;
+        }
+        .pl-check-text { flex: 1; }
+
+        /* Time-block Schedule */
+        .pl-2col {
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 22px;
+            margin-top: 20px;
+            flex: 1;
+        }
+        .pl-hour-row {
+            display: grid;
+            grid-template-columns: 56px 1fr;
+            gap: 10px;
+            align-items: center;
+            padding: 6.5px 0;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 12.2px;
+        }
+        .pl-hour-time {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: #64748b;
+        }
+        .pl-hour-task { color: #1e293b; }
+
+        /* Interactive Water / Pomodoro Dots */
+        .pl-dot-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .pl-dot {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid #cbd5e1;
+            background: #ffffff;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 800;
+            color: #64748b;
+            transition: all 0.14s ease;
+            user-select: none;
+        }
+        .pl-dot.filled {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+
+        /* Weekly 2x4 Grid */
+        .pl-week-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+            margin-top: 18px;
+            flex: 1;
+        }
+        .pl-day-card {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 11px 14px;
+            display: flex;
+            flex-direction: column;
+        }
+        .pl-day-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 6px;
+            margin-bottom: 6px;
+            border-bottom: 1.5px solid #f1f5f9;
+        }
+        .pl-day-name {
+            font-family: var(--head-font);
+            font-size: 13.5px;
+            font-weight: 800;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .pl-day-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: #64748b;
+        }
+
+        /* 3-Col Kanban & Meal Grid */
+        .pl-3col {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+            margin-top: 16px;
+        }
+        .pl-meal-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+        .pl-meal-table th {
+            text-align: left;
+            font-size: 10.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #475569;
+            background: #f8fafc;
+            border-top: 2px solid var(--accent);
+            border-bottom: 1.5px solid #cbd5e1;
+            padding: 8px 9px;
+        }
+        .pl-meal-table td {
+            padding: 8px 9px;
+            font-size: 11.8px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+        .pl-meal-day {
+            font-family: var(--head-font);
+            font-weight: 800;
+            color: var(--accent);
+            width: 82px;
+        }
+
+        /* 31-Day Habit Tracker Matrix */
+        .habit-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 18px;
+            table-layout: fixed;
+        }
+        .habit-table th {
+            font-size: 8.5px;
+            font-weight: 800;
+            color: #64748b;
+            text-align: center;
+            padding: 5px 1px;
+            border-bottom: 2px solid var(--accent);
+        }
+        .habit-table th.h-name-col {
+            text-align: left;
+            width: 158px;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #0f172a;
+            padding-left: 4px;
+        }
+        .habit-table td {
+            border-bottom: 1px solid #e2e8f0;
+            padding: 8px 1px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .habit-table td.h-label {
+            text-align: left;
+            font-size: 11.8px;
+            font-weight: 700;
+            color: #0f172a;
+            padding-left: 4px;
+            padding-right: 6px;
+        }
+        .h-cell {
+            width: 14px;
+            height: 14px;
+            border-radius: 4px;
+            border: 1.4px solid #cbd5e1;
+            margin: 0 auto;
+            cursor: pointer;
+            transition: all 0.12s ease;
+            background: #ffffff;
+        }
+        .h-cell.on {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        /* Budget & Savings Tables */
+        .bud-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .bud-kpi {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid var(--accent);
+            border-radius: 10px;
+            padding: 12px 14px;
+        }
+        .bud-kpi-lbl {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #64748b;
+        }
+        .bud-kpi-val {
+            font-family: var(--head-font);
+            font-size: 22px;
+            font-weight: 900;
+            color: #0f172a;
+            margin-top: 3px;
+            font-variant-numeric: tabular-nums;
+        }
+        .bud-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+        }
+        .bud-table th {
+            text-align: left;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            color: #64748b;
+            padding: 7px 8px;
+            border-bottom: 1.5px solid #cbd5e1;
+        }
+        .bud-table th.num, .bud-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .bud-table td {
+            padding: 7.5px 8px;
+            font-size: 12.2px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .bud-table tr.total-row td {
+            font-weight: 800;
+            color: #0f172a;
+            border-top: 1.5px solid #cbd5e1;
+            border-bottom: none;
+            background: #f8fafc;
+        }
+
+        /* Savings Visual Milestone Grid */
+        .sav-block-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .sav-block {
+            border: 1.8px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 10px 4px;
+            text-align: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #475569;
+            background: #ffffff;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.14s ease;
+        }
+        .sav-block.filled {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+
+        .pl-footer {
+            margin-top: auto;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #64748b;
+        }
+
+        /* =========================================================
+           FULLSCREEN LIVE CLICK-TO-EDIT STUDIO MODAL
+           ========================================================= */
+        .studio-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(6px);
+            display: none;
+            flex-direction: column;
+        }
+        .studio-overlay.active { display: flex; }
+
+        .studio-topbar {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1.15rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .studio-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .studio-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 800;
+        }
+        .studio-tip {
+            font-size: 0.74rem;
+            color: #d8b4fe;
+            background: rgba(124, 58, 237, 0.2);
+            border: 1px solid rgba(167, 139, 250, 0.38);
+            padding: 0.18rem 0.55rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+        .studio-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            flex-wrap: wrap;
+        }
+        .swatch-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px 7px;
+            border-radius: 999px;
+        }
+        .swatch {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: transform 0.14s ease, border-color 0.14s ease;
+        }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+
+        .studio-select {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 8px;
+            padding: 0.32rem 0.6rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            outline: none;
+        }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+
+        .studio-btn {
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.09);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.38rem 0.72rem;
+            border-radius: 8px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.36rem;
+            transition: all 0.15s ease;
+        }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.clear-ticks {
+            background: rgba(245, 158, 11, 0.2);
+            border-color: rgba(245, 158, 11, 0.45);
+            color: #fde68a;
+        }
+        .studio-btn.clear-ticks:hover { background: rgba(245, 158, 11, 0.35); }
+        .studio-btn.pdf {
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
+            border-color: transparent;
+        }
+        .studio-btn.png {
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-color: transparent;
+        }
+        .studio-btn.close-btn {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.45);
+            color: #fecaca;
+        }
+        .studio-btn.close-btn:hover {
+            background: #dc2626;
+            color: #ffffff;
+        }
+
+        .studio-canvas-scroll {
+            flex: 1;
+            overflow: auto;
+            padding: 1.5rem 1rem 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .studio-paper-host {
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+            border-radius: 4px;
+            overflow: hidden;
+            transform-origin: top center;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            top: 64px;
+            right: 20px;
+            z-index: 10050;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+            display: none;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .toast.show { display: flex; }
+
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 0.9rem 1.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        /* Clean Vector A4 Print / Save as PDF */
+        @page { size: A4; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay {
+                position: static !important;
+                display: block !important;
+                background: #ffffff !important;
+            }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll {
+                padding: 0 !important;
+                overflow: visible !important;
+                display: block !important;
+            }
+            .studio-paper-host {
+                box-shadow: none !important;
+                transform: none !important;
+                margin: 0 !important;
+            }
+            .a4-sheet [contenteditable="true"] {
+                background: transparent !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Planners &amp; Printables</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com/tools/planner-maker" class="nav-btn primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Full Planner Tool</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Planners &amp; Printables</h1>
+            <span class="page-bar-hint">Click any sheet &rarr; edit text, tick checkboxes &amp; habit dots live &rarr; export printable A4 PDF or PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="schedule">Daily &amp; Weekly <span class="filter-count">(4)</span></button>
+            <button type="button" class="filter-pill" data-cat="habit">Habit &amp; Goals <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="budget">Budget &amp; Trackers <span class="filter-count">(2)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <!-- Live Click-to-Edit A4 Studio Modal -->
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Planner Editor">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Planner Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-check-double"></i> Click text to edit &bull; Click boxes/dots to toggle</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
+                    <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#0f766e" style="background:#0f766e;" aria-label="Teal"></button>
+                    <button type="button" class="swatch" data-color="#1e293b" style="background:#1e293b;" aria-label="Charcoal"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="sans">Inter Clean</option>
+                    <option value="serif">Merriweather Editorial</option>
+                    <option value="outfit">Outfit Modern</option>
+                    <option value="mono">JetBrains Mono</option>
+                </select>
+                <button type="button" class="studio-btn clear-ticks" id="studio-clear-ticks-btn" title="Uncheck all boxes &amp; dots for blank printing"><i class="fa-regular fa-square"></i> Clear Ticks</button>
+                <button type="button" class="studio-btn" id="studio-copy-btn" title="Copy plain text"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn" title="Restore sample sheet"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Save PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_plan_v1_';
+        const FONT_PRESETS = {
+            sans: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            serif: { body: "'Merriweather', Georgia, serif", head: "'Merriweather', Georgia, serif" },
+            outfit: { body: "'Outfit', 'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            mono: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+        };
+
+        function buildHabitRows() {
+            const habits = [
+                { name: 'Morning Walk (30m)', on: [1,2,3,5,6,7,8,10,11,12,14,15] },
+                { name: 'Deep Work (2 Hours)', on: [1,2,4,5,8,9,10,11,12,15] },
+                { name: 'Drink 2.5L Water', on: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+                { name: 'Read 20 Pages', on: [1,3,4,6,7,9,10,12,13,15] },
+                { name: 'Zero Sugar / Soda', on: [2,3,4,5,8,9,10,11,14,15] },
+                { name: 'Inbox Zero Before 6PM', on: [1,2,4,5,8,9,11,12,15] },
+                { name: 'Stretch / Mobility', on: [1,2,5,6,7,9,10,13,14,15] },
+                { name: 'Sleep Before 11PM', on: [1,2,3,4,7,8,9,10,11,14,15] }
+            ];
+            let html = '';
+            habits.forEach(h => {
+                let cells = '';
+                for (let d = 1; d <= 31; d++) {
+                    const cls = h.on.includes(d) ? 'h-cell on' : 'h-cell';
+                    cells += `<td><div class="${cls}" data-habit-cell="true"></div></td>`;
+                }
+                html += `<tr><td class="h-label" contenteditable="true">${h.name}</td>${cells}</tr>`;
+            });
+            return html;
+        }
+
+        function buildHabitHeader() {
+            let th = '<th class="h-name-col">Habit / Routine</th>';
+            for (let d = 1; d <= 31; d++) th += `<th>${d}</th>`;
+            return th;
+        }
+
+        function buildSavingsBlocks() {
+            let out = '';
+            for (let i = 1; i <= 20; i++) {
+                const filled = i <= 11 ? 'sav-block filled' : 'sav-block';
+                out += `<div class="${filled}" data-sav-block="true">$${i * 250}</div>`;
+            }
+            return out;
+        }
+
+        const TEMPLATES = [
+            {
+                id: 'plan-daily-timeblock',
+                name: 'Time-Block Daily Planner',
+                cat: 'schedule',
+                catLabel: 'Daily Planner',
+                desc: 'Top 3 priorities, 6AM–9PM time blocks, hydration & reflection.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Daily Focus System</div>
+                                <div class="pl-title" contenteditable="true">DAILY TIME-BLOCK PLANNER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Date &amp; Day</div>
+                                <div class="pl-date-val" contenteditable="true">Tue, Dec 15, 2026</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-2col">
+                            <div>
+                                <div class="pl-sec-head"><span>Hourly Schedule</span><span style="font-size:10px; color:#64748b;">6:00 AM &ndash; 9:00 PM</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">06:00</span><span class="pl-hour-task" contenteditable="true">Morning walk, coffee &amp; light stretch</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">07:00</span><span class="pl-hour-task" contenteditable="true">Breakfast + review Top 3 priorities</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">08:00</span><span class="pl-hour-task" contenteditable="true">Deep Work Block #1: Q1 Product Strategy Deck</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">09:00</span><span class="pl-hour-task" contenteditable="true">Deep Work Block #1 (cont.) &mdash; no Slack/email</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">10:00</span><span class="pl-hour-task" contenteditable="true">Team Standup &amp; Design Handoff Review</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">11:00</span><span class="pl-hour-task" contenteditable="true">Client Proposal Pricing &amp; Scope Sign-Off</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">12:00</span><span class="pl-hour-task" contenteditable="true">Lunch break away from screen</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">13:00</span><span class="pl-hour-task" contenteditable="true">Deep Work Block #2: Landing Page Analytics</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">14:00</span><span class="pl-hour-task" contenteditable="true">Deep Work Block #2 (cont.)</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">15:00</span><span class="pl-hour-task" contenteditable="true">1:1 Check-in with Engineering Lead</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">16:00</span><span class="pl-hour-task" contenteditable="true">Email batching, invoices &amp; quick admin</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">17:00</span><span class="pl-hour-task" contenteditable="true">Daily wrap-up &amp; plan tomorrow's Top 3</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">18:00</span><span class="pl-hour-task" contenteditable="true">Gym / strength training session</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">19:00</span><span class="pl-hour-task" contenteditable="true">Dinner &amp; family / downtime</span></div>
+                                <div class="pl-hour-row"><span class="pl-hour-time">20:00</span><span class="pl-hour-task" contenteditable="true">Read 20 pages &amp; wind down (no screens)</span></div>
+                                <div class="pl-hour-row" style="border-bottom:none;"><span class="pl-hour-time">21:00</span><span class="pl-hour-task" contenteditable="true">Prep clothes &amp; desk for tomorrow</span></div>
+                            </div>
+
+                            <div style="display:flex; flex-direction:column; gap:16px;">
+                                <div class="pl-card-accent">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Top 3 Must-Do Priorities</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Finalize Q1 launch roadmap &amp; KPI targets</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Send signed SOW + invoice to Apex Retail</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Review mobile checkout QA test results</span></div>
+                                </div>
+
+                                <div class="pl-card">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Quick Tasks &amp; Errands</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Reply to vendor quote email</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Book dental checkup for January</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Order printer ink cartridges</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Backup project workspace to drive</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Call accountant regarding Q4 receipts</span></div>
+                                </div>
+
+                                <div class="pl-card">
+                                    <div class="pl-sec-head" style="margin-bottom:4px;"><span>Hydration Tracker (8 Glasses)</span></div>
+                                    <div class="pl-dot-row">
+                                        <span class="pl-dot filled" data-dot="true">1</span>
+                                        <span class="pl-dot filled" data-dot="true">2</span>
+                                        <span class="pl-dot filled" data-dot="true">3</span>
+                                        <span class="pl-dot filled" data-dot="true">4</span>
+                                        <span class="pl-dot filled" data-dot="true">5</span>
+                                        <span class="pl-dot" data-dot="true">6</span>
+                                        <span class="pl-dot" data-dot="true">7</span>
+                                        <span class="pl-dot" data-dot="true">8</span>
+                                    </div>
+                                </div>
+
+                                <div class="pl-card" style="flex:1;">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Evening Wins &amp; Notes</span></div>
+                                    <p style="font-size:12px; color:#475569; line-height:1.65;" contenteditable="true">
+                                        <strong>Today's Win:</strong> Completed 2 uninterrupted deep-work hours before 10 AM.<br><br>
+                                        <strong>Tomorrow's Reminder:</strong> Start with client demo prep first thing at 8:00 AM.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Focus on progress, not perfection.</span>
+                            <span contenteditable="true">A4 Printable &bull; Daily Focus Sheet</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'plan-weekly-grid',
+                name: 'Minimalist Weekly Spread',
+                cat: 'schedule',
+                catLabel: 'Weekly Planner',
+                desc: 'Clean 7-day Monday–Sunday layout with weekly focus & radar box.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Weekly Overview</div>
+                                <div class="pl-title" contenteditable="true">WEEKLY PLANNER SPREAD</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Week Of</div>
+                                <div class="pl-date-val" contenteditable="true">Dec 14 &ndash; Dec 20, 2026</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-card" style="margin-top:16px; display:flex; align-items:center; justify-content:space-between; gap:16px;">
+                            <div>
+                                <div class="pl-kicker" style="font-size:9.5px;">Main Weekly Theme / Objective</div>
+                                <div style="font-size:13.5px; font-weight:700; color:#0f172a; margin-top:2px;" contenteditable="true">Ship Holiday Release v2.4 &amp; Close All Year-End Client Invoices</div>
+                            </div>
+                            <div style="font-size:11px; font-weight:700; color:#64748b; white-space:nowrap;" contenteditable="true">Week 51 / 52</div>
+                        </div>
+
+                        <div class="pl-week-grid">
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Monday</span><span class="pl-day-num" contenteditable="true">Dec 14</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Sprint kickoff &amp; backlog triage</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Review Q4 marketing KPIs</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">45 min evening run</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Tuesday</span><span class="pl-day-num" contenteditable="true">Dec 15</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Client proposal presentation (11 AM)</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">QA pass on checkout templates</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Send December retainer billing</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Wednesday</span><span class="pl-day-num" contenteditable="true">Dec 16</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Deep work: write Q1 product spec</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">1:1 sync with design partner</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Grocery restock &amp; meal prep</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Thursday</span><span class="pl-day-num" contenteditable="true">Dec 17</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Production deploy v2.4 (10 AM)</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Publish changelog &amp; newsletter</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Strength workout (6 PM)</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Friday</span><span class="pl-day-num" contenteditable="true">Dec 18</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Weekly demo &amp; retro (2 PM)</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Reconcile receipts &amp; bank ledger</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Inbox Zero before weekend</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Saturday</span><span class="pl-day-num" contenteditable="true">Dec 19</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Farmers market &amp; coffee walk</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Finish reading chapter 8 &ndash; 10</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Dinner with friends (7 PM)</span></div>
+                            </div>
+                            <div class="pl-day-card">
+                                <div class="pl-day-head"><span class="pl-day-name">Sunday</span><span class="pl-day-num" contenteditable="true">Dec 20</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Home reset &amp; laundry</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Weekly review + plan next week</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Early sleep before 10:30 PM</span></div>
+                            </div>
+                            <div class="pl-day-card" style="background:#f8fafc; border-top:3px solid var(--accent);">
+                                <div class="pl-day-head"><span class="pl-day-name">Next Week Radar</span><span class="pl-day-num" contenteditable="true">Notes</span></div>
+                                <p style="font-size:12px; color:#475569; line-height:1.6;" contenteditable="true">
+                                    &bull; Confirm Q1 kickoff call with BrightPath Health.<br>
+                                    &bull; Renew domain &amp; cloud hosting billing.<br>
+                                    &bull; Draft annual reflection &amp; 2027 goals.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Plan the week on Sunday, win every morning.</span>
+                            <span contenteditable="true">A4 Printable &bull; Weekly Spread</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'plan-sprint',
+                name: 'Project & Sprint Planner',
+                cat: 'schedule',
+                catLabel: 'Project Planner',
+                desc: '1-page Kanban board, sprint goal, milestones & blockers sheet.',
+                defaultColor: '#0f766e',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Agile Execution Sheet</div>
+                                <div class="pl-title" contenteditable="true">PROJECT SPRINT PLANNER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Sprint &amp; Window</div>
+                                <div class="pl-date-val" contenteditable="true">Sprint #14 &bull; 2 Weeks</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-card" style="margin-top:16px;">
+                            <div class="pl-kicker" style="font-size:9.5px;">Sprint Goal &amp; Definition of Done</div>
+                            <p style="font-size:12.8px; font-weight:600; color:#0f172a; margin-top:4px;" contenteditable="true">Launch self-serve template studio across all 4 categories with sub-second load times, zero console errors, and verified A4 PDF export across Chrome &amp; Safari.</p>
+                        </div>
+
+                        <div class="pl-3col">
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>To Do (Backlog)</span><span style="color:#64748b;">4</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Build Invitation &amp; Card gallery templates</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Add OpenGraph preview images per kit</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Write SEO sitemap &amp; structured data</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Run Lighthouse mobile perf audit</span></div>
+                            </div>
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>In Progress</span><span style="color:#64748b;">3</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Planners &amp; Printables interactive grids</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Auto-calc monthly budget validation</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Cross-browser print margin testing</span></div>
+                            </div>
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>Done / Shipped</span><span style="color:#059669;">4</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Resume &amp; CV Kits (9 templates live)</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Business &amp; Invoices auto-calc studio</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Jetpap SVG &amp; PNG favicon bundle</span></div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Cloudflare Pages custom domain SSL</span></div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top:20px;">
+                            <div class="pl-sec-head"><span>Key Milestones &amp; Owners</span></div>
+                            <table class="bud-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width:48%;">Milestone</th>
+                                        <th style="width:20%;">Owner</th>
+                                        <th style="width:16%;">Due Date</th>
+                                        <th class="num" style="width:16%;">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td contenteditable="true">Template Hub v1.0 Public Launch (All 4 Kits)</td>
+                                        <td contenteditable="true">Product &amp; Eng</td>
+                                        <td contenteditable="true">Dec 18, 2026</td>
+                                        <td class="num" style="font-weight:700; color:#059669;" contenteditable="true">On Track</td>
+                                    </tr>
+                                    <tr>
+                                        <td contenteditable="true">Cross-Device QA &amp; PDF Export Sign-Off</td>
+                                        <td contenteditable="true">QA Lead</td>
+                                        <td contenteditable="true">Dec 20, 2026</td>
+                                        <td class="num" style="font-weight:700; color:#2563eb;" contenteditable="true">In Review</td>
+                                    </tr>
+                                    <tr>
+                                        <td contenteditable="true">Product Hunt &amp; Newsletter Announcement</td>
+                                        <td contenteditable="true">Growth Team</td>
+                                        <td contenteditable="true">Dec 22, 2026</td>
+                                        <td class="num" style="font-weight:700; color:#64748b;" contenteditable="true">Scheduled</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="pl-card" style="margin-top:18px; flex:1;">
+                            <div class="pl-sec-head" style="margin-bottom:6px;"><span>Risks, Blockers &amp; Retro Notes</span></div>
+                            <p style="font-size:12px; color:#475569; line-height:1.65;" contenteditable="true">
+                                &bull; <strong>Risk:</strong> Safari print engine scales fonts slightly differently &mdash; test A4 height fit on every template before marking Done.<br>
+                                &bull; <strong>Action:</strong> Keep zero external backend dependencies so templates remain instant and 100% client-side private.
+                            </p>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Project: Jetpap Templates Hub</span>
+                            <span contenteditable="true">Sprint #14 One-Pager</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'plan-meal-grocery',
+                name: 'Weekly Meal & Grocery Planner',
+                cat: 'schedule',
+                catLabel: 'Meal & Grocery',
+                desc: '7-day Breakfast, Lunch & Dinner grid paired with shopping checklist.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Kitchen &amp; Nutrition</div>
+                                <div class="pl-title" contenteditable="true">WEEKLY MEAL &amp; GROCERY PLANNER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Week Of</div>
+                                <div class="pl-date-val" contenteditable="true">Dec 14 &ndash; Dec 20, 2026</div>
+                            </div>
+                        </div>
+
+                        <table class="pl-meal-table">
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>Breakfast</th>
+                                    <th>Lunch</th>
+                                    <th>Dinner</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="pl-meal-day">Monday</td><td contenteditable="true">Greek yogurt, berries &amp; granola</td><td contenteditable="true">Grilled chicken quinoa bowl</td><td contenteditable="true">Baked salmon, asparagus &amp; brown rice</td></tr>
+                                <tr><td class="pl-meal-day">Tuesday</td><td contenteditable="true">Avocado toast + 2 poached eggs</td><td contenteditable="true">Leftover salmon &amp; greens</td><td contenteditable="true">Turkey tacos with mango salsa</td></tr>
+                                <tr><td class="pl-meal-day">Wednesday</td><td contenteditable="true">Oatmeal with banana &amp; peanut butter</td><td contenteditable="true">Mediterranean chickpea wrap</td><td contenteditable="true">Garlic shrimp stir-fry &amp; broccoli</td></tr>
+                                <tr><td class="pl-meal-day">Thursday</td><td contenteditable="true">Spinach &amp; feta omelet</td><td contenteditable="true">Lentil soup + sourdough toast</td><td contenteditable="true">Herb roasted chicken &amp; sweet potato</td></tr>
+                                <tr><td class="pl-meal-day">Friday</td><td contenteditable="true">Berry protein smoothie</td><td contenteditable="true">Caesar salad with grilled chicken</td><td contenteditable="true">Homemade Margherita flatbread pizza</td></tr>
+                                <tr><td class="pl-meal-day">Saturday</td><td contenteditable="true">Whole-grain pancakes &amp; maple</td><td contenteditable="true">Caprese panini &amp; tomato soup</td><td contenteditable="true">Dining out / Date night</td></tr>
+                                <tr><td class="pl-meal-day">Sunday</td><td contenteditable="true">Scrambled eggs &amp; roasted tomatoes</td><td contenteditable="true">Tuna avocado rice bowl</td><td contenteditable="true">Slow-cooker beef &amp; vegetable stew</td></tr>
+                            </tbody>
+                        </table>
+
+                        <div style="margin-top:20px; flex:1; display:flex; flex-direction:column;">
+                            <div class="pl-sec-head"><span>Grocery Shopping Checklist</span><span style="font-size:10px; color:#64748b;">Budget: $145</span></div>
+                            <div class="pl-3col" style="margin-top:6px; flex:1;">
+                                <div class="pl-card">
+                                    <div class="pl-kicker" style="margin-bottom:6px;">Produce &amp; Fresh</div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Baby spinach &amp; mixed greens</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Avocados (4) &amp; lemons (3)</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Blueberries &amp; bananas</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Broccoli, asparagus &amp; garlic</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Sweet potatoes &amp; cherry tomatoes</span></div>
+                                </div>
+                                <div class="pl-card">
+                                    <div class="pl-kicker" style="margin-bottom:6px;">Proteins &amp; Dairy</div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Chicken breasts (2 lbs)</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Wild salmon fillets (2)</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Lean ground turkey &amp; shrimp</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Free-range eggs (1 dozen)</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Greek yogurt &amp; feta cheese</span></div>
+                                </div>
+                                <div class="pl-card">
+                                    <div class="pl-kicker" style="margin-bottom:6px;">Pantry &amp; Bakery</div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Rolled oats &amp; quinoa</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Sourdough loaf &amp; tortillas</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Canned chickpeas &amp; lentils</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Extra virgin olive oil</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Roasted almonds &amp; dark chocolate</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Shop once, cook smart, waste zero food.</span>
+                            <span contenteditable="true">A4 Printable &bull; Meal &amp; Grocery Sheet</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'track-habit-31',
+                name: '31-Day Monthly Habit Tracker',
+                cat: 'habit',
+                catLabel: 'Habit Tracker',
+                desc: 'Interactive 8-habit x 31-day dot grid with live completion counter.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet" data-habit-sheet="true">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Consistency Matrix</div>
+                                <div class="pl-title" contenteditable="true">31-DAY HABIT TRACKER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Month &amp; Completion</div>
+                                <div class="pl-date-val"><span contenteditable="true">December 2026</span> &bull; <span data-habit-pct="true">39%</span></div>
+                            </div>
+                        </div>
+
+                        <div class="bud-kpi-grid" style="margin-top:16px;">
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Monthly Word / Focus</div>
+                                <div class="bud-kpi-val" style="font-size:17px;" contenteditable="true">Momentum</div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Days Completed</div>
+                                <div class="bud-kpi-val" style="font-size:17px;"><span data-habit-done="true">97</span> / <span data-habit-total="true">248</span></div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Reward At 80%+</div>
+                                <div class="bud-kpi-val" style="font-size:17px;" contenteditable="true">Weekend Spa Day</div>
+                            </div>
+                        </div>
+
+                        <table class="habit-table">
+                            <thead>
+                                <tr>${buildHabitHeader()}</tr>
+                            </thead>
+                            <tbody>
+                                ${buildHabitRows()}
+                            </tbody>
+                        </table>
+
+                        <div class="pl-2col" style="margin-top:24px; grid-template-columns:1fr 1fr;">
+                            <div class="pl-card">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>What Worked Well This Month</span></div>
+                                <p style="font-size:12px; color:#475569; line-height:1.65;" contenteditable="true">
+                                    &bull; Laying out walking shoes the night before boosted morning walk consistency.<br>
+                                    &bull; Keeping a 1L water bottle on my desk made hydration automatic.<br>
+                                    &bull; Putting phone on Do Not Disturb from 8&ndash;10 AM protected deep work.
+                                </p>
+                            </div>
+                            <div class="pl-card">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>Adjustments For Next Month</span></div>
+                                <p style="font-size:12px; color:#475569; line-height:1.65;" contenteditable="true">
+                                    &bull; Set a 10:15 PM wind-down alarm to protect the 11 PM sleep target.<br>
+                                    &bull; Never miss twice: if a busy day interrupts a routine, restart immediately the next morning.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Small daily habits compound into extraordinary results.</span>
+                            <span contenteditable="true">Click any square to toggle &bull; Clear Ticks for blank print</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'plan-90day-goals',
+                name: '90-Day Quarterly Goal Blueprint',
+                cat: 'habit',
+                catLabel: 'Goal Blueprint',
+                desc: 'OKR-style 90-day roadmap with 3 objectives, milestones & check-ins.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Quarterly OKR Roadmap</div>
+                                <div class="pl-title" contenteditable="true">90-DAY GOAL BLUEPRINT</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Quarter Window</div>
+                                <div class="pl-date-val" contenteditable="true">Q1 2027 (Jan &ndash; Mar)</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-card" style="margin-top:16px; border-left:4px solid var(--accent);">
+                            <div class="pl-kicker" style="font-size:9.5px;">90-Day North Star Vision</div>
+                            <p style="font-size:13px; font-weight:600; color:#0f172a; margin-top:4px;" contenteditable="true">Build sustainable, compounding momentum across career growth, financial savings, and physical energy &mdash; focusing on 3 high-leverage objectives only.</p>
+                        </div>
+
+                        <div style="display:flex; flex-direction:column; gap:14px; margin-top:18px;">
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>Objective 01 &bull; Career &amp; Revenue</span><span style="color:#64748b;" contenteditable="true">Target: Mar 31</span></div>
+                                <div style="font-size:13.5px; font-weight:800; color:#0f172a; margin-bottom:6px;" contenteditable="true">Grow monthly recurring consulting revenue from $6,000 to $10,000/mo</div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Publish 3 measurable client case studies with ROI metrics</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Close 2 new monthly retainer clients via outbound &amp; referrals</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Standardize onboarding SOW &amp; invoice automation workflow</span></div>
+                            </div>
+
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>Objective 02 &bull; Health &amp; Stamina</span><span style="color:#64748b;" contenteditable="true">Target: Mar 31</span></div>
+                                <div style="font-size:13.5px; font-weight:800; color:#0f172a; margin-bottom:6px;" contenteditable="true">Complete 36 strength workouts &amp; run a sub-25 minute 5K</div>
+                                <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Lock 3x/week gym calendar blocks (Mon / Wed / Fri 6 PM)</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Average 8,500+ daily steps and 7.5 hours of sleep</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Register for local March community 5K race</span></div>
+                            </div>
+
+                            <div class="pl-card-accent">
+                                <div class="pl-sec-head" style="margin-bottom:6px;"><span>Objective 03 &bull; Personal Finance</span><span style="color:#64748b;" contenteditable="true">Target: Mar 31</span></div>
+                                <div style="font-size:13.5px; font-weight:800; color:#0f172a; margin-bottom:6px;" contenteditable="true">Add $4,500 to Emergency Reserve &amp; automate index investing</div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Audit recurring software &amp; streaming subscriptions (-$150/mo)</span></div>
+                                <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Set automatic $1,500 monthly transfer on the 1st of every month</span></div>
+                            </div>
+                        </div>
+
+                        <div class="pl-3col" style="margin-top:16px;">
+                            <div class="pl-card">
+                                <div class="pl-kicker" style="font-size:9.5px;">Day 30 Check-In</div>
+                                <p style="font-size:11.6px; color:#475569; margin-top:4px;" contenteditable="true">Review momentum, cut distractions, and verify lead indicators.</p>
+                            </div>
+                            <div class="pl-card">
+                                <div class="pl-kicker" style="font-size:9.5px;">Day 60 Check-In</div>
+                                <p style="font-size:11.6px; color:#475569; margin-top:4px;" contenteditable="true">Double down on what works; course-correct stalled milestones.</p>
+                            </div>
+                            <div class="pl-card">
+                                <div class="pl-kicker" style="font-size:9.5px;">Day 90 Debrief</div>
+                                <p style="font-size:11.6px; color:#475569; margin-top:4px;" contenteditable="true">Score each objective (0&ndash;100%), celebrate wins, plan Q2.</p>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Three clear goals beat twenty vague wishes.</span>
+                            <span contenteditable="true">A4 Printable &bull; 90-Day Blueprint</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'plan-study',
+                name: 'Daily Study & Exam Planner',
+                cat: 'habit',
+                catLabel: 'Study Planner',
+                desc: 'Exam countdown, clickable Pomodoro focus circles & flash notes.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Academic Focus Sheet</div>
+                                <div class="pl-title" contenteditable="true">STUDY &amp; EXAM PLANNER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Exam Countdown</div>
+                                <div class="pl-date-val" contenteditable="true">12 Days To Finals</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-card" style="margin-top:16px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+                            <div>
+                                <div class="pl-kicker" style="font-size:9.5px;">Pomodoro Sessions Completed (25m Focus / 5m Break)</div>
+                                <div class="pl-dot-row">
+                                    <span class="pl-dot filled" data-dot="true">1</span>
+                                    <span class="pl-dot filled" data-dot="true">2</span>
+                                    <span class="pl-dot filled" data-dot="true">3</span>
+                                    <span class="pl-dot filled" data-dot="true">4</span>
+                                    <span class="pl-dot" data-dot="true">5</span>
+                                    <span class="pl-dot" data-dot="true">6</span>
+                                    <span class="pl-dot" data-dot="true">7</span>
+                                    <span class="pl-dot" data-dot="true">8</span>
+                                    <span class="pl-dot" data-dot="true">9</span>
+                                    <span class="pl-dot" data-dot="true">10</span>
+                                </div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div class="pl-date-lbl">Target Study Hours</div>
+                                <div class="pl-date-val" contenteditable="true">5.0 Hours Today</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-2col">
+                            <div style="display:flex; flex-direction:column; gap:14px;">
+                                <div class="pl-card-accent">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Today's Study Topics</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true"><strong>Algorithms:</strong> Dynamic programming &amp; memoization (Ch. 7)</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true"><strong>Statistics:</strong> Bayes' theorem practice set (15 problems)</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true"><strong>Databases:</strong> B-Tree indexing &amp; query plans summary</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true"><strong>Systems:</strong> Virtual memory &amp; paging past exam Qs</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Review 40 Anki flashcards before bed</span></div>
+                                </div>
+
+                                <div class="pl-card" style="flex:1;">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Upcoming Deadlines &amp; Exams</span></div>
+                                    <table class="bud-table" style="margin-top:0;">
+                                        <thead><tr><th>Course</th><th>Assessment</th><th class="num">Date</th></tr></thead>
+                                        <tbody>
+                                            <tr><td contenteditable="true">CS 301</td><td contenteditable="true">Algorithms Final</td><td class="num" contenteditable="true">Dec 27</td></tr>
+                                            <tr><td contenteditable="true">STAT 210</td><td contenteditable="true">Probability Exam</td><td class="num" contenteditable="true">Dec 29</td></tr>
+                                            <tr><td contenteditable="true">CS 340</td><td contenteditable="true">DB Project Demo</td><td class="num" contenteditable="true">Jan 03</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div style="display:flex; flex-direction:column; gap:14px;">
+                                <div class="pl-card" style="flex:1;">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Key Formulas &amp; Active Recall Notes</span></div>
+                                    <p style="font-size:12px; color:#334155; line-height:1.75;" contenteditable="true">
+                                        <strong>1. Master Theorem:</strong> T(n) = aT(n/b) + f(n) &mdash; compare f(n) against n^(log_b a).<br><br>
+                                        <strong>2. Bayes' Rule:</strong> P(A|B) = [P(B|A) &middot; P(A)] / P(B).<br><br>
+                                        <strong>3. ACID Properties:</strong> Atomicity, Consistency, Isolation, Durability.<br><br>
+                                        <strong>4. Weak Areas to Re-Test:</strong><br>
+                                        &bull; Red-Black tree rotation edge cases<br>
+                                        &bull; Isolation levels (Phantom vs Non-repeatable reads)<br>
+                                        &bull; Confidence intervals for small samples (t-distribution)
+                                    </p>
+                                </div>
+
+                                <div class="pl-card">
+                                    <div class="pl-sec-head" style="margin-bottom:4px;"><span>Questions For Office Hours</span></div>
+                                    <p style="font-size:12px; color:#475569; line-height:1.6;" contenteditable="true">
+                                        &bull; Clarify Problem 4b from Week 9 DP worksheet.<br>
+                                        &bull; Confirm if cheat sheet (1 page handwritten) is allowed for STAT 210.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Active recall + spaced repetition beats passive rereading.</span>
+                            <span contenteditable="true">A4 Printable &bull; Study Focus Sheet</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'track-monthly-budget',
+                name: 'Monthly Budget & Expense Sheet',
+                cat: 'budget',
+                catLabel: 'Budget Sheet',
+                desc: 'Auto-calculating income, fixed bills, spending & net savings sheet.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet" data-budget-sheet="true" data-currency="$">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Personal Finance Ledger</div>
+                                <div class="pl-title" contenteditable="true">MONTHLY BUDGET PLANNER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Budget Period</div>
+                                <div class="pl-date-val" contenteditable="true">December 2026</div>
+                            </div>
+                        </div>
+
+                        <div class="bud-kpi-grid">
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Total Monthly Income</div>
+                                <div class="bud-kpi-val" data-bud-sum="income" style="color:#059669;">$6,200.00</div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Total Expenses &amp; Bills</div>
+                                <div class="bud-kpi-val" data-bud-sum="expense" style="color:#dc2626;">$4,180.00</div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Net Savings / Leftover</div>
+                                <div class="bud-kpi-val" data-bud-sum="net" style="color:#2563eb;">$2,020.00</div>
+                            </div>
+                        </div>
+
+                        <div class="pl-2col" style="grid-template-columns:1fr 1fr; margin-top:18px;">
+                            <div style="display:flex; flex-direction:column; gap:16px;">
+                                <div>
+                                    <div class="pl-sec-head"><span>Income Sources</span></div>
+                                    <table class="bud-table">
+                                        <thead><tr><th>Source</th><th class="num">Amount</th></tr></thead>
+                                        <tbody>
+                                            <tr><td contenteditable="true">Primary Salary (Net Take-Home)</td><td class="num" data-bud-type="income" contenteditable="true">$5,200.00</td></tr>
+                                            <tr><td contenteditable="true">Freelance / Consulting Projects</td><td class="num" data-bud-type="income" contenteditable="true">$850.00</td></tr>
+                                            <tr><td contenteditable="true">Dividends &amp; High-Yield Interest</td><td class="num" data-bud-type="income" contenteditable="true">$150.00</td></tr>
+                                            <tr class="total-row"><td>Total Income</td><td class="num" data-bud-sub="income">$6,200.00</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div>
+                                    <div class="pl-sec-head"><span>Fixed Monthly Bills (Needs)</span></div>
+                                    <table class="bud-table">
+                                        <thead><tr><th>Bill / Category</th><th class="num">Amount</th></tr></thead>
+                                        <tbody>
+                                            <tr><td contenteditable="true">Rent / Mortgage</td><td class="num" data-bud-type="expense" contenteditable="true">$1,850.00</td></tr>
+                                            <tr><td contenteditable="true">Utilities, Electric &amp; Fiber Internet</td><td class="num" data-bud-type="expense" contenteditable="true">$240.00</td></tr>
+                                            <tr><td contenteditable="true">Health &amp; Auto Insurance</td><td class="num" data-bud-type="expense" contenteditable="true">$310.00</td></tr>
+                                            <tr><td contenteditable="true">Transit / Fuel &amp; Phone Plan</td><td class="num" data-bud-type="expense" contenteditable="true">$220.00</td></tr>
+                                            <tr><td contenteditable="true">Software &amp; Cloud Subscriptions</td><td class="num" data-bud-type="expense" contenteditable="true">$65.00</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div style="display:flex; flex-direction:column; gap:16px;">
+                                <div>
+                                    <div class="pl-sec-head"><span>Variable Spending (Lifestyle)</span></div>
+                                    <table class="bud-table">
+                                        <thead><tr><th>Category</th><th class="num">Amount</th></tr></thead>
+                                        <tbody>
+                                            <tr><td contenteditable="true">Groceries &amp; Household Essentials</td><td class="num" data-bud-type="expense" contenteditable="true">$620.00</td></tr>
+                                            <tr><td contenteditable="true">Dining Out &amp; Coffee Shops</td><td class="num" data-bud-type="expense" contenteditable="true">$280.00</td></tr>
+                                            <tr><td contenteditable="true">Gym, Fitness &amp; Personal Care</td><td class="num" data-bud-type="expense" contenteditable="true">$145.00</td></tr>
+                                            <tr><td contenteditable="true">Entertainment, Books &amp; Gifts</td><td class="num" data-bud-type="expense" contenteditable="true">$250.00</td></tr>
+                                            <tr><td contenteditable="true">Miscellaneous Buffer</td><td class="num" data-bud-type="expense" contenteditable="true">$200.00</td></tr>
+                                            <tr class="total-row"><td>Total Expenses</td><td class="num" data-bud-sub="expense">$4,180.00</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <div class="pl-card" style="flex:1;">
+                                    <div class="pl-sec-head" style="margin-bottom:6px;"><span>Savings Allocation Plan</span><span data-bud-rate="true" style="color:#059669;">32.6% Saved</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Emergency Fund HYSA &mdash; $800</span></div>
+                                    <div class="pl-check-row done"><span class="pl-box checked" data-check="true"></span><span class="pl-check-text" contenteditable="true">Index ETF Auto-Invest &mdash; $900</span></div>
+                                    <div class="pl-check-row"><span class="pl-box" data-check="true"></span><span class="pl-check-text" contenteditable="true">Travel &amp; Annual Sinking Fund &mdash; $320</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Click any dollar amount to edit &mdash; totals &amp; savings rate update automatically.</span>
+                            <span contenteditable="true">A4 Printable &bull; Monthly Budget</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'track-savings-goal',
+                name: 'Savings & Milestone Tracker',
+                cat: 'budget',
+                catLabel: 'Savings Tracker',
+                desc: 'Visual 20-block savings thermometer (click blocks!) + deposit log.',
+                defaultColor: '#1e293b',
+                html: `
+                <div class="a4-sheet" data-savings-sheet="true">
+                    <div class="pl-top-bar"></div>
+                    <div class="pl-pad">
+                        <div class="pl-header">
+                            <div>
+                                <div class="pl-kicker" contenteditable="true">Financial Milestone Visual</div>
+                                <div class="pl-title" contenteditable="true">SAVINGS GOAL TRACKER</div>
+                            </div>
+                            <div class="pl-date-box">
+                                <div class="pl-date-lbl">Target Goal</div>
+                                <div class="pl-date-val" contenteditable="true">$5,000 Emergency Fund</div>
+                            </div>
+                        </div>
+
+                        <div class="bud-kpi-grid" style="margin-top:16px;">
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Target Amount</div>
+                                <div class="bud-kpi-val" contenteditable="true">$5,000</div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Milestones Filled</div>
+                                <div class="bud-kpi-val"><span data-sav-count="true">11</span> / 20</div>
+                            </div>
+                            <div class="bud-kpi">
+                                <div class="bud-kpi-lbl">Completion Progress</div>
+                                <div class="bud-kpi-val" style="color:var(--accent);" data-sav-pct="true">55%</div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top:20px;">
+                            <div class="pl-sec-head"><span>Visual Progress Grid ($250 Per Block &mdash; Click To Fill)</span></div>
+                            <div class="sav-block-grid">
+                                ${buildSavingsBlocks()}
+                            </div>
+                        </div>
+
+                        <div style="margin-top:24px; flex:1;">
+                            <div class="pl-sec-head"><span>Deposit &amp; Contribution Log</span></div>
+                            <table class="bud-table">
+                                <thead>
+                                    <tr>
+                                        <th style="width:18%;">Date</th>
+                                        <th style="width:44%;">Deposit Source / Note</th>
+                                        <th class="num" style="width:19%;">Deposit</th>
+                                        <th class="num" style="width:19%;">Running Balance</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td contenteditable="true">Jul 01, 2026</td><td contenteditable="true">Initial seed transfer from checking</td><td class="num" contenteditable="true">$500.00</td><td class="num" contenteditable="true">$500.00</td></tr>
+                                    <tr><td contenteditable="true">Aug 01, 2026</td><td contenteditable="true">Monthly salary auto-save</td><td class="num" contenteditable="true">$500.00</td><td class="num" contenteditable="true">$1,000.00</td></tr>
+                                    <tr><td contenteditable="true">Sep 01, 2026</td><td contenteditable="true">Monthly auto-save + side project bonus</td><td class="num" contenteditable="true">$750.00</td><td class="num" contenteditable="true">$1,750.00</td></tr>
+                                    <tr><td contenteditable="true">Oct 01, 2026</td><td contenteditable="true">Monthly salary auto-save</td><td class="num" contenteditable="true">$500.00</td><td class="num" contenteditable="true">$2,250.00</td></tr>
+                                    <tr><td contenteditable="true">Nov 01, 2026</td><td contenteditable="true">Monthly salary auto-save</td><td class="num" contenteditable="true">$500.00</td><td class="num" contenteditable="true">$2,750.00</td></tr>
+                                    <tr><td contenteditable="true">Dec 01, 2026</td><td contenteditable="true">Next scheduled transfer...</td><td class="num" contenteditable="true">$500.00</td><td class="num" contenteditable="true">$3,250.00</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="pl-footer">
+                            <span contenteditable="true">Pay yourself first &mdash; click blocks as you hit each milestone.</span>
+                            <span contenteditable="true">A4 Printable &bull; Savings Tracker</span>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const clearTicksBtn = document.getElementById('studio-clear-ticks-btn');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#7c3aed';
+        let activeFont = 'sans';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        }
+
+        function parseMoney(str) {
+            if (!str) return 0;
+            const cleaned = String(str).replace(/[^0-9.\-]/g, '');
+            const val = parseFloat(cleaned);
+            return Number.isFinite(val) ? val : 0;
+        }
+
+        function formatMoney(num, sym) {
+            const sign = num < 0 ? '-' : '';
+            const absVal = Math.round((Math.abs(num) + Number.EPSILON) * 100) / 100;
+            return sign + sym + absVal.toLocaleString('en-US', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
+
+        function recalcPlannerMetrics(sheet) {
+            if (!sheet) return;
+
+            // 1. Habit Tracker completion stats
+            if (sheet.hasAttribute('data-habit-sheet')) {
+                const allCells = sheet.querySelectorAll('[data-habit-cell="true"]');
+                const onCells = sheet.querySelectorAll('[data-habit-cell="true"].on');
+                const pct = allCells.length ? Math.round((onCells.length / allCells.length) * 100) : 0;
+                const doneEl = sheet.querySelector('[data-habit-done="true"]');
+                const totEl = sheet.querySelector('[data-habit-total="true"]');
+                const pctEl = sheet.querySelector('[data-habit-pct="true"]');
+                if (doneEl) doneEl.textContent = String(onCells.length);
+                if (totEl) totEl.textContent = String(allCells.length);
+                if (pctEl) pctEl.textContent = pct + '%';
+            }
+
+            // 2. Savings Goal visual blocks stats
+            if (sheet.hasAttribute('data-savings-sheet')) {
+                const allBlocks = sheet.querySelectorAll('[data-sav-block="true"]');
+                const filledBlocks = sheet.querySelectorAll('[data-sav-block="true"].filled');
+                const pct = allBlocks.length ? Math.round((filledBlocks.length / allBlocks.length) * 100) : 0;
+                const cntEl = sheet.querySelector('[data-sav-count="true"]');
+                const pctEl = sheet.querySelector('[data-sav-pct="true"]');
+                if (cntEl) cntEl.textContent = String(filledBlocks.length);
+                if (pctEl) pctEl.textContent = pct + '%';
+            }
+
+            // 3. Monthly Budget auto-calculation
+            if (sheet.hasAttribute('data-budget-sheet')) {
+                const sym = sheet.getAttribute('data-currency') || '$';
+                let inc = 0;
+                let exp = 0;
+                sheet.querySelectorAll('[data-bud-type="income"]').forEach(el => { inc += parseMoney(el.textContent); });
+                sheet.querySelectorAll('[data-bud-type="expense"]').forEach(el => { exp += parseMoney(el.textContent); });
+                const net = Math.round((inc - exp + Number.EPSILON) * 100) / 100;
+                const rate = inc > 0 ? ((net / inc) * 100).toFixed(1) : '0.0';
+
+                const incEl = sheet.querySelector('[data-bud-sum="income"]');
+                const expEl = sheet.querySelector('[data-bud-sum="expense"]');
+                const netEl = sheet.querySelector('[data-bud-sum="net"]');
+                const subInc = sheet.querySelector('[data-bud-sub="income"]');
+                const subExp = sheet.querySelector('[data-bud-sub="expense"]');
+                const rateEl = sheet.querySelector('[data-bud-rate="true"]');
+
+                if (incEl) incEl.textContent = formatMoney(inc, sym);
+                if (expEl) expEl.textContent = formatMoney(exp, sym);
+                if (netEl) netEl.textContent = formatMoney(net, sym);
+                if (subInc) subInc.textContent = formatMoney(inc, sym);
+                if (subExp) subExp.textContent = formatMoney(exp, sym);
+                if (rateEl) rateEl.textContent = rate + '% Saved';
+            }
+        }
+
+        function getSavedState(id) {
+            try {
+                const raw = localStorage.getItem(STORAGE_PREFIX + id);
+                return raw ? JSON.parse(raw) : null;
+            } catch (_) {
+                return null;
+            }
+        }
+
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            try {
+                localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({
+                    html: sheet.outerHTML,
+                    color: activeColor,
+                    font: activeFont
+                }));
+            } catch (_) {}
+        }
+
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.sans;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+
+        function wireSheetInteractions(sheet) {
+            if (!sheet) return;
+            let saveTimer = null;
+
+            sheet.addEventListener('input', () => {
+                recalcPlannerMetrics(sheet);
+                clearTimeout(saveTimer);
+                saveTimer = setTimeout(saveCurrentState, 300);
+            });
+
+            sheet.addEventListener('click', (e) => {
+                const box = e.target.closest('[data-check="true"]');
+                if (box) {
+                    box.classList.toggle('checked');
+                    const row = box.closest('.pl-check-row');
+                    if (row) row.classList.toggle('done', box.classList.contains('checked'));
+                    saveCurrentState();
+                    return;
+                }
+                const dot = e.target.closest('[data-dot="true"]');
+                if (dot) {
+                    dot.classList.toggle('filled');
+                    saveCurrentState();
+                    return;
+                }
+                const hCell = e.target.closest('[data-habit-cell="true"]');
+                if (hCell) {
+                    hCell.classList.toggle('on');
+                    recalcPlannerMetrics(sheet);
+                    saveCurrentState();
+                    return;
+                }
+                const sBlock = e.target.closest('[data-sav-block="true"]');
+                if (sBlock) {
+                    sBlock.classList.toggle('filled');
+                    recalcPlannerMetrics(sheet);
+                    saveCurrentState();
+                }
+            });
+
+            recalcPlannerMetrics(sheet);
+        }
+
+        function renderGallery() {
+            const list = activeFilter === 'all'
+                ? TEMPLATES
+                : TEMPLATES.filter(t => t.cat === activeFilter);
+
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay">
+                            <span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Print</span>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info">
+                            <h2>${tpl.name}</h2>
+                            <p>${tpl.desc}</p>
+                        </div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                const sheet = scaler.querySelector('.a4-sheet');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'sans');
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 794 ? Math.max(0.42, avail / 794) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(1123 * (1 - scale))}px` : '0';
+        }
+
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'sans';
+
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            wireSheetInteractions(sheet);
+
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+
+        filterPills.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterPills.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.cat;
+                renderGallery();
+            });
+        });
+
+        swatches.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeColor = btn.dataset.color;
+                swatches.forEach(s => s.classList.toggle('active', s === btn));
+                applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+                saveCurrentState();
+            });
+        });
+
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        });
+
+        clearTicksBtn.addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            sheet.querySelectorAll('[data-check="true"]').forEach(b => b.classList.remove('checked'));
+            sheet.querySelectorAll('.pl-check-row').forEach(r => r.classList.remove('done'));
+            sheet.querySelectorAll('[data-dot="true"]').forEach(d => d.classList.remove('filled'));
+            sheet.querySelectorAll('[data-habit-cell="true"]').forEach(c => c.classList.remove('on'));
+            sheet.querySelectorAll('[data-sav-block="true"]').forEach(b => b.classList.remove('filled'));
+            recalcPlannerMetrics(sheet);
+            saveCurrentState();
+            showToast('All checkboxes, dots & blocks cleared for blank printing!');
+        });
+
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'sans';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            wireSheetInteractions(sheet);
+            showToast('Planner restored to original sample.');
+        });
+
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            const text = sheet.innerText.replace(/\n{3,}/g, '\n\n').trim();
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('Planner text copied to clipboard!');
+            }).catch(() => {
+                showToast('Unable to copy automatically — select text to copy.');
+            });
+        });
+
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet || typeof window.html2canvas !== 'function') {
+                showToast('PNG renderer is loading, please try again in a second.');
+                return;
+            }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
+                studioPaperHost.style.transform = prevTransform;
+                const url = canvas.toDataURL('image/png');
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'planner'}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('High-res PNG downloaded!');
+            } catch (err) {
+                console.error(err);
+                showToast('PNG export failed — use Save PDF instead.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = origHtml;
+            }
+        });
+
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio();
+        });
+        window.addEventListener('resize', fitStudioPaper);
+
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>
