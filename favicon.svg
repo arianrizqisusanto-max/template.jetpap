@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Black background rounded square -->
+  <rect width="512" height="512" rx="80" ry="80" fill="#111111"/>
+
+  <!-- Bold orange lightning bolt - thick and visible even at 16px -->
+  <polygon points="296,40 148,284 236,284 216,472 364,228 272,228 296,40"
+           fill="#FF6B00"/>
+</svg>
