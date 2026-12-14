@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menus &amp; Price Lists — Free Editable A4 Templates | Jetpap</title>
+    <meta name="description" content="9 free, print-ready A4 menus and service price lists for cafes, restaurants, bakeries, cocktail bars, salons, barbershops, and creative studios. Click any item or price to edit live and export PDF or PNG.">
+    <link rel="canonical" href="https://template.jetpap.com/menus-pricelists">
+    <meta property="og:title" content="Menus & Price Lists — Free Editable A4 Templates | Jetpap">
+    <meta property="og:description" content="Click any menu or price list, edit dishes, services & pricing directly on A4 paper, and export clean print-ready PDF or PNG instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/menus-pricelists">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc; --surface: #ffffff; --ink: #0f172a; --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08); --brand-orange: #ee4d2d; --brand-blue: #2563eb; --brand-teal: #0f766e;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(15, 118, 110, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(180, 83, 9, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased;
+        }
+        .navbar { position: sticky; top: 0; z-index: 100; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+        .nav-inner { max-width: 1240px; margin: 0 auto; padding: 0.28rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+        .nav-left { display: flex; align-items: center; gap: 0.65rem; }
+        .brand { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 1.3rem; line-height: 1; color: var(--ink); letter-spacing: -0.02em; }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill { font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 800; line-height: 1; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-blue); background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.14rem 0.45rem; border-radius: 6px; }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb { font-size: 0.84rem; font-weight: 700; color: #334155; }
+        .nav-actions { display: flex; align-items: center; gap: 0.45rem; }
+        .nav-btn { display: inline-flex; align-items: center; gap: 0.38rem; padding: 0.26rem 0.72rem; border-radius: 8px; border: 1px solid var(--border); background: #ffffff; color: var(--ink); font-size: 0.8rem; font-weight: 700; line-height: 1.1; text-decoration: none; transition: all 0.18s ease; }
+        .nav-btn:hover { border-color: rgba(15, 118, 110, 0.4); color: var(--brand-teal); transform: translateY(-1px); }
+        .nav-btn.primary { background: #f0fdfa; border-color: #99f6e4; color: #0f766e; }
+
+        .page-bar { max-width: 1240px; width: 100%; margin: 0 auto; padding: 1rem 1.5rem 0.75rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; }
+        .page-bar-title { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+        .page-bar h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 900; letter-spacing: -0.025em; line-height: 1.15; }
+        .page-bar-hint { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+        .filter-pills { display: flex; flex-wrap: wrap; gap: 0.38rem; }
+        .filter-pill { border: 1px solid var(--border); background: #ffffff; color: #475569; font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 0.36rem 0.78rem; border-radius: 999px; cursor: pointer; transition: all 0.16s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .filter-pill:hover { border-color: #5eead4; color: var(--brand-teal); }
+        .filter-pill.active { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+        .filter-count { font-size: 0.68rem; opacity: 0.78; }
+
+        main { flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; padding: 0.25rem 1.5rem 2.5rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+        @media (max-width: 980px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 620px) { .gallery-grid { grid-template-columns: 1fr; } .nav-sep, .nav-crumb { display: none; } }
+
+        .tpl-showcase-card { background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04); transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease; cursor: pointer; }
+        .tpl-showcase-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1); border-color: rgba(15, 118, 110, 0.4); }
+        .thumb-stage { position: relative; height: 292px; background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%); overflow: hidden; display: flex; justify-content: center; padding-top: 14px; }
+        .thumb-paper-scaler { width: 794px; height: 1123px; transform: scale(0.325); transform-origin: top center; pointer-events: none; user-select: none; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22); border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0; }
+        .thumb-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14px; opacity: 0; transition: opacity 0.2s ease; }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill { background: #ffffff; color: #0f172a; font-weight: 800; font-size: 0.8rem; padding: 0.45rem 1rem; border-radius: 999px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); display: inline-flex; align-items: center; gap: 0.4rem; }
+        .thumb-cat-badge { position: absolute; top: 10px; left: 10px; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.52rem; border-radius: 6px; background: rgba(15, 23, 42, 0.82); color: #ffffff; backdrop-filter: blur(4px); }
+        .thumb-saved-dot { position: absolute; top: 10px; right: 10px; font-size: 0.65rem; font-weight: 700; padding: 0.18rem 0.48rem; border-radius: 6px; background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+        .card-foot { padding: 0.8rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.65rem; border-top: 1px solid rgba(15, 23, 42, 0.06); }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 { font-family: 'Outfit', sans-serif; font-size: 0.96rem; font-weight: 800; color: var(--ink); line-height: 1.2; }
+        .card-foot p { font-size: 0.76rem; color: var(--muted); margin-top: 0.16rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .card-use-btn { flex-shrink: 0; border: 1px solid #99f6e4; background: #f0fdfa; color: #0f766e; font-family: inherit; font-size: 0.76rem; font-weight: 800; padding: 0.36rem 0.72rem; border-radius: 8px; cursor: pointer; transition: all 0.16s ease; }
+        .tpl-showcase-card:hover .card-use-btn { background: var(--brand-teal); border-color: var(--brand-teal); color: #ffffff; }
+
+        /* =========================================================
+           A4 MENU & PRICE LIST TEMPLATES (794px x 1123px)
+           ========================================================= */
+        .a4-sheet {
+            --accent: #0f766e; --doc-font: 'Inter', sans-serif; --head-font: 'Playfair Display', Georgia, serif;
+            width: 794px; min-height: 1123px; background: #ffffff; color: #1e293b;
+            font-family: var(--doc-font); line-height: 1.48; position: relative; overflow: hidden;
+            display: flex; flex-direction: column;
+        }
+        .a4-sheet [contenteditable="true"] { outline: none; border-radius: 4px; transition: background 0.14s ease, box-shadow 0.14s ease; }
+        .a4-sheet [contenteditable="true"]:hover { background: rgba(15, 118, 110, 0.12); }
+        .a4-sheet [contenteditable="true"]:focus { background: rgba(15, 118, 110, 0.18); box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.35); }
+
+        .mn-cream { background: linear-gradient(180deg, #fffdf9 0%, #faf6ee 100%); padding: 42px 46px; flex: 1; display: flex; flex-direction: column; }
+        .mn-dark { background: #111827; color: #f8fafc; padding: 44px 48px; flex: 1; display: flex; flex-direction: column; }
+        .mn-clean { background: #ffffff; padding: 44px 48px; flex: 1; display: flex; flex-direction: column; }
+        .mn-frame { flex: 1; border: 2px solid var(--accent); padding: 34px 40px; display: flex; flex-direction: column; }
+        .mn-head { text-align: center; padding-bottom: 18px; border-bottom: 1.5px solid rgba(148, 163, 184, 0.35); }
+        .mn-kicker { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.24em; color: var(--accent); }
+        .mn-title { font-family: var(--head-font); font-size: 42px; font-weight: 800; line-height: 1.08; margin-top: 6px; letter-spacing: -0.01em; }
+        .mn-sub { font-size: 13px; color: #64748b; margin-top: 6px; }
+        .mn-dark .mn-sub { color: #94a3b8; }
+
+        .mn-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; margin-top: 24px; flex: 1; }
+        .mn-sec { margin-bottom: 22px; }
+        .mn-sec-title {
+            font-family: var(--head-font); font-size: 18px; font-weight: 800; color: var(--accent);
+            text-transform: uppercase; letter-spacing: 0.08em;
+            padding-bottom: 6px; border-bottom: 1.5px solid var(--accent); margin-bottom: 12px;
+        }
+        .mn-item { margin-bottom: 12px; }
+        .mn-item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+        .mn-item-name { font-weight: 700; font-size: 13.5px; color: #0f172a; }
+        .mn-dark .mn-item-name { color: #ffffff; }
+        .mn-item-dots { flex: 1; border-bottom: 1.5px dotted rgba(148, 163, 184, 0.55); margin: 0 4px; }
+        .mn-item-price { font-weight: 800; font-size: 13.5px; color: var(--accent); white-space: nowrap; }
+        .mn-item-desc { font-size: 11.6px; color: #64748b; margin-top: 2px; line-height: 1.45; }
+        .mn-dark .mn-item-desc { color: #94a3b8; }
+
+        .mn-tier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+        .mn-tier { border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 22px 18px; background: #ffffff; display: flex; flex-direction: column; }
+        .mn-tier.pop { border-color: var(--accent); background: #f8fafc; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06); }
+        .mn-tier-price { font-family: var(--head-font); font-size: 32px; font-weight: 900; color: var(--accent); margin: 8px 0 12px; }
+        .mn-tier ul { margin-left: 16px; font-size: 12.2px; color: #334155; line-height: 1.65; flex: 1; }
+
+        .mn-footer {
+            margin-top: auto; padding-top: 16px; border-top: 1px solid rgba(148, 163, 184, 0.35);
+            display: flex; justify-content: space-between; font-size: 11.5px; color: #64748b;
+        }
+        .mn-dark .mn-footer { color: #94a3b8; }
+
+        /* Studio Modal */
+        .studio-overlay { position: fixed; inset: 0; z-index: 9999; background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(6px); display: none; flex-direction: column; }
+        .studio-overlay.active { display: flex; }
+        .studio-topbar { background: #0f172a; color: #ffffff; padding: 0.55rem 1.15rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .studio-left { display: flex; align-items: center; gap: 0.65rem; }
+        .studio-title { font-family: 'Outfit', sans-serif; font-size: 0.98rem; font-weight: 800; }
+        .studio-tip { font-size: 0.74rem; color: #5eead4; background: rgba(15, 118, 110, 0.24); border: 1px solid rgba(94, 234, 212, 0.4); padding: 0.18rem 0.55rem; border-radius: 999px; font-weight: 600; }
+        .studio-controls { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .swatch-row { display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.08); padding: 4px 7px; border-radius: 999px; }
+        .swatch { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease; }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+        .studio-select { background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 8px; padding: 0.32rem 0.6rem; font-size: 0.78rem; font-weight: 600; font-family: inherit; cursor: pointer; outline: none; }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+        .studio-btn { border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.09); color: #ffffff; font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 0.38rem 0.72rem; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 0.36rem; transition: all 0.15s ease; }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.pdf { background: linear-gradient(135deg, #2563eb, #4f46e5); border-color: transparent; }
+        .studio-btn.png { background: linear-gradient(135deg, #10b981, #059669); border-color: transparent; }
+        .studio-btn.close-btn { background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.45); color: #fecaca; }
+        .studio-btn.close-btn:hover { background: #dc2626; color: #ffffff; }
+        .studio-canvas-scroll { flex: 1; overflow: auto; padding: 1.5rem 1rem 3rem; display: flex; justify-content: center; align-items: flex-start; }
+        .studio-paper-host { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); border-radius: 4px; overflow: hidden; transform-origin: top center; }
+
+        .toast { position: fixed; top: 64px; right: 20px; z-index: 10050; background: #0f172a; color: #ffffff; padding: 0.55rem 1rem; border-radius: 10px; font-size: 0.82rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28); display: none; align-items: center; gap: 0.45rem; }
+        .toast.show { display: flex; }
+        footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        @page { size: A4; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay { position: static !important; display: block !important; background: #ffffff !important; }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll { padding: 0 !important; overflow: visible !important; display: block !important; }
+            .studio-paper-host { box-shadow: none !important; transform: none !important; margin: 0 !important; }
+            .a4-sheet { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+            .a4-sheet [contenteditable="true"] { background: transparent !important; box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Menus &amp; Price Lists</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com/tools/qr-code" class="nav-btn primary"><i class="fa-solid fa-qrcode"></i> Menu QR Studio</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Menus &amp; Price Lists</h1>
+            <span class="page-bar-hint">Cafes, restaurants, salons &amp; service menus &rarr; edit items &amp; prices live &rarr; export PDF or PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="food">Food &amp; Drink <span class="filter-count">(4)</span></button>
+            <button type="button" class="filter-pill" data-cat="beauty">Salon &amp; Beauty <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="service">Packages &amp; Catering <span class="filter-count">(2)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Menu Editor">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Menu Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-i-cursor"></i> Click any dish, service or price to edit</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#0f766e" style="background:#0f766e;" aria-label="Teal"></button>
+                    <button type="button" class="swatch" data-color="#b45309" style="background:#b45309;" aria-label="Warm Gold"></button>
+                    <button type="button" class="swatch" data-color="#be123c" style="background:#be123c;" aria-label="Rose"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#1e293b" style="background:#1e293b;" aria-label="Charcoal"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="editorial">Playfair Editorial</option>
+                    <option value="modern">Outfit Modern</option>
+                    <option value="clean">Inter Minimal</option>
+                </select>
+                <button type="button" class="studio-btn" id="studio-copy-btn"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Save PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_menu_v1_';
+        const FONT_PRESETS = {
+            editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
+            modern: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" }
+        };
+
+        function menuItem(name, price, desc) {
+            return `
+                <div class="mn-item">
+                    <div class="mn-item-top">
+                        <span class="mn-item-name" contenteditable="true">${name}</span>
+                        <span class="mn-item-dots"></span>
+                        <span class="mn-item-price" contenteditable="true">${price}</span>
+                    </div>
+                    ${desc ? `<div class="mn-item-desc" contenteditable="true">${desc}</div>` : ''}
+                </div>`;
+        }
+
+        const TEMPLATES = [
+            {
+                id: 'menu-cafe',
+                name: 'Artisan Cafe & Espresso Menu',
+                cat: 'food',
+                catLabel: 'Cafe Menu',
+                desc: 'Warm parchment coffeehouse menu with espresso, iced & pastry sections.',
+                defaultColor: '#b45309',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-cream">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">SMALL-BATCH ROASTERY &bull; EST. 2021</div>
+                                <div class="mn-title" contenteditable="true">VERDANT COFFEE</div>
+                                <div class="mn-sub" contenteditable="true">312 Hawthorne Blvd, Portland &bull; Daily 7:00 AM &ndash; 6:00 PM &bull; Free Wi-Fi</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Espresso Bar</div>
+                                        ${menuItem('Double Espresso', '$3.75', 'House single-origin Ethiopian & Colombian blend')}
+                                        ${menuItem('Americano', '$4.00', 'Double shot over hot filtered water')}
+                                        ${menuItem('Cortado', '$4.50', 'Equal parts espresso and silky steamed milk')}
+                                        ${menuItem('Flat White', '$4.95', 'Velvety microfoam with double ristretto')}
+                                        ${menuItem('Honey Cinnamon Latte', '$5.75', 'Local wildflower honey & organic Ceylon cinnamon')}
+                                        ${menuItem('House Mocha', '$5.95', '70% single-origin dark chocolate ganache')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Cold &amp; Matcha</div>
+                                        ${menuItem('24-Hour Cold Brew', '$4.75', 'Smooth chocolate notes served over clear ice')}
+                                        ${menuItem('Iced Vanilla Oat Latte', '$6.25', 'House-made Madagascar vanilla bean syrup')}
+                                        ${menuItem('Ceremonial Uji Matcha', '$5.95', 'Whisked to order, hot or iced')}
+                                        ${menuItem('Espresso Tonic', '$5.50', 'Botanical tonic water & orange twist')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Morning Bakery</div>
+                                        ${menuItem('Butter Croissant', '$4.50', 'Baked fresh at 6 AM with Normandy butter')}
+                                        ${menuItem('Cardamom Morning Bun', '$4.95', 'Flaky pastry rolled in orange zest & sugar')}
+                                        ${menuItem('Blueberry Lemon Scone', '$4.25', 'Wild Maine blueberries & citrus glaze')}
+                                        ${menuItem('Banana Espresso Loaf', '$4.75', 'Toasted walnut crumble, served warm')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">All-Day Toasts</div>
+                                        ${menuItem('Avocado Sourdough', '$11.50', 'Chili flakes, flaky sea salt, radish & lemon')}
+                                        ${menuItem('Smoked Salmon Bagel', '$13.50', 'Whipped herb cream cheese, capers & dill')}
+                                        ${menuItem('Brioche Egg Sandwich', '$10.50', 'Soft-folded eggs, aged cheddar & garlic aioli')}
+                                    </div>
+                                    <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; font-size:11.8px; color:#475569;" contenteditable="true">
+                                        <strong>Add-Ons:</strong> Oat / Almond Milk +$0.75 &bull; Extra Shot +$1.25 &bull; House Syrups +$0.75
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Please inform your barista of any food allergies.</span>
+                                <span contenteditable="true">@verdantroasters</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-bistro',
+                name: 'Fine Bistro Dinner Menu',
+                cat: 'food',
+                catLabel: 'Restaurant',
+                desc: 'Classic two-column bistro dinner menu with starters, mains & desserts.',
+                defaultColor: '#1e293b',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-clean">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">SEASONAL KITCHEN &bull; DINNER MENU</div>
+                                <div class="mn-title" contenteditable="true">BISTRO MARLOWE</div>
+                                <div class="mn-sub" contenteditable="true">Wood-Fired Classics &amp; Coastal Produce &bull; Served 5:00 PM &ndash; 10:30 PM</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Small Plates</div>
+                                        ${menuItem('Burrata &amp; Heirloom Tomato (V)', '$16', 'Aged balsamic, basil oil &amp; grilled sourdough')}
+                                        ${menuItem('Crispy Calamari', '$15', 'Preserved lemon aioli &amp; charred shishito')}
+                                        ${menuItem('French Onion Soup', '$14', 'Caramelized shallots &amp; melted Gruyere crouton')}
+                                        ${menuItem('Steak Tartare', '$19', 'Hand-cut prime tenderloin, shallots &amp; crisp brioche')}
+                                        ${menuItem('Little Gem Caesar', '$13', 'Parmigiano-Reggiano, garlic crumbs &amp; white anchovy')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Shared Sides</div>
+                                        ${menuItem('Truffle Pommes Frites', '$10', 'Rosemary sea salt &amp; roasted garlic dip')}
+                                        ${menuItem('Charred Broccolini (GF)', '$11', 'Toasted almonds &amp; Calabrian chili butter')}
+                                        ${menuItem('Whipped Yukon Mash', '$9', 'Cultured butter &amp; fresh chives')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Main Courses</div>
+                                        ${menuItem('Pan-Seared Wild Salmon (GF)', '$32', 'Saffron fennel broth, fingerling potatoes &amp; herbs')}
+                                        ${menuItem('12oz Prime Ribeye Frites', '$48', 'Herb compound butter, red wine jus &amp; crisp fries')}
+                                        ${menuItem('Wild Mushroom Risotto (V)', '$27', 'Porcini, chanterelles, thyme &amp; aged pecorino')}
+                                        ${menuItem('Herb-Roasted Half Chicken', '$29', 'Pan drippings, heirloom carrots &amp; charred lemon')}
+                                        ${menuItem('Rigatoni Alla Vodka', '$24', 'Calabrian chili, San Marzano tomato &amp; whipped ricotta')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Desserts</div>
+                                        ${menuItem('Vanilla Bean Creme Brulee', '$12', 'Caramelized sugar crust &amp; fresh berries')}
+                                        ${menuItem('Valrhona Chocolate Torte', '$13', 'Espresso creme anglaise &amp; flaky salt')}
+                                        ${menuItem('House Tiramisu', '$12', 'Savoiardi soaked in espresso &amp; mascarpone')}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">(V) Vegetarian &bull; (GF) Gluten-Free &bull; 18% gratuity for parties of 6+</span>
+                                <span contenteditable="true">bistromarlowe.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-bakery',
+                name: 'Artisan Bakery & Cake Price List',
+                cat: 'food',
+                catLabel: 'Bakery',
+                desc: 'Custom cake sizes, cupcake boxes & celebration pastry price sheet.',
+                defaultColor: '#be123c',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-cream">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">HANDCRAFTED CUSTOM CAKES &amp; PASTRIES</div>
+                                <div class="mn-title" contenteditable="true">SWEET PETAL BAKERY</div>
+                                <div class="mn-sub" contenteditable="true">Made To Order With Real Butter &amp; Organic Ingredients &bull; 48h Advance Notice</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Signature Layer Cakes</div>
+                                        ${menuItem('6" Classic Round (Serves 8&ndash;10)', '$58', '3 layers of sponge with Swiss meringue buttercream')}
+                                        ${menuItem('8" Celebration (Serves 16&ndash;20)', '$85', 'Choice of signature flavor + custom script message')}
+                                        ${menuItem('10" Party Cake (Serves 28&ndash;35)', '$125', 'Ideal for birthdays, showers &amp; milestones')}
+                                        ${menuItem('2-Tier Event Cake (Serves 45+)', 'From $240', 'Custom floral styling &amp; tasting consultation')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Popular Flavors</div>
+                                        <p style="font-size:12.4px; color:#475569; line-height:1.75;" contenteditable="true">
+                                            &bull; Madagascar Vanilla &amp; Fresh Strawberry Compote<br>
+                                            &bull; Triple Belgian Dark Chocolate &amp; Espresso<br>
+                                            &bull; Lemon Elderflower &amp; Mascarpone Cream<br>
+                                            &bull; Red Velvet with Whipped Cream Cheese Frosting<br>
+                                            &bull; Pistachio Rosewater &amp; Raspberry Jam
+                                        </p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Cupcake &amp; Treat Boxes</div>
+                                        ${menuItem('Box of 6 Gourmet Cupcakes', '$26', 'Up to 2 flavors, hand-piped buttercream swirls')}
+                                        ${menuItem('Box of 12 Gourmet Cupcakes', '$48', 'Up to 3 flavors, gold-leaf accent optional')}
+                                        ${menuItem('French Macaron Gift Box (12)', '$34', 'Assorted seasonal ganache fillings')}
+                                        ${menuItem('Brown Butter Cookie Box (10)', '$32', 'Sea salt chocolate chunk &amp; matcha white choc')}
+                                        ${menuItem('Mini Dessert Platter (24 pcs)', '$78', 'Tarts, brownie bites &amp; macarons for events')}
+                                    </div>
+                                    <div style="background:#ffffff; border:1.5px solid #e2e8f0; border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px;">
+                                        <div style="font-weight:800; font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent);" contenteditable="true">How To Order</div>
+                                        <p style="font-size:12px; color:#475569; margin-top:4px; line-height:1.6;" contenteditable="true">
+                                            DM @sweetpetalbakery or email orders@sweetpetalbakery.com with your date, size, and flavor. 50% deposit secures your baking slot.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Gluten-free &amp; vegan sponge options available (+$10)</span>
+                                <span contenteditable="true">Pickup: Tue &ndash; Sun 9AM &ndash; 5PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-bar',
+                name: 'Craft Cocktail & Lounge Menu',
+                cat: 'food',
+                catLabel: 'Bar & Drinks',
+                desc: 'Moody midnight bar menu for house cocktails, zero-proof & bar bites.',
+                defaultColor: '#d97706',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-dark">
+                        <div class="mn-frame" style="border-color:var(--accent);">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">CRAFT COCKTAILS &bull; LATE NIGHT LOUNGE</div>
+                                <div class="mn-title" style="color:#ffffff;" contenteditable="true">THE VELVET ROOM</div>
+                                <div class="mn-sub" contenteditable="true">Happy Hour Tue &ndash; Fri 5:00 PM &ndash; 7:00 PM &bull; Live Vinyl Sets Nightly</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">House Signatures</div>
+                                        ${menuItem('Smoked Maple Old Fashioned', '$17', 'Small-batch bourbon, Vermont maple, cedar smoke')}
+                                        ${menuItem('Yuzu Basil Gimlet', '$16', 'Botanical gin, fresh yuzu, Thai basil &amp; lime')}
+                                        ${menuItem('Espresso Velvet Martini', '$16', 'Cold brew concentrate, vodka &amp; salted caramel')}
+                                        ${menuItem('Spiced Mezcal Paloma', '$17', 'Artisanal mezcal, ruby grapefruit, Tajin rim')}
+                                        ${menuItem('Midnight Negroni', '$16', 'Barrel-aged gin, Campari &amp; espresso vermouth')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Zero-Proof Elixirs</div>
+                                        ${menuItem('Cucumber Mint Spritz', '$11', 'Seedlip Garden, elderflower tonic &amp; lime')}
+                                        ${menuItem('Hibiscus Ginger Mule', '$11', 'Cold-steeped hibiscus tea &amp; fiery ginger beer')}
+                                        ${menuItem('Blood Orange Bitter', '$12', 'Italian non-alcoholic aperitivo &amp; soda')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Wine &amp; Draft</div>
+                                        ${menuItem('Prosecco Brut (Veneto)', '$13 / $48', 'Crisp green apple, pear &amp; fine bubbles')}
+                                        ${menuItem('Sauvignon Blanc (Marlborough)', '$14 / $52', 'Zesty citrus, passionfruit &amp; mineral finish')}
+                                        ${menuItem('Pinot Noir (Willamette Valley)', '$16 / $60', 'Dark cherry, forest floor &amp; velvety oak')}
+                                        ${menuItem('Local Rotating Craft IPA', '$9', '16oz draft pour &mdash; ask your bartender')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Late-Night Bites</div>
+                                        ${menuItem('Artisan Cheese &amp; Charcuterie', '$24', '3 cheeses, prosciutto, fig jam &amp; crostini')}
+                                        ${menuItem('Wagyu Beef Sliders (3)', '$19', 'Caramelized onions, aged cheddar &amp; brioche')}
+                                        ${menuItem('Marinated Olives &amp; Almonds', '$10', 'Citrus peel, rosemary &amp; smoked paprika')}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Please enjoy responsibly &bull; 240 Mercer St, New York</span>
+                                <span contenteditable="true">@thevelvetroomny</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-salon',
+                name: 'Luxury Salon & Spa Menu',
+                cat: 'beauty',
+                catLabel: 'Salon & Spa',
+                desc: 'Serene hair, facial & massage service menu with session durations.',
+                defaultColor: '#0f766e',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-cream" style="background:#fdfcfb;">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">HAIR STUDIO &amp; BOTANICAL SPA</div>
+                                <div class="mn-title" contenteditable="true">SERENE ATELIER</div>
+                                <div class="mn-sub" contenteditable="true">Complimentary Scalp Massage &amp; Herbal Tea Included With Every Visit</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Hair &amp; Styling</div>
+                                        ${menuItem('Signature Cut &amp; Blowout (60m)', '$85', 'Precision consultation, wash, cut &amp; round-brush finish')}
+                                        ${menuItem('Luxury Blowout &amp; Waves (45m)', '$60', 'Long-lasting volume or effortless beach waves')}
+                                        ${menuItem('Dimensional Balayage (180m)', '$245', 'Hand-painted highlights, gloss toner &amp; Olaplex')}
+                                        ${menuItem('Full Gloss / Root Refresh (90m)', '$115', 'Ammonia-free shine color &amp; conditioning mask')}
+                                        ${menuItem('Keratin Smoothing Ritual (150m)', '$290', 'Frizz-free silkiness lasting up to 4 months')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Massage Therapy</div>
+                                        ${menuItem('Aromatherapy Relaxation (60m)', '$110', 'Warm botanical oils &amp; gentle Swedish strokes')}
+                                        ${menuItem('Deep Tissue Recovery (60m / 90m)', '$130 / $180', 'Targeted myofascial release for neck &amp; back')}
+                                        ${menuItem('Hot Basalt Stone Therapy (75m)', '$150', 'Heated river stones melting deep tension')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Clinical Facials</div>
+                                        ${menuItem('Botanical Glow Facial (60m)', '$125', 'Enzyme exfoliation, extractions &amp; lymphatic massage')}
+                                        ${menuItem('Hydra-Infusion Renewal (75m)', '$165', 'Deep pore cleanse, hyaluronic serum &amp; LED therapy')}
+                                        ${menuItem('Sculpting Gua Sha Facial (60m)', '$140', 'Buccal &amp; lifting massage for radiant contour')}
+                                        ${menuItem('Express Dermaplane Glow (35m)', '$80', 'Instant smooth texture &amp; vitamin C mask')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Spa Day Packages</div>
+                                        ${menuItem('The Half-Day Reset (2.5 hrs)', '$235', '60m Facial + 60m Massage + Signature Blowout')}
+                                        ${menuItem('Bridal Glow Prep (3 hrs)', '$310', 'Hydra Facial + Hair Trial + Brow Sculpt')}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Book online: sereneatelier.com &bull; (415) 555-0162</span>
+                                <span contenteditable="true">24h cancellation policy applies</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-barber',
+                name: 'Classic Barbershop Price Board',
+                cat: 'beauty',
+                catLabel: 'Barbershop',
+                desc: 'Sharp dark wall-ready barbershop grooming & shave price sheet.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-dark">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">TRADITIONAL GROOMING &bull; WALK-INS WELCOME</div>
+                                <div class="mn-title" style="color:#ffffff; font-family:'Outfit', sans-serif; font-weight:900;" contenteditable="true">IRONWOOD BARBERS</div>
+                                <div class="mn-sub" contenteditable="true">Tue &ndash; Sat 9:00 AM &ndash; 7:00 PM &bull; Cold Brew &amp; Hot Towel Finish Included</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Haircuts</div>
+                                        ${menuItem('Classic Scissor / Clipper Cut', '$42', 'Precision cut, straight-razor neck shave &amp; styling')}
+                                        ${menuItem('Skin Fade / Taper Fade', '$48', 'Zero-gap seamless blend &amp; detailed line-up')}
+                                        ${menuItem('Buzz Cut &amp; Line-Up', '$28', 'All-over guard cut + crisp razor edges')}
+                                        ${menuItem('Junior / Student Cut (Under 14)', '$30', 'Clean tailored cut for young gentlemen')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Beard &amp; Shave</div>
+                                        ${menuItem('Beard Sculpt &amp; Razor Line-Up', '$26', 'Clipper shape, hot towel &amp; cedarwood beard oil')}
+                                        ${menuItem('Traditional Hot Towel Shave', '$45', 'Rich badger lather, 2-pass straight razor &amp; balm')}
+                                        ${menuItem('Gray Blending Camouflage', '$35', 'Natural 10-minute wash-in tone refresh')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Signature Combos</div>
+                                        ${menuItem('The Executive (Cut + Beard)', '$64', 'Full precision haircut + hot towel beard sculpt')}
+                                        ${menuItem('The Gentleman (Cut + Shave)', '$80', 'Our signature 75-minute complete grooming ritual')}
+                                        ${menuItem('Father &amp; Son Duo', '$66', '1 Classic Cut + 1 Junior Cut booked together')}
+                                    </div>
+                                    <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16); border-left:4px solid var(--accent); border-radius:10px; padding:16px;">
+                                        <div style="font-weight:800; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent);" contenteditable="true">Monthly Grooming Club</div>
+                                        <div style="font-family:'Outfit', sans-serif; font-size:26px; font-weight:900; margin-top:4px;" contenteditable="true">$89 / Month</div>
+                                        <p style="font-size:12px; color:#cbd5e1; margin-top:4px; line-height:1.55;" contenteditable="true">Unlimited haircuts &amp; neck cleanups every month plus 15% off pomades &amp; beard oils.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Book at ironwoodbarbers.com &bull; (512) 555-0188</span>
+                                <span contenteditable="true">418 South Congress Ave, Austin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-nails',
+                name: 'Nail & Lash Studio Price List',
+                cat: 'beauty',
+                catLabel: 'Nails & Lashes',
+                desc: 'Clean modern manicure, builder gel, nail art & lash service sheet.',
+                defaultColor: '#be123c',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-clean">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">BOUTIQUE NAIL &amp; LASH BAR</div>
+                                <div class="mn-title" contenteditable="true">BLUSH &amp; POLISH</div>
+                                <div class="mn-sub" contenteditable="true">Hospital-Grade Sterilization &bull; Non-Toxic Japanese &amp; Korean Soft Gels</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Manicure &amp; Gel</div>
+                                        ${menuItem('Classic Dry Manicure', '$35', 'Russian cuticle care, shape, buff &amp; sheer polish')}
+                                        ${menuItem('Signature Gel Manicure', '$52', 'High-gloss LED gel lasting 2&ndash;3 weeks')}
+                                        ${menuItem('Structured BIAB Overlay', '$68', 'Builder gel strength layer for natural nail growth')}
+                                        ${menuItem('Gel-X Soft Extensions', '$82', 'Full-cover soak-off extensions in any shape')}
+                                        ${menuItem('Gentle Soak-Off Removal', '$18', 'Free with any new gel or Gel-X set')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Nail Art Add-Ons</div>
+                                        ${menuItem('Tier 1 &bull; French / Chrome / Aura', '+$18', 'Clean micro-French tips or glazed pearl chrome')}
+                                        ${menuItem('Tier 2 &bull; Custom 3D / Florals', '+$32', 'Hand-painted botanicals, cat-eye or sculpted charms')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Pedicure Rituals</div>
+                                        ${menuItem('Essential Gel Pedicure', '$65', 'Warm soak, cuticle work, callus buff &amp; gel color')}
+                                        ${menuItem('Botanical Spa Pedicure', '$85', 'Sugar scrub, clay mask, hot towel &amp; 15m massage')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Lashes &amp; Brows</div>
+                                        ${menuItem('Keratin Lash Lift &amp; Tint', '$95', 'Natural curled lashes lasting 6&ndash;8 weeks')}
+                                        ${menuItem('Classic Lash Extensions', '$145', 'Soft 1:1 natural fullness (Fill $75)')}
+                                        ${menuItem('Brow Lamination &amp; Wax', '$80', 'Fluffy sculpted shape with nourishing serum')}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Appointments: blushandpolish.co &bull; @blushandpolish</span>
+                                <span contenteditable="true">7-day complimentary chip repair guarantee</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'price-photo',
+                name: 'Photography Packages Sheet',
+                cat: 'service',
+                catLabel: 'Service Pricing',
+                desc: '3-tier photography investment guide with add-ons & booking terms.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-clean">
+                        <div class="mn-head" style="border-bottom:2px solid var(--accent);">
+                            <div class="mn-kicker" contenteditable="true">2027 INVESTMENT &amp; PACKAGES GUIDE</div>
+                            <div class="mn-title" contenteditable="true">HANNAH BROOKS PHOTOGRAPHY</div>
+                            <div class="mn-sub" contenteditable="true">Editorial Weddings, Brands &amp; Portraits &bull; Based in London &amp; Available Worldwide</div>
+                        </div>
+
+                        <div class="mn-tier-grid">
+                            <div class="mn-tier">
+                                <div class="mn-kicker" contenteditable="true">PACKAGE 01</div>
+                                <div style="font-family:var(--head-font); font-size:21px; font-weight:800; margin-top:4px;" contenteditable="true">Essential</div>
+                                <div class="mn-tier-price" contenteditable="true">$1,450</div>
+                                <ul>
+                                    <li contenteditable="true">4 hours continuous coverage</li>
+                                    <li contenteditable="true">1 lead photographer</li>
+                                    <li contenteditable="true">250+ edited hi-res photos</li>
+                                    <li contenteditable="true">Online private gallery (1 yr)</li>
+                                    <li contenteditable="true">Full print &amp; personal rights</li>
+                                </ul>
+                            </div>
+                            <div class="mn-tier pop">
+                                <div class="mn-kicker" contenteditable="true">MOST POPULAR</div>
+                                <div style="font-family:var(--head-font); font-size:21px; font-weight:800; margin-top:4px;" contenteditable="true">Signature</div>
+                                <div class="mn-tier-price" contenteditable="true">$2,600</div>
+                                <ul>
+                                    <li contenteditable="true">8 hours full-day coverage</li>
+                                    <li contenteditable="true">Lead + 2nd photographer</li>
+                                    <li contenteditable="true">550+ edited hi-res photos</li>
+                                    <li contenteditable="true">48-hour sneak peek (30 pics)</li>
+                                    <li contenteditable="true">Complimentary engagement shoot</li>
+                                </ul>
+                            </div>
+                            <div class="mn-tier">
+                                <div class="mn-kicker" contenteditable="true">PACKAGE 03</div>
+                                <div style="font-family:var(--head-font); font-size:21px; font-weight:800; margin-top:4px;" contenteditable="true">Heirloom</div>
+                                <div class="mn-tier-price" contenteditable="true">$3,900</div>
+                                <ul>
+                                    <li contenteditable="true">10 hours + rehearsal dinner</li>
+                                    <li contenteditable="true">2 photographers + 35mm film</li>
+                                    <li contenteditable="true">800+ edited hi-res photos</li>
+                                    <li contenteditable="true">12&times;12 linen hardcover album</li>
+                                    <li contenteditable="true">Priority 14-day full delivery</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="mn-2col" style="margin-top:26px;">
+                            <div>
+                                <div class="mn-sec-title" contenteditable="true">Popular Add-Ons</div>
+                                ${menuItem('Additional Hour of Coverage', '$320 / hr', '')}
+                                ${menuItem('35mm Analog Film Roll Pack (3 Rolls)', '$250', '')}
+                                ${menuItem('Fine Art Linen Photo Album', '$480', '')}
+                                ${menuItem('Express 72-Hour Full Gallery', '$350', '')}
+                            </div>
+                            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:18px 20px;">
+                                <div class="mn-sec-title" style="margin-bottom:8px;" contenteditable="true">Booking &amp; Timeline</div>
+                                <p style="font-size:12.5px; color:#475569; line-height:1.7;" contenteditable="true">
+                                    <strong>1. Inquiry:</strong> Confirm date availability via email.<br>
+                                    <strong>2. Reserve:</strong> 30% retainer + signed digital agreement locks your date.<br>
+                                    <strong>3. Delivery:</strong> Curated online gallery delivered within 3 weeks.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mn-footer">
+                            <span contenteditable="true">hello@hannahbrooks.photo &bull; hannahbrooks.photo</span>
+                            <span contenteditable="true">Valid for 2027 bookings</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'menu-catering',
+                name: 'Catering & Event Menu Sheet',
+                cat: 'service',
+                catLabel: 'Catering',
+                desc: 'Per-guest corporate lunch & wedding catering menu with booking terms.',
+                defaultColor: '#0f766e',
+                html: `
+                <div class="a4-sheet">
+                    <div class="mn-cream">
+                        <div class="mn-frame">
+                            <div class="mn-head">
+                                <div class="mn-kicker" contenteditable="true">CORPORATE &amp; PRIVATE EVENT CATERING</div>
+                                <div class="mn-title" contenteditable="true">HARVEST TABLE CATERING</div>
+                                <div class="mn-sub" contenteditable="true">Minimum 15 Guests &bull; Includes Eco Plates, Napkins, Serving Utensils &amp; Setup</div>
+                            </div>
+                            <div class="mn-2col">
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Buffet Packages (Per Guest)</div>
+                                        ${menuItem('Executive Working Lunch', '$24 / pp', 'Artisan sandwich platter, seasonal salad, chips &amp; cookies')}
+                                        ${menuItem('Mediterranean Feast', '$34 / pp', 'Herb chicken &amp; falafel, saffron rice, hummus, pita &amp; greens')}
+                                        ${menuItem('Tuscan Harvest Buffet', '$38 / pp', 'Roasted salmon or braised beef, rigatoni, focaccia &amp; tiramisu')}
+                                        ${menuItem('All-Day Conference Fuel', '$46 / pp', 'Breakfast pastry bar + Hot lunch + Afternoon coffee &amp; fruit')}
+                                    </div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Beverage Service</div>
+                                        ${menuItem('Artisan Coffee &amp; Tea Urn (12 cups)', '$36', 'Cups, oat/dairy creamers &amp; raw sugar')}
+                                        ${menuItem('Sparkling Water &amp; Craft Sodas', '$4 / pp', 'Chilled assortment over ice')}
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="mn-sec">
+                                        <div class="mn-sec-title" contenteditable="true">Appetizer Platters (Serves 20)</div>
+                                        ${menuItem('Grazing Cheese &amp; Charcuterie', '$165', 'Artisan cheeses, cured meats, berries, nuts &amp; crackers')}
+                                        ${menuItem('Caprese &amp; Prosciutto Skewers', '$95', '40 skewers with aged balsamic glaze')}
+                                        ${menuItem('Smoked Salmon Blini Tray', '$120', '40 bites with dill creme fraiche &amp; capers')}
+                                        ${menuItem('Mini Dessert &amp; Tart Assortment', '$110', '48 bite-size brownies, lemon bars &amp; fruit tarts')}
+                                    </div>
+                                    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px;">
+                                        <div style="font-weight:800; font-size:12px; text-transform:uppercase; color:var(--accent);" contenteditable="true">Booking &amp; Delivery</div>
+                                        <p style="font-size:12px; color:#475569; margin-top:4px; line-height:1.6;" contenteditable="true">
+                                            Book at least 72 hours prior. Full vegan, halal &amp; gluten-free trays labeled clearly. Email catering@harvesttable.co or call (312) 555-0177.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mn-footer">
+                                <span contenteditable="true">Delivery &amp; chaffing dish setup fee: $45 flat within metro area</span>
+                                <span contenteditable="true">harvesttable.co</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#0f766e';
+        let activeFont = 'editorial';
+        let toastTimer = null;
+
+        function showToast(msg) { toastMsg.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600); }
+        function getSavedState(id) { try { const raw = localStorage.getItem(STORAGE_PREFIX + id); return raw ? JSON.parse(raw) : null; } catch (_) { return null; } }
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            try { localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({ html: sheet.outerHTML, color: activeColor, font: activeFont })); } catch (_) {}
+        }
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.editorial;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+        function renderGallery() {
+            const list = activeFilter === 'all' ? TEMPLATES : TEMPLATES.filter(t => t.cat === activeFilter);
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay"><span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Export</span></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info"><h2>${tpl.name}</h2><p>${tpl.desc}</p></div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'editorial');
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 794 ? Math.max(0.42, avail / 794) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(1123 * (1 - scale))}px` : '0';
+        }
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'editorial';
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => { clearTimeout(saveTimer); saveTimer = setTimeout(saveCurrentState, 350); });
+            }
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+        filterPills.forEach(btn => btn.addEventListener('click', () => {
+            filterPills.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeFilter = btn.dataset.cat;
+            renderGallery();
+        }));
+        swatches.forEach(btn => btn.addEventListener('click', () => {
+            activeColor = btn.dataset.color;
+            swatches.forEach(s => s.classList.toggle('active', s === btn));
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        }));
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        });
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'editorial';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => { clearTimeout(saveTimer); saveTimer = setTimeout(saveCurrentState, 350); });
+            }
+            showToast('Menu restored to original sample.');
+        });
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            navigator.clipboard.writeText(sheet.innerText.replace(/\n{3,}/g, '\n\n').trim()).then(() => showToast('Menu text copied!')).catch(() => showToast('Unable to copy automatically.'));
+        });
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet || typeof window.html2canvas !== 'function') { showToast('PNG renderer is loading, try again in a second.'); return; }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
+                studioPaperHost.style.transform = prevTransform;
+                const a = document.createElement('a');
+                a.href = canvas.toDataURL('image/png');
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'menu'}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('High-res PNG downloaded!');
+            } catch (err) { console.error(err); showToast('PNG export failed — use Save PDF instead.'); }
+            finally { btn.disabled = false; btn.innerHTML = origHtml; }
+        });
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio(); });
+        window.addEventListener('resize', fitStudioPaper);
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>

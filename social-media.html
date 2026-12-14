@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Kits — Free Editable Post Templates | Jetpap</title>
+    <meta name="description" content="9 free, scroll-stopping 1:1 Instagram, LinkedIn, and promo social media post templates. Click any text to edit live and download crisp 1440x1440 PNG or PDF — zero signup, no watermarks.">
+    <link rel="canonical" href="https://template.jetpap.com/social-media">
+    <meta property="og:title" content="Social Media Kits — Free Editable Post Templates | Jetpap">
+    <meta property="og:description" content="Click any social post, edit headlines & metrics directly on canvas, switch accent colors, and export crisp PNG instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/social-media">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-pink: #db2777;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(219, 39, 119, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(124, 58, 237, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .navbar {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1240px; margin: 0 auto; padding: 0.28rem 1.5rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+        }
+        .nav-left { display: flex; align-items: center; gap: 0.65rem; }
+        .brand {
+            display: inline-flex; align-items: center; gap: 0.45rem;
+            text-decoration: none; font-family: 'Outfit', sans-serif;
+            font-weight: 900; font-size: 1.3rem; line-height: 1; color: var(--ink); letter-spacing: -0.02em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 800; line-height: 1;
+            text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-blue);
+            background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.14rem 0.45rem; border-radius: 6px;
+        }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb { font-size: 0.84rem; font-weight: 700; color: #334155; }
+        .nav-actions { display: flex; align-items: center; gap: 0.45rem; }
+        .nav-btn {
+            display: inline-flex; align-items: center; gap: 0.38rem;
+            padding: 0.26rem 0.72rem; border-radius: 8px; border: 1px solid var(--border);
+            background: #ffffff; color: var(--ink); font-size: 0.8rem; font-weight: 700;
+            line-height: 1.1; text-decoration: none; transition: all 0.18s ease;
+        }
+        .nav-btn:hover { border-color: rgba(219, 39, 119, 0.38); color: var(--brand-pink); transform: translateY(-1px); }
+        .nav-btn.primary { background: #fdf2f8; border-color: #fbcfe8; color: #be185d; }
+
+        .page-bar {
+            max-width: 1240px; width: 100%; margin: 0 auto;
+            padding: 1rem 1.5rem 0.75rem;
+            display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;
+        }
+        .page-bar-title { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+        .page-bar h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 900; letter-spacing: -0.025em; line-height: 1.15; }
+        .page-bar-hint { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+        .filter-pills { display: flex; flex-wrap: wrap; gap: 0.38rem; }
+        .filter-pill {
+            border: 1px solid var(--border); background: #ffffff; color: #475569;
+            font-family: inherit; font-size: 0.78rem; font-weight: 700;
+            padding: 0.36rem 0.78rem; border-radius: 999px; cursor: pointer;
+            transition: all 0.16s ease; display: inline-flex; align-items: center; gap: 0.35rem;
+        }
+        .filter-pill:hover { border-color: #f9a8d4; color: var(--brand-pink); }
+        .filter-pill.active { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+        .filter-count { font-size: 0.68rem; opacity: 0.78; }
+
+        main { flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; padding: 0.25rem 1.5rem 2.5rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+        @media (max-width: 980px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 620px) { .gallery-grid { grid-template-columns: 1fr; } .nav-sep, .nav-crumb { display: none; } }
+
+        .tpl-showcase-card {
+            background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease; cursor: pointer;
+        }
+        .tpl-showcase-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1); border-color: rgba(219, 39, 119, 0.38); }
+
+        /* Scaled 1:1 Social Post Thumbnail Stage (720px -> ~274px) */
+        .thumb-stage {
+            position: relative; height: 298px;
+            background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+            overflow: hidden; display: flex; justify-content: center; align-items: center;
+        }
+        .thumb-paper-scaler {
+            width: 720px; height: 720px;
+            transform: scale(0.375); transform-origin: center center;
+            pointer-events: none; user-select: none;
+            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.24);
+            border-radius: 10px; overflow: hidden; background: #ffffff; flex-shrink: 0;
+        }
+        .thumb-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%);
+            display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14px;
+            opacity: 0; transition: opacity 0.2s ease;
+        }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill {
+            background: #ffffff; color: #0f172a; font-weight: 800; font-size: 0.8rem;
+            padding: 0.45rem 1rem; border-radius: 999px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            display: inline-flex; align-items: center; gap: 0.4rem;
+        }
+        .thumb-cat-badge {
+            position: absolute; top: 10px; left: 10px; font-size: 0.65rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.52rem; border-radius: 6px;
+            background: rgba(15, 23, 42, 0.82); color: #ffffff; backdrop-filter: blur(4px);
+        }
+        .thumb-saved-dot {
+            position: absolute; top: 10px; right: 10px; font-size: 0.65rem; font-weight: 700;
+            padding: 0.18rem 0.48rem; border-radius: 6px; background: #dcfce7; color: #15803d; border: 1px solid #86efac;
+        }
+        .card-foot {
+            padding: 0.8rem 1rem; display: flex; align-items: center; justify-content: space-between;
+            gap: 0.65rem; border-top: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 { font-family: 'Outfit', sans-serif; font-size: 0.96rem; font-weight: 800; color: var(--ink); line-height: 1.2; }
+        .card-foot p { font-size: 0.76rem; color: var(--muted); margin-top: 0.16rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .card-use-btn {
+            flex-shrink: 0; border: 1px solid #fbcfe8; background: #fdf2f8; color: #be185d;
+            font-family: inherit; font-size: 0.76rem; font-weight: 800; padding: 0.36rem 0.72rem;
+            border-radius: 8px; cursor: pointer; transition: all 0.16s ease;
+        }
+        .tpl-showcase-card:hover .card-use-btn { background: var(--brand-pink); border-color: var(--brand-pink); color: #ffffff; }
+
+        /* =========================================================
+           1:1 SOCIAL MEDIA POST CANVAS (720px x 720px -> 1440px PNG)
+           ========================================================= */
+        .social-canvas {
+            --accent: #db2777;
+            --doc-font: 'Inter', sans-serif;
+            --head-font: 'Outfit', sans-serif;
+            width: 720px; height: 720px;
+            background: #ffffff; color: #0f172a;
+            font-family: var(--doc-font);
+            position: relative; overflow: hidden;
+            display: flex; flex-direction: column;
+        }
+        .social-canvas [contenteditable="true"] {
+            outline: none; border-radius: 4px;
+            transition: background 0.14s ease, box-shadow 0.14s ease;
+        }
+        .social-canvas [contenteditable="true"]:hover { background: rgba(219, 39, 119, 0.12); }
+        .social-canvas [contenteditable="true"]:focus { background: rgba(219, 39, 119, 0.18); box-shadow: 0 0 0 2px rgba(219, 39, 119, 0.35); }
+
+        .sm-pad { padding: 54px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; position: relative; z-index: 2; }
+        .sm-dark {
+            background: radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.08), transparent 38%), #0f172a;
+            color: #ffffff;
+        }
+        .sm-accent-bg {
+            background: var(--accent);
+            color: #ffffff;
+        }
+        .sm-cream {
+            background: linear-gradient(145deg, #fffdf9 0%, #f8f5ef 100%);
+            color: #0f172a;
+        }
+        .sm-grid-bg {
+            background-color: #ffffff;
+            background-image: linear-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        .sm-pill {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: var(--accent); color: #ffffff;
+            font-family: var(--head-font); font-size: 13px; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.12em;
+            padding: 8px 18px; border-radius: 999px; align-self: flex-start;
+        }
+        .sm-pill-light {
+            background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+        }
+        .sm-pill-outline {
+            background: transparent; border: 2px solid var(--accent); color: var(--accent);
+        }
+        .sm-h1 {
+            font-family: var(--head-font); font-size: 62px; font-weight: 900;
+            line-height: 1.04; letter-spacing: -0.03em;
+        }
+        .sm-h2 {
+            font-family: var(--head-font); font-size: 46px; font-weight: 900;
+            line-height: 1.1; letter-spacing: -0.025em;
+        }
+        .sm-sub { font-size: 20px; line-height: 1.5; opacity: 0.86; }
+        .sm-foot {
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 15px; font-weight: 700; padding-top: 20px;
+            border-top: 1.5px solid rgba(148, 163, 184, 0.28);
+        }
+        .sm-step-list { display: flex; flex-direction: column; gap: 14px; }
+        .sm-step-item {
+            display: flex; align-items: flex-start; gap: 16px;
+            background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 16px 20px;
+        }
+        .sm-step-num {
+            width: 38px; height: 38px; border-radius: 10px; background: var(--accent); color: #ffffff;
+            font-family: var(--head-font); font-weight: 900; font-size: 18px;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        .sm-stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .sm-stat-card {
+            background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 14px; padding: 20px 16px;
+        }
+        .sm-stat-num { font-family: var(--head-font); font-size: 40px; font-weight: 900; line-height: 1; color: #ffffff; }
+        .sm-stat-lbl { font-size: 13px; color: #cbd5e1; margin-top: 6px; font-weight: 600; }
+
+        .sm-vs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+        .sm-vs-box { border-radius: 16px; padding: 24px 22px; }
+        .sm-vs-box.bad { background: #fef2f2; border: 2px solid #fecaca; }
+        .sm-vs-box.good { background: #ecfdf5; border: 2px solid #6ee7b7; }
+        .sm-vs-item { font-size: 16px; font-weight: 600; margin-top: 12px; line-height: 1.4; }
+
+        /* Studio Modal */
+        .studio-overlay {
+            position: fixed; inset: 0; z-index: 9999;
+            background: rgba(15, 23, 42, 0.82); backdrop-filter: blur(6px);
+            display: none; flex-direction: column;
+        }
+        .studio-overlay.active { display: flex; }
+        .studio-topbar {
+            background: #0f172a; color: #ffffff; padding: 0.55rem 1.15rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .studio-left { display: flex; align-items: center; gap: 0.65rem; }
+        .studio-title { font-family: 'Outfit', sans-serif; font-size: 0.98rem; font-weight: 800; }
+        .studio-tip {
+            font-size: 0.74rem; color: #f9a8d4; background: rgba(219, 39, 119, 0.2);
+            border: 1px solid rgba(244, 114, 182, 0.4); padding: 0.18rem 0.55rem; border-radius: 999px; font-weight: 600;
+        }
+        .studio-controls { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .swatch-row { display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.08); padding: 4px 7px; border-radius: 999px; }
+        .swatch { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease; }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+        .studio-select {
+            background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 8px; padding: 0.32rem 0.6rem; font-size: 0.78rem; font-weight: 600; font-family: inherit; cursor: pointer; outline: none;
+        }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+        .studio-btn {
+            border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.09); color: #ffffff;
+            font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 0.38rem 0.72rem; border-radius: 8px;
+            cursor: pointer; display: inline-flex; align-items: center; gap: 0.36rem; transition: all 0.15s ease;
+        }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.png { background: linear-gradient(135deg, #10b981, #059669); border-color: transparent; }
+        .studio-btn.pdf { background: linear-gradient(135deg, #2563eb, #4f46e5); border-color: transparent; }
+        .studio-btn.close-btn { background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.45); color: #fecaca; }
+        .studio-btn.close-btn:hover { background: #dc2626; color: #ffffff; }
+        .studio-canvas-scroll { flex: 1; overflow: auto; padding: 1.5rem 1rem 3rem; display: flex; justify-content: center; align-items: flex-start; }
+        .studio-paper-host { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48); border-radius: 8px; overflow: hidden; transform-origin: top center; }
+
+        .toast {
+            position: fixed; top: 64px; right: 20px; z-index: 10050;
+            background: #0f172a; color: #ffffff; padding: 0.55rem 1rem; border-radius: 10px;
+            font-size: 0.82rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+            display: none; align-items: center; gap: 0.45rem;
+        }
+        .toast.show { display: flex; }
+
+        footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        @page { size: 720px 720px; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay { position: static !important; display: block !important; background: #ffffff !important; }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll { padding: 0 !important; overflow: visible !important; display: block !important; }
+            .studio-paper-host { box-shadow: none !important; transform: none !important; margin: 0 !important; border-radius: 0 !important; }
+            .social-canvas { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+            .social-canvas [contenteditable="true"] { background: transparent !important; box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Social Media Kits</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com" class="nav-btn primary"><i class="fa-solid fa-bolt"></i> Jetpap Tools</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Social Media Kits</h1>
+            <span class="page-bar-hint">1:1 Instagram &amp; LinkedIn posts &rarr; click to edit live &rarr; download 1440&times;1440 PNG instantly</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="carousel">Carousels &amp; Tips <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="promo">Promos &amp; Launches <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="brand">Quotes &amp; LinkedIn <span class="filter-count">(3)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Social Post Studio">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Social Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-i-cursor"></i> Click any text on post to edit &bull; Exports 1440&times;1440 PNG</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#db2777" style="background:#db2777;" aria-label="Pink"></button>
+                    <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
+                    <button type="button" class="swatch" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
+                    <button type="button" class="swatch" data-color="#d97706" style="background:#d97706;" aria-label="Amber"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="bold">Outfit Bold</option>
+                    <option value="editorial">Playfair Editorial</option>
+                    <option value="clean">Inter Clean</option>
+                    <option value="tech">JetBrains Tech</option>
+                </select>
+                <button type="button" class="studio-btn" id="studio-copy-btn" title="Copy caption text"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn" title="Restore sample"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> Download PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_social_v1_';
+        const FONT_PRESETS = {
+            bold: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
+            clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" },
+            tech: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+        };
+
+        const TEMPLATES = [
+            {
+                id: 'sm-carousel-cover',
+                name: 'Carousel Hook Cover',
+                cat: 'carousel',
+                catLabel: 'Carousel Cover',
+                desc: 'Bold dark hook cover designed for high-save Instagram & LinkedIn carousels.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="social-canvas sm-dark">
+                    <div style="height:10px; background:var(--accent);"></div>
+                    <div class="sm-pad">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <span class="sm-pill" contenteditable="true">GROWTH PLAYBOOK &bull; 2027</span>
+                            <span style="font-size:15px; font-weight:700; color:#94a3b8;" contenteditable="true">01 / 07</span>
+                        </div>
+                        <div>
+                            <div class="sm-h1" contenteditable="true">7 Landing Page Fixes That Double Conversions</div>
+                            <p class="sm-sub" style="color:#cbd5e1; margin-top:22px;" contenteditable="true">Real A/B tested tweaks you can ship in 30 minutes &mdash; zero ad spend required.</p>
+                        </div>
+                        <div class="sm-foot" style="color:#e2e8f0;">
+                            <span contenteditable="true">@northstarlabs</span>
+                            <span style="background:var(--accent); color:#ffffff; padding:8px 18px; border-radius:999px; font-size:13px;" contenteditable="true">SWIPE LEFT &rarr;</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-3step-guide',
+                name: '3-Step Checklist Card',
+                cat: 'carousel',
+                catLabel: 'Educational Post',
+                desc: 'Grid-paper numbered checklist slide built for saves & shares.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="social-canvas sm-grid-bg">
+                    <div style="height:10px; background:var(--accent);"></div>
+                    <div class="sm-pad" style="padding:46px 50px;">
+                        <div>
+                            <span class="sm-pill sm-pill-outline" contenteditable="true">QUICK FRAMEWORK</span>
+                            <div class="sm-h2" style="margin-top:16px; color:#0f172a;" contenteditable="true">3 Steps To Ship Better Products Faster</div>
+                        </div>
+                        <div class="sm-step-list">
+                            <div class="sm-step-item">
+                                <span class="sm-step-num">1</span>
+                                <div>
+                                    <div style="font-weight:800; font-size:19px; color:#0f172a;" contenteditable="true">Cut Scope In Half First</div>
+                                    <div style="font-size:14.5px; color:#475569; margin-top:2px;" contenteditable="true">Ship the 20% core workflow users touch every single day.</div>
+                                </div>
+                            </div>
+                            <div class="sm-step-item">
+                                <span class="sm-step-num">2</span>
+                                <div>
+                                    <div style="font-weight:800; font-size:19px; color:#0f172a;" contenteditable="true">Test With 5 Real Users Early</div>
+                                    <div style="font-size:14.5px; color:#475569; margin-top:2px;" contenteditable="true">Watch where people hesitate before polishing edge cases.</div>
+                                </div>
+                            </div>
+                            <div class="sm-step-item">
+                                <span class="sm-step-num">3</span>
+                                <div>
+                                    <div style="font-weight:800; font-size:19px; color:#0f172a;" contenteditable="true">Automate Regression Checks</div>
+                                    <div style="font-size:14.5px; color:#475569; margin-top:2px;" contenteditable="true">Lock quality with E2E tests so every release stays calm.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sm-foot" style="color:#475569;">
+                            <span contenteditable="true">Bookmark this for your next sprint</span>
+                            <span style="color:var(--accent);" contenteditable="true">@claire.builds</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-before-after',
+                name: 'Stop Doing / Do Instead Card',
+                cat: 'carousel',
+                catLabel: 'Comparison Post',
+                desc: 'High-engagement Do vs. Don\'t side-by-side comparison graphic.',
+                defaultColor: '#059669',
+                html: `
+                <div class="social-canvas">
+                    <div class="sm-pad" style="padding:46px 48px;">
+                        <div style="text-align:center;">
+                            <span class="sm-pill" style="margin:0 auto;" contenteditable="true">COLD EMAIL UPGRADE</span>
+                            <div class="sm-h2" style="margin-top:14px;" contenteditable="true">Why Replies Jump 3&times;</div>
+                        </div>
+                        <div class="sm-vs-grid">
+                            <div class="sm-vs-box bad">
+                                <div style="font-family:var(--head-font); font-size:17px; font-weight:900; color:#dc2626; text-transform:uppercase; letter-spacing:0.06em;" contenteditable="true">&#10007; Stop Writing</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; "Hope this email finds you well..."</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; 4-paragraph company history</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; Vague "Can we hop on a 30-min call?"</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; Zero proof or relevant metric</div>
+                            </div>
+                            <div class="sm-vs-box good">
+                                <div style="font-family:var(--head-font); font-size:17px; font-weight:900; color:#059669; text-transform:uppercase; letter-spacing:0.06em;" contenteditable="true">&#10003; Write Instead</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; Specific observation about their site</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; 1-sentence outcome you delivered</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; Low-friction "Mind if I send a 2-min Loom?"</div>
+                                <div class="sm-vs-item" contenteditable="true">&bull; Under 75 words total</div>
+                            </div>
+                        </div>
+                        <div class="sm-foot" style="color:#475569;">
+                            <span contenteditable="true">Save &amp; share with your sales team</span>
+                            <span style="color:var(--accent);" contenteditable="true">@outboundcraft</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-flash-sale',
+                name: 'Flash Sale & Promo Card',
+                cat: 'promo',
+                catLabel: 'Promo Sale',
+                desc: 'High-impact bold accent sale post with coupon code & urgency bar.',
+                defaultColor: '#db2777',
+                html: `
+                <div class="social-canvas sm-accent-bg">
+                    <div class="sm-pad" style="text-align:center; align-items:center;">
+                        <span class="sm-pill sm-pill-light" style="align-self:center;" contenteditable="true">48-HOUR FLASH SALE</span>
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:132px; font-weight:900; line-height:0.9; letter-spacing:-0.04em;" contenteditable="true">40% OFF</div>
+                            <div style="font-family:var(--head-font); font-size:32px; font-weight:800; margin-top:14px; letter-spacing:0.04em; text-transform:uppercase;" contenteditable="true">ALL WINTER ESSENTIALS</div>
+                            <p style="font-size:18px; opacity:0.92; max-width:480px; margin:16px auto 0;" contenteditable="true">Upgrade your workspace &amp; everyday carry before Sunday midnight EST.</p>
+                        </div>
+                        <div style="background:#ffffff; color:#0f172a; border-radius:16px; padding:18px 36px; box-shadow:0 16px 32px rgba(0,0,0,0.18);">
+                            <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; color:#64748b;" contenteditable="true">USE CODE AT CHECKOUT</div>
+                            <div style="font-family:'JetBrains Mono', monospace; font-size:32px; font-weight:800; color:var(--accent); letter-spacing:0.12em; margin-top:2px;" contenteditable="true">WINTER40</div>
+                        </div>
+                        <div style="font-size:16px; font-weight:700; opacity:0.95;" contenteditable="true">Shop now at apexcloudretail.com &bull; Free shipping over $50</div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-product-launch',
+                name: 'Product Launch Drop',
+                cat: 'promo',
+                catLabel: 'Product Launch',
+                desc: 'Sleek dark launch announcement with 3 feature badges & release date.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="social-canvas sm-dark">
+                    <div class="sm-pad">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <span class="sm-pill" contenteditable="true">NEW RELEASE v3.0</span>
+                            <span style="font-size:14px; font-weight:700; color:#cbd5e1;" contenteditable="true">LIVE TODAY</span>
+                        </div>
+                        <div>
+                            <div class="sm-h1" style="font-size:58px;" contenteditable="true">Meet StudioFlow AI Workspace</div>
+                            <p class="sm-sub" style="color:#cbd5e1; margin-top:18px;" contenteditable="true">Design, edit, and export crisp client deliverables right in your browser &mdash; 10&times; faster.</p>
+                        </div>
+                        <div class="sm-stat-grid">
+                            <div class="sm-stat-card">
+                                <div class="sm-stat-num" style="color:#a78bfa;" contenteditable="true">100%</div>
+                                <div class="sm-stat-lbl" contenteditable="true">Browser Private</div>
+                            </div>
+                            <div class="sm-stat-card">
+                                <div class="sm-stat-num" style="color:#34d399;" contenteditable="true">0.4s</div>
+                                <div class="sm-stat-lbl" contenteditable="true">Instant Export</div>
+                            </div>
+                            <div class="sm-stat-card">
+                                <div class="sm-stat-num" style="color:#60a5fa;" contenteditable="true">Free</div>
+                                <div class="sm-stat-lbl" contenteditable="true">Zero Watermarks</div>
+                            </div>
+                        </div>
+                        <div class="sm-foot" style="color:#e2e8f0;">
+                            <span contenteditable="true">Try it free &rarr; studioflow.app</span>
+                            <span style="color:#a78bfa;" contenteditable="true">@studioflow</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-webinar-promo',
+                name: 'Live Webinar & Event Card',
+                cat: 'promo',
+                catLabel: 'Webinar Promo',
+                desc: 'Clean speaker & date announcement post for workshops & live streams.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="social-canvas sm-cream">
+                    <div style="height:12px; background:var(--accent);"></div>
+                    <div class="sm-pad">
+                        <span class="sm-pill" contenteditable="true">FREE LIVE WORKSHOP</span>
+                        <div>
+                            <div class="sm-h1" style="font-size:54px; color:#0f172a;" contenteditable="true">Build &amp; Ship Your First SaaS In 14 Days</div>
+                            <p class="sm-sub" style="color:#475569; margin-top:16px;" contenteditable="true">Live architecture breakdown, pricing strategy, and real Q&amp;A with zero fluff.</p>
+                        </div>
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+                            <div style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:14px; padding:18px 20px;">
+                                <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.12em; color:var(--accent);">HOSTED BY</div>
+                                <div style="font-family:var(--head-font); font-size:22px; font-weight:800; margin-top:4px;" contenteditable="true">Liam Mitchell</div>
+                                <div style="font-size:13.5px; color:#64748b;" contenteditable="true">Founder, Kinetic Studio</div>
+                            </div>
+                            <div style="background:#ffffff; border:1.5px solid #e2e8f0; border-radius:14px; padding:18px 20px;">
+                                <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.12em; color:var(--accent);">WHEN</div>
+                                <div style="font-family:var(--head-font); font-size:22px; font-weight:800; margin-top:4px;" contenteditable="true">Thu, Jan 22</div>
+                                <div style="font-size:13.5px; color:#64748b;" contenteditable="true">11:00 AM EST &bull; Zoom Live</div>
+                            </div>
+                        </div>
+                        <div class="sm-foot" style="color:#0f172a;">
+                            <span contenteditable="true">Save your free seat &rarr; link in bio</span>
+                            <span style="color:var(--accent);" contenteditable="true">Limited to 500</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-editorial-quote',
+                name: 'Editorial Quote Card',
+                cat: 'brand',
+                catLabel: 'Quote Graphic',
+                desc: 'Minimalist warm ivory typography quote for thought leadership.',
+                defaultColor: '#d97706',
+                html: `
+                <div class="social-canvas sm-cream">
+                    <div class="sm-pad" style="padding:62px;">
+                        <div style="font-family:'Playfair Display', serif; font-size:96px; line-height:0.6; color:var(--accent); font-weight:800;">&ldquo;</div>
+                        <div style="font-family:var(--head-font); font-size:44px; font-weight:700; line-height:1.25; color:#0f172a; letter-spacing:-0.015em;" contenteditable="true">
+                            Simplicity is not the absence of features &mdash; it is removing everything that stands between a user and their result.
+                        </div>
+                        <div>
+                            <div style="width:64px; height:4px; background:var(--accent); margin-bottom:18px; border-radius:99px;"></div>
+                            <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+                                <div>
+                                    <div style="font-family:'Outfit', sans-serif; font-size:20px; font-weight:800; color:#0f172a;" contenteditable="true">Claire Bennett</div>
+                                    <div style="font-size:14px; color:#64748b; font-weight:600;" contenteditable="true">Product Design Notes &bull; Issue #42</div>
+                                </div>
+                                <div style="font-size:14px; font-weight:700; color:var(--accent);" contenteditable="true">@clairebennett</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-client-review',
+                name: '5-Star Testimonial Spotlight',
+                cat: 'brand',
+                catLabel: 'Social Proof',
+                desc: 'Trust-building 5-star review graphic with metric highlight pill.',
+                defaultColor: '#059669',
+                html: `
+                <div class="social-canvas">
+                    <div style="height:12px; background:var(--accent);"></div>
+                    <div class="sm-pad" style="padding:52px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <div style="color:#f59e0b; font-size:26px; letter-spacing:4px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <span class="sm-pill" contenteditable="true">+34% CONVERSION</span>
+                        </div>
+                        <div style="background:#f8fafc; border:1.5px solid #e2e8f0; border-left:6px solid var(--accent); border-radius:16px; padding:34px 36px;">
+                            <p style="font-family:var(--head-font); font-size:31px; font-weight:700; line-height:1.36; color:#0f172a;" contenteditable="true">
+                                &ldquo;Northstar redesigned our entire checkout in three weeks. Activation jumped 34% in the first month and support tickets dropped in half.&rdquo;
+                            </p>
+                        </div>
+                        <div class="sm-foot" style="color:#0f172a; border-top:none; padding-top:0;">
+                            <div>
+                                <div style="font-family:'Outfit', sans-serif; font-size:21px; font-weight:800;" contenteditable="true">Rachel Morgan</div>
+                                <div style="font-size:14px; color:#64748b; font-weight:600;" contenteditable="true">VP Finance &bull; Apex Cloud Retail LLC</div>
+                            </div>
+                            <span style="font-size:14px; color:var(--accent); font-weight:800;" contenteditable="true">Verified Client</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sm-we-are-hiring',
+                name: 'LinkedIn We Are Hiring Card',
+                cat: 'brand',
+                catLabel: 'Hiring Post',
+                desc: 'Crisp remote hiring graphic for LinkedIn & X recruitment posts.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="social-canvas sm-dark">
+                    <div class="sm-pad">
+                        <span class="sm-pill" contenteditable="true">WE'RE HIRING &bull; REMOTE</span>
+                        <div>
+                            <div style="font-size:18px; font-weight:700; color:#93c5fd; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">OPEN ROLE</div>
+                            <div class="sm-h1" style="margin-top:8px;" contenteditable="true">Senior Product Designer</div>
+                            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:24px;">
+                                <span style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:700;" contenteditable="true">$135K &ndash; $165K USD</span>
+                                <span style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:700;" contenteditable="true">100% Remote (US/EU)</span>
+                                <span style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:8px 16px; border-radius:999px; font-size:14px; font-weight:700;" contenteditable="true">Full Equity + Benefits</span>
+                            </div>
+                        </div>
+                        <div class="sm-foot" style="color:#e2e8f0;">
+                            <span contenteditable="true">Apply &rarr; northstarlabs.io/careers</span>
+                            <span style="background:var(--accent); color:#ffffff; padding:8px 18px; border-radius:999px; font-size:13px;" contenteditable="true">SHARE OR DM</span>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#db2777';
+        let activeFont = 'bold';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        }
+
+        function getSavedState(id) {
+            try {
+                const raw = localStorage.getItem(STORAGE_PREFIX + id);
+                return raw ? JSON.parse(raw) : null;
+            } catch (_) { return null; }
+        }
+
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.social-canvas');
+            if (!sheet) return;
+            try {
+                localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({
+                    html: sheet.outerHTML,
+                    color: activeColor,
+                    font: activeFont
+                }));
+            } catch (_) {}
+        }
+
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.bold;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+
+        function renderGallery() {
+            const list = activeFilter === 'all' ? TEMPLATES : TEMPLATES.filter(t => t.cat === activeFilter);
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay">
+                            <span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Download PNG</span>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info">
+                            <h2>${tpl.name}</h2>
+                            <p>${tpl.desc}</p>
+                        </div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                const sheet = scaler.querySelector('.social-canvas');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'bold');
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 720 ? Math.max(0.45, avail / 720) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(720 * (1 - scale))}px` : '0';
+        }
+
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'bold';
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.social-canvas');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => {
+                    clearTimeout(saveTimer);
+                    saveTimer = setTimeout(saveCurrentState, 350);
+                });
+            }
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+
+        filterPills.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterPills.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.cat;
+                renderGallery();
+            });
+        });
+
+        swatches.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeColor = btn.dataset.color;
+                swatches.forEach(s => s.classList.toggle('active', s === btn));
+                applyStyleToSheet(studioPaperHost.querySelector('.social-canvas'), activeColor, activeFont);
+                saveCurrentState();
+            });
+        });
+
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.social-canvas'), activeColor, activeFont);
+            saveCurrentState();
+        });
+
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'bold';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.social-canvas');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => {
+                    clearTimeout(saveTimer);
+                    saveTimer = setTimeout(saveCurrentState, 350);
+                });
+            }
+            showToast('Post restored to original sample.');
+        });
+
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.social-canvas');
+            if (!sheet) return;
+            const text = sheet.innerText.replace(/\n{3,}/g, '\n\n').trim();
+            navigator.clipboard.writeText(text).then(() => showToast('Post text copied to clipboard!')).catch(() => showToast('Unable to copy automatically.'));
+        });
+
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.social-canvas');
+            if (!sheet || typeof window.html2canvas !== 'function') {
+                showToast('PNG renderer is loading, please try again in a second.');
+                return;
+            }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: null });
+                studioPaperHost.style.transform = prevTransform;
+                const url = canvas.toDataURL('image/png');
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'social'}_1440x1440.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('1440x1440 PNG downloaded!');
+            } catch (err) {
+                console.error(err);
+                showToast('PNG export failed — try Save PDF instead.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = origHtml;
+            }
+        });
+
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio();
+        });
+        window.addEventListener('resize', fitStudioPaper);
+
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>

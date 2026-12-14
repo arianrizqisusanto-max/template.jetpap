@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flyers &amp; Posters — Free Editable A4 Templates | Jetpap</title>
+    <meta name="description" content="9 free, print-ready A4 flyers and posters for real estate open houses, sales, events, fitness, hiring, and local services. Click any text to edit live and export clean PDF or PNG.">
+    <link rel="canonical" href="https://template.jetpap.com/flyers-posters">
+    <meta property="og:title" content="Flyers & Posters — Free Editable A4 Templates | Jetpap">
+    <meta property="og:description" content="Click any flyer or poster, customize headline, pricing & contact info directly on A4 paper, and export print-ready PDF or PNG instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/flyers-posters">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc; --surface: #ffffff; --ink: #0f172a; --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08); --brand-orange: #ee4d2d; --brand-blue: #2563eb; --brand-amber: #d97706;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(217, 119, 6, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(238, 77, 45, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased;
+        }
+        .navbar { position: sticky; top: 0; z-index: 100; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+        .nav-inner { max-width: 1240px; margin: 0 auto; padding: 0.28rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+        .nav-left { display: flex; align-items: center; gap: 0.65rem; }
+        .brand { display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none; font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 1.3rem; line-height: 1; color: var(--ink); letter-spacing: -0.02em; }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill { font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 800; line-height: 1; text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-blue); background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.14rem 0.45rem; border-radius: 6px; }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb { font-size: 0.84rem; font-weight: 700; color: #334155; }
+        .nav-actions { display: flex; align-items: center; gap: 0.45rem; }
+        .nav-btn { display: inline-flex; align-items: center; gap: 0.38rem; padding: 0.26rem 0.72rem; border-radius: 8px; border: 1px solid var(--border); background: #ffffff; color: var(--ink); font-size: 0.8rem; font-weight: 700; line-height: 1.1; text-decoration: none; transition: all 0.18s ease; }
+        .nav-btn:hover { border-color: rgba(217, 119, 6, 0.4); color: var(--brand-amber); transform: translateY(-1px); }
+        .nav-btn.primary { background: #fffbeb; border-color: #fde68a; color: #b45309; }
+
+        .page-bar { max-width: 1240px; width: 100%; margin: 0 auto; padding: 1rem 1.5rem 0.75rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; }
+        .page-bar-title { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+        .page-bar h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 900; letter-spacing: -0.025em; line-height: 1.15; }
+        .page-bar-hint { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+        .filter-pills { display: flex; flex-wrap: wrap; gap: 0.38rem; }
+        .filter-pill { border: 1px solid var(--border); background: #ffffff; color: #475569; font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 0.36rem 0.78rem; border-radius: 999px; cursor: pointer; transition: all 0.16s ease; display: inline-flex; align-items: center; gap: 0.35rem; }
+        .filter-pill:hover { border-color: #fcd34d; color: #b45309; }
+        .filter-pill.active { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+        .filter-count { font-size: 0.68rem; opacity: 0.78; }
+
+        main { flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; padding: 0.25rem 1.5rem 2.5rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+        @media (max-width: 980px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 620px) { .gallery-grid { grid-template-columns: 1fr; } .nav-sep, .nav-crumb { display: none; } }
+
+        .tpl-showcase-card { background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04); transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease; cursor: pointer; }
+        .tpl-showcase-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1); border-color: rgba(217, 119, 6, 0.4); }
+        .thumb-stage { position: relative; height: 292px; background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%); overflow: hidden; display: flex; justify-content: center; padding-top: 14px; }
+        .thumb-paper-scaler { width: 794px; height: 1123px; transform: scale(0.325); transform-origin: top center; pointer-events: none; user-select: none; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22); border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0; }
+        .thumb-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14px; opacity: 0; transition: opacity 0.2s ease; }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill { background: #ffffff; color: #0f172a; font-weight: 800; font-size: 0.8rem; padding: 0.45rem 1rem; border-radius: 999px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); display: inline-flex; align-items: center; gap: 0.4rem; }
+        .thumb-cat-badge { position: absolute; top: 10px; left: 10px; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.52rem; border-radius: 6px; background: rgba(15, 23, 42, 0.82); color: #ffffff; backdrop-filter: blur(4px); }
+        .thumb-saved-dot { position: absolute; top: 10px; right: 10px; font-size: 0.65rem; font-weight: 700; padding: 0.18rem 0.48rem; border-radius: 6px; background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+        .card-foot { padding: 0.8rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.65rem; border-top: 1px solid rgba(15, 23, 42, 0.06); }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 { font-family: 'Outfit', sans-serif; font-size: 0.96rem; font-weight: 800; color: var(--ink); line-height: 1.2; }
+        .card-foot p { font-size: 0.76rem; color: var(--muted); margin-top: 0.16rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .card-use-btn { flex-shrink: 0; border: 1px solid #fde68a; background: #fffbeb; color: #b45309; font-family: inherit; font-size: 0.76rem; font-weight: 800; padding: 0.36rem 0.72rem; border-radius: 8px; cursor: pointer; transition: all 0.16s ease; }
+        .tpl-showcase-card:hover .card-use-btn { background: var(--brand-amber); border-color: var(--brand-amber); color: #ffffff; }
+
+        /* =========================================================
+           A4 FLYER & POSTER TEMPLATES (794px x 1123px)
+           ========================================================= */
+        .a4-sheet {
+            --accent: #d97706; --doc-font: 'Inter', sans-serif; --head-font: 'Outfit', sans-serif;
+            width: 794px; min-height: 1123px; background: #ffffff; color: #0f172a;
+            font-family: var(--doc-font); line-height: 1.48; position: relative; overflow: hidden;
+            display: flex; flex-direction: column;
+        }
+        .a4-sheet [contenteditable="true"] { outline: none; border-radius: 4px; transition: background 0.14s ease, box-shadow 0.14s ease; }
+        .a4-sheet [contenteditable="true"]:hover { background: rgba(217, 119, 6, 0.12); }
+        .a4-sheet [contenteditable="true"]:focus { background: rgba(217, 119, 6, 0.18); box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.35); }
+
+        .fl-hero-dark { background: #0f172a; color: #ffffff; padding: 54px 54px 48px; border-bottom: 8px solid var(--accent); }
+        .fl-hero-accent { background: var(--accent); color: #ffffff; padding: 54px 54px 48px; }
+        .fl-body { padding: 42px 54px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .fl-tag {
+            display: inline-block; background: var(--accent); color: #ffffff;
+            font-family: var(--head-font); font-size: 12px; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.16em; padding: 7px 16px; border-radius: 999px;
+        }
+        .fl-tag-white { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.35); color: #ffffff; }
+        .fl-h1 { font-family: var(--head-font); font-size: 62px; font-weight: 900; line-height: 0.98; letter-spacing: -0.03em; margin-top: 16px; }
+        .fl-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+        .fl-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .fl-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .fl-stat-box { background: #f8fafc; border: 1.5px solid #e2e8f0; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px 14px; text-align: center; }
+        .fl-stat-num { font-family: var(--head-font); font-size: 28px; font-weight: 900; color: #0f172a; line-height: 1.05; }
+        .fl-stat-lbl { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #64748b; margin-top: 4px; }
+        .fl-card { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 20px 22px; }
+        .fl-card h3 { font-family: var(--head-font); font-size: 18px; font-weight: 800; color: #0f172a; }
+        .fl-card p { font-size: 13.5px; color: #475569; margin-top: 5px; line-height: 1.55; }
+        .fl-price-pill { display: inline-block; margin-top: 8px; font-family: var(--head-font); font-size: 17px; font-weight: 900; color: var(--accent); }
+        .fl-cta-bar {
+            background: #0f172a; color: #ffffff; border-radius: 14px; padding: 24px 28px;
+            display: flex; justify-content: space-between; align-items: center; gap: 20px;
+        }
+        .fl-cta-bar.accent { background: var(--accent); }
+        .fl-ul { margin-left: 20px; font-size: 14.5px; color: #334155; line-height: 1.75; }
+
+        /* Studio Modal */
+        .studio-overlay { position: fixed; inset: 0; z-index: 9999; background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(6px); display: none; flex-direction: column; }
+        .studio-overlay.active { display: flex; }
+        .studio-topbar { background: #0f172a; color: #ffffff; padding: 0.55rem 1.15rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .studio-left { display: flex; align-items: center; gap: 0.65rem; }
+        .studio-title { font-family: 'Outfit', sans-serif; font-size: 0.98rem; font-weight: 800; }
+        .studio-tip { font-size: 0.74rem; color: #fde68a; background: rgba(217, 119, 6, 0.22); border: 1px solid rgba(251, 191, 36, 0.4); padding: 0.18rem 0.55rem; border-radius: 999px; font-weight: 600; }
+        .studio-controls { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+        .swatch-row { display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.08); padding: 4px 7px; border-radius: 999px; }
+        .swatch { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease; }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+        .studio-select { background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 8px; padding: 0.32rem 0.6rem; font-size: 0.78rem; font-weight: 600; font-family: inherit; cursor: pointer; outline: none; }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+        .studio-btn { border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.09); color: #ffffff; font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 0.38rem 0.72rem; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 0.36rem; transition: all 0.15s ease; }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.pdf { background: linear-gradient(135deg, #2563eb, #4f46e5); border-color: transparent; }
+        .studio-btn.png { background: linear-gradient(135deg, #10b981, #059669); border-color: transparent; }
+        .studio-btn.close-btn { background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.45); color: #fecaca; }
+        .studio-btn.close-btn:hover { background: #dc2626; color: #ffffff; }
+        .studio-canvas-scroll { flex: 1; overflow: auto; padding: 1.5rem 1rem 3rem; display: flex; justify-content: center; align-items: flex-start; }
+        .studio-paper-host { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); border-radius: 4px; overflow: hidden; transform-origin: top center; }
+
+        .toast { position: fixed; top: 64px; right: 20px; z-index: 10050; background: #0f172a; color: #ffffff; padding: 0.55rem 1rem; border-radius: 10px; font-size: 0.82rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28); display: none; align-items: center; gap: 0.45rem; }
+        .toast.show { display: flex; }
+        footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        @page { size: A4; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay { position: static !important; display: block !important; background: #ffffff !important; }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll { padding: 0 !important; overflow: visible !important; display: block !important; }
+            .studio-paper-host { box-shadow: none !important; transform: none !important; margin: 0 !important; }
+            .a4-sheet { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+            .a4-sheet [contenteditable="true"] { background: transparent !important; box-shadow: none !important; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Flyers &amp; Posters</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com" class="nav-btn primary"><i class="fa-solid fa-bolt"></i> Jetpap Tools</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Flyers &amp; Posters</h1>
+            <span class="page-bar-hint">Print-ready A4 promotional flyers &amp; posters &rarr; edit text live &rarr; export PDF or PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="business">Business &amp; Local <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="event">Events &amp; Fitness <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="promo">Sales &amp; Workshops <span class="filter-count">(3)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Flyer & Poster Editor">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Flyer Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-i-cursor"></i> Click any text on flyer to customize</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#d97706" style="background:#d97706;" aria-label="Amber"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
+                    <button type="button" class="swatch" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
+                    <button type="button" class="swatch" data-color="#dc2626" style="background:#dc2626;" aria-label="Crimson"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="bold">Outfit Impact</option>
+                    <option value="editorial">Playfair Editorial</option>
+                    <option value="clean">Inter Clean</option>
+                    <option value="tech">JetBrains Mono</option>
+                </select>
+                <button type="button" class="studio-btn" id="studio-copy-btn"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Save PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_flyer_v1_';
+        const FONT_PRESETS = {
+            bold: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
+            clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" },
+            tech: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+        };
+
+        const TEMPLATES = [
+            {
+                id: 'fly-realestate',
+                name: 'Real Estate Open House',
+                cat: 'business',
+                catLabel: 'Real Estate',
+                desc: 'Luxury property listing sheet with specs grid, price & agent CTA.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-dark">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <span class="fl-tag" contenteditable="true">OPEN HOUSE &bull; THIS SUNDAY</span>
+                            <span style="font-family:var(--head-font); font-size:32px; font-weight:900; color:#ffffff;" contenteditable="true">$849,000</span>
+                        </div>
+                        <div class="fl-h1" style="font-size:54px;" contenteditable="true">MODERN ARCHITECTURAL HOME</div>
+                        <p style="font-size:16px; color:#cbd5e1; margin-top:12px;" contenteditable="true">1420 Cedar Ridge Boulevard, Austin, TX 78704 &bull; Touring 1:00 PM &ndash; 4:00 PM</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-grid-4">
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">4</div><div class="fl-stat-lbl">Bedrooms</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">3.5</div><div class="fl-stat-lbl">Bathrooms</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">2,860</div><div class="fl-stat-lbl">Sq. Ft.</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">2024</div><div class="fl-stat-lbl">Year Built</div></div>
+                        </div>
+
+                        <div class="fl-grid-2" style="margin-top:24px;">
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Interior Highlights</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
+                                    <li contenteditable="true">Chef's kitchen with waterfall quartz island &amp; Bosch appliances</li>
+                                    <li contenteditable="true">Floor-to-ceiling sliding glass opening to shaded patio</li>
+                                    <li contenteditable="true">Primary suite with spa soaking tub &amp; walk-in closet</li>
+                                    <li contenteditable="true">Dedicated sunlit home office with fiber gigabit wiring</li>
+                                </ul>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Neighborhood &amp; Exterior</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
+                                    <li contenteditable="true">Private landscaped backyard with cedar pergola &amp; firepit</li>
+                                    <li contenteditable="true">2-car epoxy garage with Level-2 EV charger installed</li>
+                                    <li contenteditable="true">5 minutes to top-rated Zilker schools &amp; trailhead</li>
+                                    <li contenteditable="true">Energy Star solar-ready roof &amp; smart zoned HVAC</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="fl-cta-bar" style="margin-top:24px;">
+                            <div>
+                                <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; color:#93c5fd;" contenteditable="true">LISTING AGENT &bull; PRIVATE SHOWINGS</div>
+                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:3px;" contenteditable="true">Evelyn Brooks &bull; Summit Realty</div>
+                                <div style="font-size:14px; color:#cbd5e1; margin-top:2px;" contenteditable="true">+1 (512) 555-0193 &bull; evelyn@summitrealty.com &bull; Lic #TX-774102</div>
+                            </div>
+                            <div style="background:var(--accent); color:#ffffff; padding:12px 20px; border-radius:10px; font-family:var(--head-font); font-weight:900; font-size:14px; text-align:center;" contenteditable="true">SUN 1&ndash;4 PM<br>NO RSVP NEEDED</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-service-promo',
+                name: 'Local Service & Contractor Flyer',
+                cat: 'business',
+                catLabel: 'Local Business',
+                desc: 'High-converting home service promo sheet with 4 packages & offer.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-accent">
+                        <span class="fl-tag fl-tag-white" contenteditable="true">NEW CUSTOMER SPECIAL &bull; SAVE 20%</span>
+                        <div class="fl-h1" style="font-size:56px;" contenteditable="true">SPARKLE PRO HOME &amp; OFFICE CLEANING</div>
+                        <p style="font-size:17px; opacity:0.94; margin-top:14px; max-width:580px;" contenteditable="true">Eco-friendly, background-checked cleaning teams serving Greater Seattle 7 days a week &mdash; backed by our 100% spotless guarantee.</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-grid-2">
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Standard Home Refresh</h3>
+                                <p contenteditable="true">Kitchen, bathrooms, dusting, vacuuming &amp; mopping for 1&ndash;3 bedroom homes.</p>
+                                <span class="fl-price-pill" contenteditable="true">From $119 / visit</span>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Deep Seasonal Reset</h3>
+                                <p contenteditable="true">Baseboards, inside oven &amp; fridge, blinds, vents, and detailed grout scrub.</p>
+                                <span class="fl-price-pill" contenteditable="true">From $219 / visit</span>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Move-In / Move-Out Clean</h3>
+                                <p contenteditable="true">Landlord-approved full empty-home turnaround for stress-free deposit return.</p>
+                                <span class="fl-price-pill" contenteditable="true">From $269 / flat</span>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Weekly Office Care</h3>
+                                <p contenteditable="true">After-hours desks, breakrooms, glass doors &amp; restroom sanitization.</p>
+                                <span class="fl-price-pill" contenteditable="true">Custom Monthly Plan</span>
+                            </div>
+                        </div>
+
+                        <div class="fl-grid-3" style="margin-top:20px;">
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">4.9&#9733;</div><div class="fl-stat-lbl">620+ Google Reviews</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">100%</div><div class="fl-stat-lbl">Bonded &amp; Insured</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Non-Toxic</div><div class="fl-stat-lbl">Pet &amp; Kid Safe</div></div>
+                        </div>
+
+                        <div class="fl-cta-bar" style="margin-top:20px;">
+                            <div>
+                                <div style="font-size:12px; font-weight:800; color:#6ee7b7; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">CALL OR TEXT FOR A 60-SECOND QUOTE</div>
+                                <div style="font-family:var(--head-font); font-size:32px; font-weight:900; margin-top:2px;" contenteditable="true">(206) 555-0182</div>
+                                <div style="font-size:14px; color:#cbd5e1;" contenteditable="true">Book online: sparkleproseattle.com &bull; Mention code CLEAN20</div>
+                            </div>
+                            <div style="background:var(--accent); padding:14px 20px; border-radius:12px; font-family:var(--head-font); font-weight:900; font-size:20px; text-align:center;" contenteditable="true">20% OFF<br><span style="font-size:11px; font-weight:700;">FIRST BOOKING</span></div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-hiring',
+                name: 'Now Hiring Storefront Poster',
+                cat: 'business',
+                catLabel: 'Hiring Poster',
+                desc: 'High-visibility window & office recruitment poster with pay & perks.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-dark" style="text-align:center;">
+                        <span class="fl-tag" contenteditable="true">IMMEDIATE OPENINGS &bull; FULL &amp; PART TIME</span>
+                        <div class="fl-h1" style="font-size:78px;" contenteditable="true">WE ARE HIRING!</div>
+                        <p style="font-size:18px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Join the friendly, fast-growing team at Verdant Coffee Roastery &amp; Bakery</p>
+                    </div>
+                    <div class="fl-body">
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:14px; font-weight:900; text-transform:uppercase; letter-spacing:0.14em; color:var(--accent); margin-bottom:12px;">OPEN POSITIONS</div>
+                            <div class="fl-grid-2">
+                                <div class="fl-card">
+                                    <h3 contenteditable="true">Specialty Barista</h3>
+                                    <p contenteditable="true">Craft espresso &amp; pour-over drinks, greet regulars, keep bar spotless.</p>
+                                    <span class="fl-price-pill" contenteditable="true">$18 &ndash; $21 / hr + Tips</span>
+                                </div>
+                                <div class="fl-card">
+                                    <h3 contenteditable="true">Morning Shift Lead</h3>
+                                    <p contenteditable="true">Open store, coach baristas, manage daily pastry &amp; bean inventory.</p>
+                                    <span class="fl-price-pill" contenteditable="true">$23 &ndash; $26 / hr + Tips</span>
+                                </div>
+                                <div class="fl-card">
+                                    <h3 contenteditable="true">Pastry &amp; Prep Baker</h3>
+                                    <p contenteditable="true">Early morning lamination, seasonal scones, and cafe sandwiches.</p>
+                                    <span class="fl-price-pill" contenteditable="true">$20 &ndash; $24 / hr</span>
+                                </div>
+                                <div class="fl-card">
+                                    <h3 contenteditable="true">Weekend Cafe Host</h3>
+                                    <p contenteditable="true">Great fit for students! Flexible Sat &amp; Sun 8 AM &ndash; 3 PM shifts.</p>
+                                    <span class="fl-price-pill" contenteditable="true">$17 / hr + Tips</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fl-card" style="margin-top:20px; border-left:5px solid var(--accent);">
+                            <h3 contenteditable="true">Why You'll Love Working Here</h3>
+                            <p style="font-size:14px; margin-top:6px;" contenteditable="true">&check; Paid barista training &nbsp;&bull;&nbsp; &check; Free drinks &amp; bakery shift meals &nbsp;&bull;&nbsp; &check; Flexible scheduling &nbsp;&bull;&nbsp; &check; Health stipend for 25+ hrs/week</p>
+                        </div>
+
+                        <div class="fl-cta-bar accent" style="margin-top:20px;">
+                            <div>
+                                <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; opacity:0.9;" contenteditable="true">HOW TO APPLY IN 2 MINUTES</div>
+                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:4px;" contenteditable="true">Email jobs@verdantroasters.com or ask at the counter!</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-music-night',
+                name: 'Live Music & Night Event Poster',
+                cat: 'event',
+                catLabel: 'Event Poster',
+                desc: 'Bold midnight concert & vinyl DJ lineup poster with ticket tiers.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet" style="background:#0f172a; color:#ffffff;">
+                    <div style="height:14px; background:var(--accent);"></div>
+                    <div class="fl-body" style="padding:52px 54px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <span class="fl-tag" contenteditable="true">LIVE ON STAGE &bull; ONE NIGHT ONLY</span>
+                            <span style="font-family:'JetBrains Mono', monospace; font-size:15px; color:#cbd5e1; font-weight:700;" contenteditable="true">21+ EVENT</span>
+                        </div>
+
+                        <div style="margin-top:34px;">
+                            <div style="font-size:16px; font-weight:800; letter-spacing:0.24em; text-transform:uppercase; color:#c4b5fd;" contenteditable="true">SOUNDWAVE PRESENTS</div>
+                            <div class="fl-h1" style="font-size:84px; color:#ffffff; margin-top:10px;" contenteditable="true">MIDNIGHT<br>GROOVE</div>
+                            <div style="font-family:var(--head-font); font-size:26px; font-weight:700; color:var(--accent); margin-top:12px;" contenteditable="true">LIVE FUNK, SOUL &amp; VINYL SESSIONS</div>
+                        </div>
+
+                        <div style="margin-top:34px; border-top:1px solid rgba(255,255,255,0.16); border-bottom:1px solid rgba(255,255,255,0.16); padding:26px 0;">
+                            <div style="font-size:11px; font-weight:800; letter-spacing:0.2em; color:#94a3b8; text-transform:uppercase;">FEATURING LIVE SETS BY</div>
+                            <div style="font-family:var(--head-font); font-size:32px; font-weight:900; margin-top:10px; line-height:1.25;" contenteditable="true">
+                                THE VELVET ECHOES &bull; DJ NOVA<br>
+                                <span style="font-size:22px; color:#cbd5e1; font-weight:700;">MARCUS REED QUARTET &bull; LUNA SYNTH</span>
+                            </div>
+                        </div>
+
+                        <div class="fl-grid-3" style="margin-top:30px;">
+                            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:12px; padding:18px;">
+                                <div style="font-size:10px; font-weight:800; color:#94a3b8; letter-spacing:0.12em;">DATE</div>
+                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">SAT, FEB 20</div>
+                            </div>
+                            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:12px; padding:18px;">
+                                <div style="font-size:10px; font-weight:800; color:#94a3b8; letter-spacing:0.12em;">DOORS OPEN</div>
+                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">8:00 PM</div>
+                            </div>
+                            <div style="background:var(--accent); border-radius:12px; padding:18px;">
+                                <div style="font-size:10px; font-weight:800; opacity:0.9; letter-spacing:0.12em;">TICKETS</div>
+                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">$20 ADV / $25 DOOR</div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top:32px; display:flex; justify-content:space-between; align-items:flex-end;">
+                            <div>
+                                <div style="font-family:var(--head-font); font-size:22px; font-weight:900;" contenteditable="true">THE BLUE NOTE WAREHOUSE</div>
+                                <div style="font-size:14px; color:#94a3b8;" contenteditable="true">812 Industrial Way, Brooklyn, NY 11211</div>
+                            </div>
+                            <div style="font-size:15px; font-weight:800; color:#c4b5fd;" contenteditable="true">soundwavelive.com</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-fitness',
+                name: 'Fitness Bootcamp Challenge',
+                cat: 'event',
+                catLabel: 'Fitness Flyer',
+                desc: 'High-energy 6-week gym transformation poster with pricing & perks.',
+                defaultColor: '#dc2626',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-dark">
+                        <span class="fl-tag" contenteditable="true">STARTS MONDAY, JANUARY 11</span>
+                        <div class="fl-h1" style="font-size:66px;" contenteditable="true">6-WEEK STRENGTH<br>BOOTCAMP</div>
+                        <p style="font-size:17px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Small-group strength conditioning, nutrition coaching &amp; accountability &mdash; all fitness levels welcome.</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-grid-3">
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">18</div><div class="fl-stat-lbl">Coached Sessions</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">45 Min</div><div class="fl-stat-lbl">High-Impact Class</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Max 12</div><div class="fl-stat-lbl">Per Group</div></div>
+                        </div>
+
+                        <div class="fl-grid-2" style="margin-top:22px;">
+                            <div class="fl-card">
+                                <h3 contenteditable="true">What's Included</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
+                                    <li contenteditable="true">3&times; weekly coach-led kettlebell &amp; HIIT sessions</li>
+                                    <li contenteditable="true">High-protein meal blueprint &amp; grocery guide</li>
+                                    <li contenteditable="true">Before &amp; after body composition scan</li>
+                                    <li contenteditable="true">Private accountability group with Coach Jordan</li>
+                                </ul>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Class Time Slots</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
+                                    <li contenteditable="true"><strong>Early Bird:</strong> Mon / Wed / Fri at 6:00 AM</li>
+                                    <li contenteditable="true"><strong>Mid-Morning:</strong> Mon / Wed / Fri at 9:30 AM</li>
+                                    <li contenteditable="true"><strong>After Work:</strong> Tue / Thu 6:00 PM + Sat 9:00 AM</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="fl-cta-bar accent" style="margin-top:24px;">
+                            <div>
+                                <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; opacity:0.92;" contenteditable="true">EARLY BIRD RATE ENDS JAN 5</div>
+                                <div style="font-family:var(--head-font); font-size:36px; font-weight:900;" contenteditable="true">$149 Full 6 Weeks</div>
+                                <div style="font-size:14px; opacity:0.95;" contenteditable="true">IronPulse Athletic Club &bull; 320 Oak Street, Denver &bull; (303) 555-0149</div>
+                            </div>
+                            <div style="background:#0f172a; padding:14px 20px; border-radius:10px; font-family:var(--head-font); font-weight:900; font-size:15px; text-align:center;" contenteditable="true">ONLY 6 SPOTS<br>LEFT!</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-charity',
+                name: 'Community Fundraiser & 5K',
+                cat: 'event',
+                catLabel: 'Community',
+                desc: 'Warm neighborhood charity run & benefit flyer with schedule & goal.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-accent">
+                        <span class="fl-tag fl-tag-white" contenteditable="true">ANNUAL COMMUNITY BENEFIT</span>
+                        <div class="fl-h1" style="font-size:58px;" contenteditable="true">SPRING HARBOR<br>CHARITY 5K RUN</div>
+                        <p style="font-size:17px; opacity:0.94; margin-top:12px;" contenteditable="true">100% of registration proceeds fund hot school lunches and weekend backpacks for local youth.</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-grid-3">
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">$25,000</div><div class="fl-stat-lbl">Fundraising Goal</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Sat, Apr 17</div><div class="fl-stat-lbl">Race Morning</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">$25</div><div class="fl-stat-lbl">Entry + T-Shirt</div></div>
+                        </div>
+
+                        <div class="fl-card" style="margin-top:22px;">
+                            <h3 contenteditable="true">Event Morning Schedule &bull; Waterfront Park</h3>
+                            <ul class="fl-ul" style="margin-top:10px; font-size:14px;">
+                                <li contenteditable="true"><strong>7:30 AM:</strong> Runner check-in, bib pickup &amp; complimentary coffee</li>
+                                <li contenteditable="true"><strong>8:30 AM:</strong> 5K Run &amp; Family Stroller Walk official start</li>
+                                <li contenteditable="true"><strong>9:45 AM:</strong> Kids 1K Fun Dash + local live acoustic band</li>
+                                <li contenteditable="true"><strong>10:30 AM:</strong> Finisher medals, raffle prizes &amp; community pancake breakfast</li>
+                            </ul>
+                        </div>
+
+                        <div class="fl-cta-bar" style="margin-top:22px;">
+                            <div>
+                                <div style="font-size:12px; font-weight:800; color:#6ee7b7; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">REGISTER, DONATE OR VOLUNTEER</div>
+                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:3px;" contenteditable="true">harborhope5k.org &bull; (503) 555-0174</div>
+                                <div style="font-size:13.5px; color:#cbd5e1;" contenteditable="true">Hosted by Harbor Hope Foundation (501c3 Tax-Deductible)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-retail-sale',
+                name: 'Seasonal Storefront Sale Poster',
+                cat: 'promo',
+                catLabel: 'Retail Sale',
+                desc: 'Giant window-ready clearance poster built to stop foot traffic.',
+                defaultColor: '#dc2626',
+                html: `
+                <div class="a4-sheet">
+                    <div style="background:var(--accent); color:#ffffff; padding:70px 54px; text-align:center;">
+                        <span class="fl-tag fl-tag-white" contenteditable="true">LIMITED TIME &bull; THIS WEEKEND ONLY</span>
+                        <div style="font-family:var(--head-font); font-size:140px; font-weight:900; line-height:0.88; letter-spacing:-0.04em; margin-top:24px;" contenteditable="true">50% OFF</div>
+                        <div style="font-family:var(--head-font); font-size:38px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; margin-top:16px;" contenteditable="true">END OF SEASON CLEARANCE</div>
+                    </div>
+                    <div class="fl-body" style="text-align:center;">
+                        <div class="fl-grid-3">
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">30% OFF</div><div class="fl-stat-lbl">New Arrivals</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">50% OFF</div><div class="fl-stat-lbl">Winter Apparel</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">BUY 2 GET 1</div><div class="fl-stat-lbl">Accessories</div></div>
+                        </div>
+
+                        <div style="margin-top:26px;">
+                            <div style="font-family:var(--head-font); font-size:28px; font-weight:900; color:#0f172a;" contenteditable="true">FRIDAY DEC 18 &ndash; SUNDAY DEC 20</div>
+                            <p style="font-size:16px; color:#475569; margin-top:8px;" contenteditable="true">Doors open 9:00 AM &ndash; 8:00 PM &bull; Extra 10% off for loyalty members!</p>
+                        </div>
+
+                        <div class="fl-cta-bar" style="justify-content:center; text-align:center;">
+                            <div>
+                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900;" contenteditable="true">NORTHWEST GOODS &amp; APPAREL</div>
+                                <div style="font-size:15px; color:#cbd5e1; margin-top:4px;" contenteditable="true">740 Main Street, Downtown &bull; northwestgoods.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-workshop',
+                name: 'Tech & Design Workshop Flyer',
+                cat: 'promo',
+                catLabel: 'Workshop',
+                desc: 'Crisp seminar & hands-on bootcamp flyer with syllabus & fee bar.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-dark">
+                        <span class="fl-tag" contenteditable="true">HANDS-ON SATURDAY WORKSHOP</span>
+                        <div class="fl-h1" style="font-size:54px;" contenteditable="true">AI WORKFLOWS FOR MODERN TEAMS</div>
+                        <p style="font-size:16.5px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Go from zero to building real automated research, writing, and reporting workflows in one afternoon.</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-card">
+                            <h3 contenteditable="true">What You Will Build Live</h3>
+                            <ul class="fl-ul" style="margin-top:10px;">
+                                <li contenteditable="true"><strong>Module 1:</strong> Prompt engineering patterns that produce consistent, accurate outputs</li>
+                                <li contenteditable="true"><strong>Module 2:</strong> Automating meeting summaries, client proposals, and spreadsheet cleanup</li>
+                                <li contenteditable="true"><strong>Module 3:</strong> Building a private no-code assistant tailored to your daily workflow</li>
+                                <li contenteditable="true"><strong>Bonus Takeaway:</strong> 25 copy-and-paste workflow templates + certificate of completion</li>
+                            </ul>
+                        </div>
+
+                        <div class="fl-grid-3" style="margin-top:22px;">
+                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">Sat, Feb 13</div><div class="fl-stat-lbl">1:00 PM &ndash; 5:00 PM</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">In-Person</div><div class="fl-stat-lbl">WeWork Civic Center</div></div>
+                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">$79 Seat</div><div class="fl-stat-lbl">Snacks Included</div></div>
+                        </div>
+
+                        <div class="fl-cta-bar" style="margin-top:22px;">
+                            <div>
+                                <div style="font-size:11px; font-weight:800; color:#93c5fd; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">INSTRUCTOR: CLAIRE BENNETT &bull; NORTHSTAR LABS</div>
+                                <div style="font-family:var(--head-font); font-size:22px; font-weight:900; margin-top:3px;" contenteditable="true">Reserve Your Seat &rarr; northstarlabs.io/workshop</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fly-tutoring',
+                name: 'Private Tutoring & Lessons Flyer',
+                cat: 'promo',
+                catLabel: 'Education',
+                desc: 'Friendly academic tutoring & exam prep flyer with package rates.',
+                defaultColor: '#d97706',
+                html: `
+                <div class="a4-sheet">
+                    <div class="fl-hero-accent">
+                        <span class="fl-tag fl-tag-white" contenteditable="true">1-ON-1 IN-PERSON OR ONLINE</span>
+                        <div class="fl-h1" style="font-size:56px;" contenteditable="true">MATH, SCIENCE &amp; SAT PREP TUTORING</div>
+                        <p style="font-size:17px; opacity:0.94; margin-top:12px;" contenteditable="true">Patient, structured coaching for Middle School, High School &amp; College students aiming for top grades and exam confidence.</p>
+                    </div>
+                    <div class="fl-body">
+                        <div class="fl-grid-2">
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Subjects Covered</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.8px;">
+                                    <li contenteditable="true">Algebra I &amp; II, Geometry, Pre-Calculus &amp; AP Calculus</li>
+                                    <li contenteditable="true">AP Physics, General Chemistry &amp; Biology</li>
+                                    <li contenteditable="true">Digital SAT &amp; ACT Math Strategy</li>
+                                    <li contenteditable="true">Python Programming &amp; AP Computer Science</li>
+                                </ul>
+                            </div>
+                            <div class="fl-card">
+                                <h3 contenteditable="true">Simple Transparent Rates</h3>
+                                <ul class="fl-ul" style="margin-top:8px; font-size:13.8px;">
+                                    <li contenteditable="true"><strong>Trial Assessment (30m):</strong> FREE</li>
+                                    <li contenteditable="true"><strong>Single 60-Min Session:</strong> $55</li>
+                                    <li contenteditable="true"><strong>Monthly 4-Pack:</strong> $195 (Save $25)</li>
+                                    <li contenteditable="true"><strong>Exam Intensive 8-Pack:</strong> $360</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="fl-card" style="margin-top:20px; border-left:5px solid var(--accent);">
+                            <h3 contenteditable="true">Meet Your Tutor &mdash; Daniel Mercer, M.S.</h3>
+                            <p style="margin-top:6px;" contenteditable="true">8+ years teaching STEM &amp; test prep with 94% of students raising grades by at least one full letter within 6 weeks. Custom practice worksheets &amp; parent progress notes included after every session.</p>
+                        </div>
+
+                        <div class="fl-cta-bar" style="margin-top:20px;">
+                            <div>
+                                <div style="font-size:12px; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">BOOK YOUR FREE 30-MIN DIAGNOSTIC CALL</div>
+                                <div style="font-family:var(--head-font); font-size:26px; font-weight:900; margin-top:3px;" contenteditable="true">(312) 555-0148 &bull; daniel@mercertutoring.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#d97706';
+        let activeFont = 'bold';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        }
+        function getSavedState(id) {
+            try { const raw = localStorage.getItem(STORAGE_PREFIX + id); return raw ? JSON.parse(raw) : null; } catch (_) { return null; }
+        }
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            try { localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({ html: sheet.outerHTML, color: activeColor, font: activeFont })); } catch (_) {}
+        }
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.bold;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+        function renderGallery() {
+            const list = activeFilter === 'all' ? TEMPLATES : TEMPLATES.filter(t => t.cat === activeFilter);
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay"><span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Export</span></div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info"><h2>${tpl.name}</h2><p>${tpl.desc}</p></div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'bold');
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 794 ? Math.max(0.42, avail / 794) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(1123 * (1 - scale))}px` : '0';
+        }
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'bold';
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => { clearTimeout(saveTimer); saveTimer = setTimeout(saveCurrentState, 350); });
+            }
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+        filterPills.forEach(btn => btn.addEventListener('click', () => {
+            filterPills.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeFilter = btn.dataset.cat;
+            renderGallery();
+        }));
+        swatches.forEach(btn => btn.addEventListener('click', () => {
+            activeColor = btn.dataset.color;
+            swatches.forEach(s => s.classList.toggle('active', s === btn));
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        }));
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        });
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'bold';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => { clearTimeout(saveTimer); saveTimer = setTimeout(saveCurrentState, 350); });
+            }
+            showToast('Flyer restored to original sample.');
+        });
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            navigator.clipboard.writeText(sheet.innerText.replace(/\n{3,}/g, '\n\n').trim()).then(() => showToast('Flyer text copied!')).catch(() => showToast('Unable to copy automatically.'));
+        });
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet || typeof window.html2canvas !== 'function') { showToast('PNG renderer is loading, try again in a second.'); return; }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
+                studioPaperHost.style.transform = prevTransform;
+                const a = document.createElement('a');
+                a.href = canvas.toDataURL('image/png');
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'flyer'}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('High-res PNG downloaded!');
+            } catch (err) { console.error(err); showToast('PNG export failed — use Save PDF instead.'); }
+            finally { btn.disabled = false; btn.innerHTML = origHtml; }
+        });
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio(); });
+        window.addEventListener('resize', fitStudioPaper);
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>
