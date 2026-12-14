@@ -1,0 +1,2385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business &amp; Invoices — Free Editable Templates | Jetpap</title>
+    <meta name="description" content="9 free, visually crafted invoices, quotations, 1-page proposals, receipts, and purchase orders. Click any text or price to edit live with automatic total calculation and instant PDF or PNG export.">
+    <link rel="canonical" href="https://template.jetpap.com/business-invoices">
+    <meta property="og:title" content="Business & Invoices — Free Editable Templates | Jetpap">
+    <meta property="og:description" content="Click any template, edit text & line items directly on A4 paper with auto-calculating totals, and export crisp PDF or PNG instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/business-invoices">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-green: #059669;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(16, 185, 129, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(37, 99, 235, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Slim Navbar matching template.jetpap.com */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0.28rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-size: 1.3rem;
+            line-height: 1;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 800;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--brand-blue);
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 0.14rem 0.45rem;
+            border-radius: 6px;
+        }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #334155;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            padding: 0.26rem 0.72rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--ink);
+            font-size: 0.8rem;
+            font-weight: 700;
+            line-height: 1.1;
+            text-decoration: none;
+            transition: all 0.18s ease;
+        }
+        .nav-btn:hover {
+            border-color: rgba(5, 150, 105, 0.38);
+            color: var(--brand-green);
+            transform: translateY(-1px);
+        }
+        .nav-btn.primary {
+            background: #ecfdf5;
+            border-color: #a7f3d0;
+            color: #047857;
+        }
+
+        /* Compact Header + Filter Bar */
+        .page-bar {
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1rem 1.5rem 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .page-bar-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+        .page-bar h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            line-height: 1.15;
+        }
+        .page-bar-hint {
+            font-size: 0.82rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.38rem;
+        }
+        .filter-pill {
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: #475569;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.36rem 0.78rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .filter-pill:hover {
+            border-color: #6ee7b7;
+            color: var(--brand-green);
+        }
+        .filter-pill.active {
+            background: #0f172a;
+            border-color: #0f172a;
+            color: #ffffff;
+        }
+        .filter-count {
+            font-size: 0.68rem;
+            opacity: 0.78;
+        }
+
+        /* Visual Template Gallery Grid */
+        main {
+            flex: 1;
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0.25rem 1.5rem 2.5rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+        @media (max-width: 980px) {
+            .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 620px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .nav-sep, .nav-crumb { display: none; }
+        }
+
+        .tpl-showcase-card {
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+            cursor: pointer;
+        }
+        .tpl-showcase-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+            border-color: rgba(5, 150, 105, 0.38);
+        }
+
+        /* Scaled Live A4 Thumbnail Stage */
+        .thumb-stage {
+            position: relative;
+            height: 292px;
+            background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            padding-top: 14px;
+        }
+        .thumb-paper-scaler {
+            width: 794px;
+            height: 1123px;
+            transform: scale(0.325);
+            transform-origin: top center;
+            pointer-events: none;
+            user-select: none;
+            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22);
+            border-radius: 4px;
+            overflow: hidden;
+            background: #ffffff;
+            flex-shrink: 0;
+        }
+        .thumb-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 14px;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill {
+            background: #ffffff;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.8rem;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .thumb-cat-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.2rem 0.52rem;
+            border-radius: 6px;
+            background: rgba(15, 23, 42, 0.82);
+            color: #ffffff;
+            backdrop-filter: blur(4px);
+        }
+        .thumb-saved-dot {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 0.18rem 0.48rem;
+            border-radius: 6px;
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #86efac;
+        }
+
+        .card-foot {
+            padding: 0.8rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            border-top: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.2;
+        }
+        .card-foot p {
+            font-size: 0.76rem;
+            color: var(--muted);
+            margin-top: 0.16rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .card-use-btn {
+            flex-shrink: 0;
+            border: 1px solid #a7f3d0;
+            background: #ecfdf5;
+            color: #047857;
+            font-family: inherit;
+            font-size: 0.76rem;
+            font-weight: 800;
+            padding: 0.36rem 0.72rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+        }
+        .tpl-showcase-card:hover .card-use-btn {
+            background: var(--brand-green);
+            border-color: var(--brand-green);
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           A4 BUSINESS DOCUMENT TEMPLATES (794px x 1123px)
+           ========================================================= */
+        .a4-sheet {
+            --accent: #059669;
+            --doc-font: 'Inter', sans-serif;
+            --head-font: 'Outfit', sans-serif;
+            width: 794px;
+            min-height: 1123px;
+            background: #ffffff;
+            color: #1e293b;
+            font-family: var(--doc-font);
+            line-height: 1.48;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .a4-sheet [contenteditable="true"] {
+            outline: none;
+            border-radius: 3px;
+            transition: background 0.14s ease, box-shadow 0.14s ease;
+        }
+        .a4-sheet [contenteditable="true"]:hover {
+            background: rgba(16, 185, 129, 0.08);
+        }
+        .a4-sheet [contenteditable="true"]:focus {
+            background: rgba(16, 185, 129, 0.13);
+            box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
+        }
+
+        .biz-pad {
+            padding: 46px 52px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .biz-top-strip {
+            height: 10px;
+            background: var(--accent);
+        }
+        .biz-dark-banner {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 36px 52px 32px;
+            border-bottom: 4px solid var(--accent);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+        }
+        .biz-dark-banner .biz-brand-sub { color: #94a3b8; }
+        .biz-dark-banner .biz-doc-type { color: #ffffff; }
+        .biz-dark-banner .biz-doc-num { color: #cbd5e1; }
+
+        .biz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+            padding-bottom: 22px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .biz-brand {
+            font-family: var(--head-font);
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            color: #0f172a;
+            line-height: 1.1;
+        }
+        .biz-dark-banner .biz-brand { color: #ffffff; }
+        .biz-brand-mark {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .biz-logo-box {
+            width: 36px;
+            height: 36px;
+            border-radius: 9px;
+            background: var(--accent);
+            color: #ffffff;
+            font-family: var(--head-font);
+            font-weight: 900;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .biz-brand-sub {
+            font-size: 11.8px;
+            color: #64748b;
+            margin-top: 6px;
+            line-height: 1.55;
+        }
+        .biz-doc-meta-right { text-align: right; }
+        .biz-doc-type {
+            font-family: var(--head-font);
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            color: var(--accent);
+            line-height: 1;
+            text-transform: uppercase;
+        }
+        .biz-doc-num {
+            font-size: 13px;
+            font-weight: 700;
+            color: #334155;
+            margin-top: 6px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .biz-status-pill {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .biz-status-pill.paid {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1.5px solid #86efac;
+        }
+        .biz-status-pill.due {
+            background: #fef3c7;
+            color: #b45309;
+            border: 1.5px solid #fcd34d;
+        }
+        .biz-status-pill.quote {
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1.5px solid #bfdbfe;
+        }
+
+        /* Info Grids */
+        .biz-parties {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            margin-top: 24px;
+        }
+        .biz-meta-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 22px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px 16px;
+        }
+        .biz-meta-cell-lbl {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #64748b;
+        }
+        .biz-meta-cell-val {
+            font-size: 12.8px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-top: 2px;
+        }
+        .biz-sec-lbl {
+            font-size: 10.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+        .biz-party-name {
+            font-family: var(--head-font);
+            font-size: 15.5px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+        .biz-party-info {
+            font-size: 12.2px;
+            color: #475569;
+            line-height: 1.6;
+            margin-top: 3px;
+        }
+
+        /* Line Items Table */
+        .biz-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 26px;
+        }
+        .biz-table thead th {
+            text-align: left;
+            font-size: 10.5px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #475569;
+            background: #f8fafc;
+            border-top: 2px solid var(--accent);
+            border-bottom: 1.5px solid #cbd5e1;
+            padding: 10px 10px;
+        }
+        .biz-table thead th.num,
+        .biz-table tbody td.num {
+            text-align: right;
+            white-space: nowrap;
+        }
+        .biz-table tbody td {
+            padding: 11px 10px;
+            font-size: 12.5px;
+            color: #1e293b;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+            position: relative;
+        }
+        .biz-item-title {
+            font-weight: 700;
+            color: #0f172a;
+            display: block;
+        }
+        .biz-item-desc {
+            font-size: 11.4px;
+            color: #64748b;
+            display: block;
+            margin-top: 2px;
+        }
+        .biz-table tbody td.amount-cell {
+            font-weight: 700;
+            color: #0f172a;
+            font-variant-numeric: tabular-nums;
+        }
+        .row-del-btn {
+            position: absolute;
+            left: -22px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: none;
+            background: #fee2e2;
+            color: #dc2626;
+            font-size: 11px;
+            font-weight: 800;
+            line-height: 1;
+            cursor: pointer;
+            opacity: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.14s ease, background 0.14s ease;
+        }
+        .biz-table tbody tr:hover .row-del-btn { opacity: 1; }
+        .row-del-btn:hover { background: #dc2626; color: #ffffff; }
+        .thumb-paper-scaler .row-del-btn { display: none !important; }
+
+        /* Totals & Payment Block */
+        .biz-bottom-split {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 28px;
+            margin-top: 24px;
+            align-items: start;
+        }
+        .biz-pay-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 3.5px solid var(--accent);
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+        .biz-pay-box p {
+            font-size: 12px;
+            color: #475569;
+            line-height: 1.6;
+        }
+        .biz-totals {
+            border-top: 1px solid #e2e8f0;
+        }
+        .biz-tot-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px 6px;
+            font-size: 12.6px;
+            color: #475569;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .biz-tot-row strong {
+            color: #0f172a;
+            font-variant-numeric: tabular-nums;
+        }
+        .biz-tot-grand {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+            padding: 12px 14px;
+            border-radius: 9px;
+            background: var(--accent);
+            color: #ffffff;
+            font-family: var(--head-font);
+            font-size: 16.5px;
+            font-weight: 800;
+        }
+        .biz-tot-grand.dark { background: #0f172a; }
+        .biz-tot-grand span:last-child { font-variant-numeric: tabular-nums; }
+
+        /* Proposal & SOW Cards */
+        .biz-sec { margin-top: 22px; }
+        .biz-sec-head {
+            font-family: var(--head-font);
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            padding-bottom: 5px;
+            border-bottom: 1.5px solid #e2e8f0;
+            margin-bottom: 10px;
+        }
+        .biz-p {
+            font-size: 12.5px;
+            color: #334155;
+            line-height: 1.62;
+        }
+        .biz-phase-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 10px;
+        }
+        .biz-phase-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid var(--accent);
+            border-radius: 9px;
+            padding: 13px 14px;
+        }
+        .biz-phase-tag {
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            color: var(--accent);
+        }
+        .biz-phase-card h4 {
+            font-family: var(--head-font);
+            font-size: 14px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-top: 3px;
+        }
+        .biz-phase-card p {
+            font-size: 11.6px;
+            color: #475569;
+            margin-top: 5px;
+            line-height: 1.5;
+        }
+        .biz-tier-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 10px;
+        }
+        .biz-tier-card {
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 15px 16px;
+            background: #ffffff;
+        }
+        .biz-tier-card.featured {
+            border-color: var(--accent);
+            background: #f8fafc;
+        }
+        .biz-tier-price {
+            font-family: var(--head-font);
+            font-size: 24px;
+            font-weight: 900;
+            color: #0f172a;
+            margin: 4px 0 8px;
+        }
+        .biz-ul {
+            margin-left: 16px;
+            font-size: 12px;
+            color: #334155;
+        }
+        .biz-ul li { margin-bottom: 4px; }
+
+        /* Signature Row & Doc Footer */
+        .biz-sign-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: auto;
+            padding-top: 28px;
+        }
+        .biz-sign-line {
+            border-top: 1.5px solid #94a3b8;
+            padding-top: 7px;
+            margin-top: 36px;
+            font-size: 11.8px;
+            color: #475569;
+        }
+        .biz-sign-line strong { color: #0f172a; display: block; font-size: 12.5px; }
+        .biz-doc-footer {
+            margin-top: auto;
+            padding-top: 24px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11.2px;
+            color: #64748b;
+        }
+
+        /* Freelancer Left Stripe Variant */
+        .biz-stripe-wrap {
+            display: grid;
+            grid-template-columns: 14px 1fr;
+            min-height: 1123px;
+        }
+        .biz-left-stripe { background: var(--accent); }
+
+        /* Retainer Checklist Pills */
+        .biz-deliverables-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 16px;
+            margin-top: 14px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 9px;
+            padding: 12px 16px;
+            font-size: 12px;
+            color: #334155;
+        }
+
+        /* =========================================================
+           FULLSCREEN LIVE CLICK-TO-EDIT STUDIO MODAL
+           ========================================================= */
+        .studio-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(6px);
+            display: none;
+            flex-direction: column;
+        }
+        .studio-overlay.active { display: flex; }
+
+        .studio-topbar {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1.15rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .studio-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .studio-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 800;
+        }
+        .studio-tip {
+            font-size: 0.74rem;
+            color: #6ee7b7;
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 0.18rem 0.55rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+        .studio-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            flex-wrap: wrap;
+        }
+        .swatch-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px 7px;
+            border-radius: 999px;
+        }
+        .swatch {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: transform 0.14s ease, border-color 0.14s ease;
+        }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+
+        .studio-select {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 8px;
+            padding: 0.32rem 0.6rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            outline: none;
+        }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+
+        .studio-btn {
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.09);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.38rem 0.72rem;
+            border-radius: 8px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.36rem;
+            transition: all 0.15s ease;
+        }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.add-row {
+            background: rgba(245, 158, 11, 0.2);
+            border-color: rgba(245, 158, 11, 0.45);
+            color: #fde68a;
+        }
+        .studio-btn.add-row:hover { background: rgba(245, 158, 11, 0.35); }
+        .studio-btn.pdf {
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
+            border-color: transparent;
+        }
+        .studio-btn.png {
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-color: transparent;
+        }
+        .studio-btn.close-btn {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.45);
+            color: #fecaca;
+        }
+        .studio-btn.close-btn:hover {
+            background: #dc2626;
+            color: #ffffff;
+        }
+
+        .studio-canvas-scroll {
+            flex: 1;
+            overflow: auto;
+            padding: 1.5rem 1rem 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .studio-paper-host {
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+            border-radius: 4px;
+            overflow: hidden;
+            transform-origin: top center;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            top: 64px;
+            right: 20px;
+            z-index: 10050;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+            display: none;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .toast.show { display: flex; }
+
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 0.9rem 1.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        /* Clean Vector A4 Print / Save as PDF */
+        @page { size: A4; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay {
+                position: static !important;
+                display: block !important;
+                background: #ffffff !important;
+            }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll {
+                padding: 0 !important;
+                overflow: visible !important;
+                display: block !important;
+            }
+            .studio-paper-host {
+                box-shadow: none !important;
+                transform: none !important;
+                margin: 0 !important;
+            }
+            .row-del-btn { display: none !important; }
+            .a4-sheet [contenteditable="true"] {
+                background: transparent !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Business &amp; Invoices</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com/tools/invoice-maker" class="nav-btn primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Full Invoice Tool</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Business &amp; Invoices</h1>
+            <span class="page-bar-hint">Click any template &rarr; edit text &amp; prices live (auto-calculates) &rarr; export PDF or PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="invoice">Invoices <span class="filter-count">(4)</span></button>
+            <button type="button" class="filter-pill" data-cat="proposal">Quotes &amp; Proposals <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="receipt">Receipts &amp; POs <span class="filter-count">(2)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <!-- Live Click-to-Edit A4 Studio Modal -->
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Template Editor">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Template Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-calculator"></i> Click to edit &bull; Totals auto-calculate</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
+                    <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#1e293b" style="background:#1e293b;" aria-label="Charcoal"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
+                    <button type="button" class="swatch" data-color="#0f766e" style="background:#0f766e;" aria-label="Teal"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="sans">Inter Clean</option>
+                    <option value="serif">Merriweather Editorial</option>
+                    <option value="outfit">Outfit Modern</option>
+                    <option value="mono">JetBrains Mono</option>
+                </select>
+                <button type="button" class="studio-btn add-row" id="studio-add-row-btn" title="Add line item row"><i class="fa-solid fa-plus"></i> Row</button>
+                <button type="button" class="studio-btn" id="studio-copy-btn" title="Copy plain text"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn" title="Restore sample text"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Save PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_biz_v1_';
+        const FONT_PRESETS = {
+            sans: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            serif: { body: "'Merriweather', Georgia, serif", head: "'Merriweather', Georgia, serif" },
+            outfit: { body: "'Outfit', 'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            mono: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+        };
+
+        const TEMPLATES = [
+            {
+                id: 'inv-saas',
+                name: 'Clean SaaS Invoice',
+                cat: 'invoice',
+                catLabel: 'Invoice',
+                desc: 'Crisp Swiss-grid invoice with auto-calculating tax & wire info.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-top-strip"></div>
+                    <div class="biz-pad" style="padding-top:38px;">
+                        <div class="biz-header">
+                            <div>
+                                <div class="biz-brand-mark">
+                                    <span class="biz-logo-box" contenteditable="true">NS</span>
+                                    <span class="biz-brand" contenteditable="true">NORTHSTAR LABS INC.</span>
+                                </div>
+                                <div class="biz-brand-sub" contenteditable="true">
+                                    548 Market Street, Suite 4100, San Francisco, CA 94104<br>
+                                    billing@northstarlabs.io &bull; +1 (415) 555-0188 &bull; Tax ID: 84-2910442
+                                </div>
+                            </div>
+                            <div class="biz-doc-meta-right">
+                                <div class="biz-doc-type" contenteditable="true">INVOICE</div>
+                                <div class="biz-doc-num" contenteditable="true">#INV-2026-0418</div>
+                                <span class="biz-status-pill due" contenteditable="true">Due Net 14</span>
+                            </div>
+                        </div>
+
+                        <div class="biz-meta-bar">
+                            <div>
+                                <div class="biz-meta-cell-lbl">Issue Date</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 15, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Due Date</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 29, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">PO Reference</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">PO-77412</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Currency</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">USD ($)</div>
+                            </div>
+                        </div>
+
+                        <div class="biz-parties">
+                            <div>
+                                <div class="biz-sec-lbl">Bill To</div>
+                                <div class="biz-party-name" contenteditable="true">Apex Cloud Retail LLC</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Attn: Rachel Morgan, VP Finance<br>
+                                    210 Congress Ave, Austin, TX 78701<br>
+                                    accounts@apexcloudretail.com
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sec-lbl">Project Scope</div>
+                                <div class="biz-party-name" contenteditable="true">Q4 Web Platform Redesign</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Milestone 2 — Design System, Storefront UI &amp; Performance Audit
+                                </div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">Description</th>
+                                    <th class="num" style="width:12%;">Qty</th>
+                                    <th class="num" style="width:18%;">Unit Price</th>
+                                    <th class="num" style="width:18%;">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">UI/UX Design System &amp; Figma Tokens</span><span class="biz-item-desc" contenteditable="true">48 reusable components, responsive breakpoints &amp; dark mode</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$2,400.00</td>
+                                    <td class="num amount-cell" data-col="amount">$2,400.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Frontend Engineering Sprint (Next.js)</span><span class="biz-item-desc" contenteditable="true">Checkout redesign, edge caching &amp; Core Web Vitals optimization</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">24</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$125.00</td>
+                                    <td class="num amount-cell" data-col="amount">$3,000.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Automated QA &amp; Cross-Browser Testing</span><span class="biz-item-desc" contenteditable="true">Playwright regression suite across desktop &amp; mobile viewports</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$650.00</td>
+                                    <td class="num amount-cell" data-col="amount">$650.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Payment Instructions (ACH / Wire)</div>
+                                <p contenteditable="true">
+                                    <strong>Bank:</strong> Mercury Commercial Bank (US)<br>
+                                    <strong>Account Name:</strong> Northstar Labs Inc.<br>
+                                    <strong>Routing / Account:</strong> 021000021 / 9840012774<br>
+                                    <strong>Reference:</strong> Please include #INV-2026-0418
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$6,050.00</strong></div>
+                                <div class="biz-tot-row"><span>Tax (<span data-sum="tax-pct" contenteditable="true">8</span>%)</span><strong data-sum="tax">$484.00</strong></div>
+                                <div class="biz-tot-grand"><span>Total Due</span><span data-sum="total">$6,534.00</span></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-doc-footer">
+                            <span contenteditable="true">Thank you for your business &mdash; questions? billing@northstarlabs.io</span>
+                            <span contenteditable="true">Page 1 of 1</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'inv-exec',
+                name: 'Executive Dark Header Invoice',
+                cat: 'invoice',
+                catLabel: 'Invoice',
+                desc: 'High-contrast dark header banner built for agencies & consultancies.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-dark-banner">
+                        <div>
+                            <div class="biz-brand" contenteditable="true">MERCER ADVISORY GROUP</div>
+                            <div class="biz-brand-sub" contenteditable="true">
+                                155 N Wacker Drive, Suite 2200, Chicago, IL 60606<br>
+                                finance@merceradvisory.com &bull; +1 (312) 555-0192
+                            </div>
+                        </div>
+                        <div class="biz-doc-meta-right">
+                            <div class="biz-doc-type" contenteditable="true">INVOICE</div>
+                            <div class="biz-doc-num" contenteditable="true">NO. MAG-2026-092</div>
+                        </div>
+                    </div>
+                    <div class="biz-pad" style="padding-top:30px;">
+                        <div class="biz-parties" style="margin-top:0;">
+                            <div>
+                                <div class="biz-sec-lbl">Billed To</div>
+                                <div class="biz-party-name" contenteditable="true">Vanguard Logistics Corp.</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Attn: David Chen, Operations Director<br>
+                                    800 West Fulton Market, Chicago, IL 60607<br>
+                                    ap@vanguardlogistics.com
+                                </div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div class="biz-sec-lbl">Invoice Summary</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    <strong>Issued:</strong> December 15, 2026<br>
+                                    <strong>Payment Due:</strong> January 14, 2027 (Net 30)<br>
+                                    <strong>Engagement:</strong> Supply Chain Strategy Audit
+                                </div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">Consulting Deliverable</th>
+                                    <th class="num" style="width:12%;">Days</th>
+                                    <th class="num" style="width:18%;">Day Rate</th>
+                                    <th class="num" style="width:18%;">Line Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Regional Fulfillment Network Diagnostic</span><span class="biz-item-desc" contenteditable="true">12-hub SLA audit, cost-per-order modeling &amp; executive readout</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">4</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$1,450.00</td>
+                                    <td class="num amount-cell" data-col="amount">$5,800.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Carrier Contract Renegotiation Playbook</span><span class="biz-item-desc" contenteditable="true">Benchmarking against 6 regional freight partners</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">2</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$1,450.00</td>
+                                    <td class="num amount-cell" data-col="amount">$2,900.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Executive KPI Dashboard Implementation</span><span class="biz-item-desc" contenteditable="true">Automated weekly Power BI reporting setup &amp; team training</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$1,800.00</td>
+                                    <td class="num amount-cell" data-col="amount">$1,800.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Remittance Details</div>
+                                <p contenteditable="true">
+                                    <strong>Wire / ACH:</strong> Chase Business Checking<br>
+                                    <strong>ABA Routing:</strong> 071000013 &bull; <strong>Acct:</strong> 441802915<br>
+                                    <strong>Terms:</strong> Net 30 from issue date. Late balances accrue 1.5% monthly.
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$10,500.00</strong></div>
+                                <div class="biz-tot-row"><span>Tax (<span data-sum="tax-pct" contenteditable="true">0</span>%)</span><strong data-sum="tax">$0.00</strong></div>
+                                <div class="biz-tot-grand dark"><span>Balance Due</span><span data-sum="total">$10,500.00</span></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-doc-footer">
+                            <span contenteditable="true">Mercer Advisory Group LLC &bull; Confidential Client Billing</span>
+                            <span contenteditable="true">merceradvisory.com</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'inv-freelance',
+                name: 'Freelancer Studio Invoice',
+                cat: 'invoice',
+                catLabel: 'Invoice',
+                desc: 'Left-accent indie creator invoice with Wise, PayPal & Stripe details.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-stripe-wrap">
+                        <div class="biz-left-stripe"></div>
+                        <div class="biz-pad" style="padding:44px 48px;">
+                            <div class="biz-header">
+                                <div>
+                                    <div class="biz-brand" contenteditable="true">HANNAH BROOKS DESIGN</div>
+                                    <div class="biz-brand-sub" contenteditable="true">
+                                        Independent Product Designer &bull; London, United Kingdom<br>
+                                        hello@hannahbrooks.design &bull; +44 20 7946 0821
+                                    </div>
+                                </div>
+                                <div class="biz-doc-meta-right">
+                                    <div class="biz-doc-type" contenteditable="true">INVOICE</div>
+                                    <div class="biz-doc-num" contenteditable="true">#HB-0114</div>
+                                    <span class="biz-status-pill due" contenteditable="true">Due in 7 Days</span>
+                                </div>
+                            </div>
+
+                            <div class="biz-parties">
+                                <div>
+                                    <div class="biz-sec-lbl">Client</div>
+                                    <div class="biz-party-name" contenteditable="true">WorkGrid Software Ltd.</div>
+                                    <div class="biz-party-info" contenteditable="true">
+                                        18 Soho Square, London W1D 3QL<br>
+                                        finance@workgrid.co.uk
+                                    </div>
+                                </div>
+                                <div style="text-align:right;">
+                                    <div class="biz-sec-lbl">Billing Dates</div>
+                                    <div class="biz-party-info" contenteditable="true">
+                                        <strong>Invoice Date:</strong> 15 Dec 2026<br>
+                                        <strong>Due Date:</strong> 22 Dec 2026<br>
+                                        <strong>Currency:</strong> GBP (&pound;)
+                                    </div>
+                                </div>
+                            </div>
+
+                            <table class="biz-table" data-calc-table="true" data-currency="£">
+                                <thead>
+                                    <tr>
+                                        <th style="width:52%;">Work Completed</th>
+                                        <th class="num" style="width:12%;">Hrs</th>
+                                        <th class="num" style="width:18%;">Rate</th>
+                                        <th class="num" style="width:18%;">Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Mobile Onboarding Prototype (Figma)</span><span class="biz-item-desc" contenteditable="true">14 interactive screens + micro-interaction specs</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">18</td>
+                                        <td class="num" data-col="rate" contenteditable="true">&pound;85.00</td>
+                                        <td class="num amount-cell" data-col="amount">&pound;1,530.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Landing Page Visual Refresh</span><span class="biz-item-desc" contenteditable="true">Hero graphics, pricing section &amp; mobile layout</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">10</td>
+                                        <td class="num" data-col="rate" contenteditable="true">&pound;85.00</td>
+                                        <td class="num amount-cell" data-col="amount">&pound;850.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Developer Handoff &amp; Design QA</span><span class="biz-item-desc" contenteditable="true">Component token review &amp; Loom walkthroughs</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">4</td>
+                                        <td class="num" data-col="rate" contenteditable="true">&pound;85.00</td>
+                                        <td class="num amount-cell" data-col="amount">&pound;340.00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="biz-bottom-split">
+                                <div class="biz-pay-box">
+                                    <div class="biz-sec-lbl">Easy Payment Options</div>
+                                    <p contenteditable="true">
+                                        <strong>UK Bank / Wise:</strong> Sort 23-14-70 &bull; Acct 88421094<br>
+                                        <strong>PayPal:</strong> paypal.me/hannahbrooksdesign<br>
+                                        <strong>Note:</strong> Thank you for the awesome collaboration!
+                                    </p>
+                                </div>
+                                <div class="biz-totals">
+                                    <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">&pound;2,720.00</strong></div>
+                                    <div class="biz-tot-row"><span>VAT (<span data-sum="tax-pct" contenteditable="true">0</span>%)</span><strong data-sum="tax">&pound;0.00</strong></div>
+                                    <div class="biz-tot-grand"><span>Amount Due</span><span data-sum="total">&pound;2,720.00</span></div>
+                                </div>
+                            </div>
+
+                            <div class="biz-doc-footer">
+                                <span contenteditable="true">All source Figma files transfer upon cleared payment.</span>
+                                <span contenteditable="true">hannahbrooks.design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'inv-retainer',
+                name: 'Monthly Retainer Invoice',
+                cat: 'invoice',
+                catLabel: 'Invoice',
+                desc: 'Recurring monthly retainer billing with included deliverables grid.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-top-strip"></div>
+                    <div class="biz-pad" style="padding-top:38px;">
+                        <div class="biz-header">
+                            <div>
+                                <div class="biz-brand" contenteditable="true">KINETIC GROWTH STUDIO</div>
+                                <div class="biz-brand-sub" contenteditable="true">
+                                    Product Engineering &amp; SEO Retainers &bull; Austin, TX<br>
+                                    billing@kineticgrowth.co &bull; +1 (512) 555-0144
+                                </div>
+                            </div>
+                            <div class="biz-doc-meta-right">
+                                <div class="biz-doc-type" contenteditable="true">RETAINER</div>
+                                <div class="biz-doc-num" contenteditable="true">#RET-2026-12</div>
+                                <span class="biz-status-pill quote" contenteditable="true">December Cycle</span>
+                            </div>
+                        </div>
+
+                        <div class="biz-parties">
+                            <div>
+                                <div class="biz-sec-lbl">Retainer Client</div>
+                                <div class="biz-party-name" contenteditable="true">PulseMetrics SaaS Inc.</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Attn: Claire Bennett, Head of Product<br>
+                                    700 Lavaca St, Suite 1400, Austin, TX 78701
+                                </div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div class="biz-sec-lbl">Billing Period</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    <strong>Cycle:</strong> Dec 1 &ndash; Dec 31, 2026<br>
+                                    <strong>Issued:</strong> Dec 15, 2026<br>
+                                    <strong>Auto-Pay / Due:</strong> Jan 1, 2027
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sec" style="margin-top:18px;">
+                            <div class="biz-sec-lbl">Deliverables Included This Month</div>
+                            <div class="biz-deliverables-grid" contenteditable="true">
+                                <div>&check; Weekly frontend &amp; performance sprints</div>
+                                <div>&check; Dedicated Slack channel &amp; 24h SLA</div>
+                                <div>&check; Monthly Core Web Vitals &amp; SEO report</div>
+                                <div>&check; Priority hotfixes &amp; QA automation runs</div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$" style="margin-top:20px;">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">Plan / Add-On</th>
+                                    <th class="num" style="width:12%;">Qty</th>
+                                    <th class="num" style="width:18%;">Monthly Fee</th>
+                                    <th class="num" style="width:18%;">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Growth Engineering Monthly Retainer</span><span class="biz-item-desc" contenteditable="true">Up to 40 dedicated engineering &amp; UX hours per month</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$4,500.00</td>
+                                    <td class="num amount-cell" data-col="amount">$4,500.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Cloudflare Edge Monitoring &amp; Hosting Ops</span><span class="biz-item-desc" contenteditable="true">CI/CD maintenance, uptime alerts &amp; security headers</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$450.00</td>
+                                    <td class="num amount-cell" data-col="amount">$450.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Payment &amp; Renewal Policy</div>
+                                <p contenteditable="true">
+                                    <strong>Payment:</strong> ACH Direct Debit or Wire to Silicon Valley Bank #44120981.<br>
+                                    <strong>Cancellation:</strong> Month-to-month with 14-day written notice prior to next billing date.
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$4,950.00</strong></div>
+                                <div class="biz-tot-row"><span>Tax (<span data-sum="tax-pct" contenteditable="true">0</span>%)</span><strong data-sum="tax">$0.00</strong></div>
+                                <div class="biz-tot-grand"><span>Monthly Total</span><span data-sum="total">$4,950.00</span></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-doc-footer">
+                            <span contenteditable="true">Kinetic Growth Studio LLC &bull; Recurring Retainer Statement</span>
+                            <span contenteditable="true">billing@kineticgrowth.co</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'quote-estimate',
+                name: 'Project Quotation & Estimate',
+                cat: 'proposal',
+                catLabel: 'Quotation',
+                desc: 'Itemized price quote with validity date & client approval sign-off.',
+                defaultColor: '#0f766e',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-top-strip"></div>
+                    <div class="biz-pad" style="padding-top:38px;">
+                        <div class="biz-header">
+                            <div>
+                                <div class="biz-brand" contenteditable="true">CLEARLINE DIGITAL STUDIO</div>
+                                <div class="biz-brand-sub" contenteditable="true">
+                                    Web Development &amp; Brand Systems &bull; Seattle, WA<br>
+                                    quotes@clearlinedigital.com &bull; +1 (206) 555-0167
+                                </div>
+                            </div>
+                            <div class="biz-doc-meta-right">
+                                <div class="biz-doc-type" contenteditable="true">QUOTATION</div>
+                                <div class="biz-doc-num" contenteditable="true">#QT-2026-309</div>
+                                <span class="biz-status-pill quote" contenteditable="true">Valid 30 Days</span>
+                            </div>
+                        </div>
+
+                        <div class="biz-meta-bar">
+                            <div>
+                                <div class="biz-meta-cell-lbl">Prepared For</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Horizon Commerce</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Quote Date</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 15, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Valid Until</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Jan 14, 2027</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Est. Timeline</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">4 Weeks</div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$" style="margin-top:22px;">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">Scope &amp; Deliverables</th>
+                                    <th class="num" style="width:12%;">Qty</th>
+                                    <th class="num" style="width:18%;">Unit Price</th>
+                                    <th class="num" style="width:18%;">Estimate</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Brand Discovery &amp; Wireframe Architecture</span><span class="biz-item-desc" contenteditable="true">Sitemap, conversion funnel wireframes &amp; copy structure</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$1,200.00</td>
+                                    <td class="num amount-cell" data-col="amount">$1,200.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Custom Marketing Website (6 Pages)</span><span class="biz-item-desc" contenteditable="true">Responsive build, animations, contact forms &amp; CMS setup</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$3,800.00</td>
+                                    <td class="num amount-cell" data-col="amount">$3,800.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Technical SEO &amp; Analytics Integration</span><span class="biz-item-desc" contenteditable="true">Schema markup, GA4 events, sitemap &amp; speed optimization</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$750.00</td>
+                                    <td class="num amount-cell" data-col="amount">$750.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Terms &amp; Payment Schedule</div>
+                                <p contenteditable="true">
+                                    &bull; 50% deposit due upon approval to schedule kickoff.<br>
+                                    &bull; 50% balance due upon final staging review before launch.<br>
+                                    &bull; Includes 2 rounds of visual revisions &amp; 14-day post-launch support.
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$5,750.00</strong></div>
+                                <div class="biz-tot-row"><span>Tax (<span data-sum="tax-pct" contenteditable="true">0</span>%)</span><strong data-sum="tax">$0.00</strong></div>
+                                <div class="biz-tot-grand"><span>Estimated Total</span><span data-sum="total">$5,750.00</span></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sign-grid">
+                            <div>
+                                <div class="biz-sign-line">
+                                    <strong contenteditable="true">Client Acceptance Signature</strong>
+                                    <span contenteditable="true">Name &amp; Date</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sign-line">
+                                    <strong contenteditable="true">Prepared By: Liam Mitchell</strong>
+                                    <span contenteditable="true">Director, Clearline Digital Studio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'prop-onepage',
+                name: '1-Page Client Proposal',
+                cat: 'proposal',
+                catLabel: 'Proposal',
+                desc: 'Executive 1-page pitch with 3-phase timeline & 2 pricing packages.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-dark-banner" style="padding:32px 52px 28px;">
+                        <div>
+                            <div class="biz-sec-lbl" style="color:#93c5fd;">PROJECT PROPOSAL &bull; Q1 2027</div>
+                            <div class="biz-brand" style="font-size:27px;" contenteditable="true">E-Commerce Conversion Redesign</div>
+                            <div class="biz-brand-sub" contenteditable="true">Prepared for Apex Cloud Retail LLC &bull; Submitted by Northstar Labs</div>
+                        </div>
+                        <div class="biz-doc-meta-right">
+                            <div class="biz-doc-num" style="margin-top:4px;" contenteditable="true">Dec 15, 2026</div>
+                            <div class="biz-brand-sub" contenteditable="true">hello@northstarlabs.io</div>
+                        </div>
+                    </div>
+                    <div class="biz-pad" style="padding-top:26px;">
+                        <div class="biz-sec" style="margin-top:0;">
+                            <div class="biz-sec-head" contenteditable="true">1. The Opportunity &amp; Goal</div>
+                            <p class="biz-p" contenteditable="true">Apex Cloud Retail currently sees strong organic traffic, but mobile checkout friction causes 64% cart abandonment. Over 4 weeks, Northstar Labs will redesign your product detail and checkout experience to lift mobile conversion by 20&ndash;35% and bring Lighthouse performance above 95.</p>
+                        </div>
+
+                        <div class="biz-sec">
+                            <div class="biz-sec-head" contenteditable="true">2. Delivery Roadmap (4 Weeks)</div>
+                            <div class="biz-phase-grid">
+                                <div class="biz-phase-card">
+                                    <div class="biz-phase-tag" contenteditable="true">Week 1</div>
+                                    <h4 contenteditable="true">Audit &amp; UX Flows</h4>
+                                    <p contenteditable="true">Funnel telemetry review, mobile checkout wireframes, and interactive Figma click-through.</p>
+                                </div>
+                                <div class="biz-phase-card">
+                                    <div class="biz-phase-tag" contenteditable="true">Weeks 2&ndash;3</div>
+                                    <h4 contenteditable="true">UI &amp; Edge Build</h4>
+                                    <p contenteditable="true">Production React/Next.js frontend, Express Pay integration, and Core Web Vitals tuning.</p>
+                                </div>
+                                <div class="biz-phase-card">
+                                    <div class="biz-phase-tag" contenteditable="true">Week 4</div>
+                                    <h4 contenteditable="true">QA &amp; Launch</h4>
+                                    <p contenteditable="true">Cross-device Playwright testing, A/B analytics verification, and zero-downtime rollout.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sec">
+                            <div class="biz-sec-head" contenteditable="true">3. Investment Options</div>
+                            <div class="biz-tier-grid">
+                                <div class="biz-tier-card">
+                                    <div class="biz-sec-lbl" contenteditable="true">Option A &bull; Core Redesign</div>
+                                    <div class="biz-tier-price" contenteditable="true">$4,800</div>
+                                    <ul class="biz-ul">
+                                        <li contenteditable="true">Complete checkout &amp; cart UX redesign</li>
+                                        <li contenteditable="true">Mobile-first responsive frontend build</li>
+                                        <li contenteditable="true">Core Web Vitals speed optimization</li>
+                                        <li contenteditable="true">14 days post-launch bug warranty</li>
+                                    </ul>
+                                </div>
+                                <div class="biz-tier-card featured">
+                                    <div class="biz-sec-lbl" contenteditable="true">Option B &bull; Growth Partner (Recommended)</div>
+                                    <div class="biz-tier-price" contenteditable="true">$7,200</div>
+                                    <ul class="biz-ul">
+                                        <li contenteditable="true">Everything in Option A Core Redesign</li>
+                                        <li contenteditable="true">Full 40+ component Figma Design System</li>
+                                        <li contenteditable="true">A/B experiment setup + GA4 funnel tracking</li>
+                                        <li contenteditable="true">30 days priority optimization &amp; Slack support</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sign-grid" style="padding-top:18px;">
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:26px;">
+                                    <strong contenteditable="true">Approved Option (A / B) &amp; Client Signature</strong>
+                                    <span contenteditable="true">Rachel Morgan &bull; Apex Cloud Retail LLC</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:26px;">
+                                    <strong contenteditable="true">Provider Signature</strong>
+                                    <span contenteditable="true">Claire Bennett &bull; Northstar Labs Inc.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'sow-clean',
+                name: 'Statement of Work (SOW)',
+                cat: 'proposal',
+                catLabel: 'SOW',
+                desc: '1-page scope, 50/30/20 milestone schedule & legal sign-off sheet.',
+                defaultColor: '#1e293b',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-top-strip"></div>
+                    <div class="biz-pad" style="padding-top:36px;">
+                        <div class="biz-header">
+                            <div>
+                                <div class="biz-brand" contenteditable="true">STATEMENT OF WORK</div>
+                                <div class="biz-brand-sub" contenteditable="true">Agreement Ref: SOW-2026-084 &bull; Effective Date: December 15, 2026</div>
+                            </div>
+                            <div class="biz-doc-meta-right">
+                                <span class="biz-status-pill quote" contenteditable="true">Fixed-Scope</span>
+                            </div>
+                        </div>
+
+                        <div class="biz-parties" style="margin-top:18px;">
+                            <div>
+                                <div class="biz-sec-lbl">Service Provider</div>
+                                <div class="biz-party-name" contenteditable="true">Northstar Labs Inc.</div>
+                                <div class="biz-party-info" contenteditable="true">548 Market St, San Francisco, CA 94104<br>Contact: Claire Bennett &bull; claire@northstarlabs.io</div>
+                            </div>
+                            <div>
+                                <div class="biz-sec-lbl">Client</div>
+                                <div class="biz-party-name" contenteditable="true">BrightPath Health Technologies</div>
+                                <div class="biz-party-info" contenteditable="true">100 Federal St, Boston, MA 02110<br>Contact: Marcus Hill &bull; m.hill@brightpath.io</div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sec" style="margin-top:18px;">
+                            <div class="biz-sec-head" contenteditable="true">1. Scope of Services &amp; Deliverables</div>
+                            <p class="biz-p" contenteditable="true">Provider will design, engineer, and test the Patient Portal v2 web application, including: (a) responsive Figma UI kit, (b) React/TypeScript frontend integrated with Client REST APIs, (c) WCAG 2.1 AA accessibility verification, and (d) full GitHub repository handoff with deployment documentation.</p>
+                        </div>
+
+                        <div class="biz-sec" style="margin-top:16px;">
+                            <div class="biz-sec-head" contenteditable="true">2. Milestone &amp; Payment Schedule</div>
+                            <table class="biz-table" data-calc-table="true" data-currency="$" style="margin-top:10px;">
+                                <thead>
+                                    <tr>
+                                        <th style="width:52%;">Milestone</th>
+                                        <th class="num" style="width:12%;">Qty</th>
+                                        <th class="num" style="width:18%;">Fee</th>
+                                        <th class="num" style="width:18%;">Subtotal</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">M1: Kickoff Deposit &amp; Architecture (50%)</span><span class="biz-item-desc" contenteditable="true">Due upon signing &bull; Target completion: Jan 5, 2027</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">1</td>
+                                        <td class="num" data-col="rate" contenteditable="true">$4,500.00</td>
+                                        <td class="num amount-cell" data-col="amount">$4,500.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">M2: Staging Build &amp; QA Review (30%)</span><span class="biz-item-desc" contenteditable="true">Interactive staging deployment &bull; Target: Jan 22, 2027</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">1</td>
+                                        <td class="num" data-col="rate" contenteditable="true">$2,700.00</td>
+                                        <td class="num amount-cell" data-col="amount">$2,700.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">M3: Production Launch &amp; IP Transfer (20%)</span><span class="biz-item-desc" contenteditable="true">Final sign-off &amp; repo transfer &bull; Target: Feb 2, 2027</span></td>
+                                        <td class="num" data-col="qty" contenteditable="true">1</td>
+                                        <td class="num" data-col="rate" contenteditable="true">$1,800.00</td>
+                                        <td class="num amount-cell" data-col="amount">$1,800.00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <div style="display:flex; justify-content:flex-end; margin-top:12px;">
+                                <div style="width:270px;">
+                                    <div class="biz-tot-row" style="display:none;"><span data-sum="subtotal">$9,000.00</span><span data-sum="tax-pct">0</span><span data-sum="tax">$0.00</span></div>
+                                    <div class="biz-tot-grand dark"><span>Total Fixed Fee</span><span data-sum="total">$9,000.00</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sec" style="margin-top:14px;">
+                            <div class="biz-sec-head" contenteditable="true">3. Ownership &amp; Change Requests</div>
+                            <p class="biz-p" contenteditable="true">Upon full payment of all milestones, 100% of intellectual property and source code transfers to Client. Any additions outside Section 1 will be estimated in writing before work begins. Invoices are payable Net 10.</p>
+                        </div>
+
+                        <div class="biz-sign-grid" style="padding-top:14px;">
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:26px;">
+                                    <strong contenteditable="true">Client Authorized Signature</strong>
+                                    <span contenteditable="true">Marcus Hill &bull; BrightPath Health Technologies</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:26px;">
+                                    <strong contenteditable="true">Provider Authorized Signature</strong>
+                                    <span contenteditable="true">Claire Bennett &bull; Northstar Labs Inc.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'rcpt-official',
+                name: 'Official Payment Receipt',
+                cat: 'receipt',
+                catLabel: 'Receipt',
+                desc: 'Clean PAID IN FULL receipt with transaction ID & $0.00 balance.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-top-strip"></div>
+                    <div class="biz-pad" style="padding-top:38px;">
+                        <div class="biz-header">
+                            <div>
+                                <div class="biz-brand-mark">
+                                    <span class="biz-logo-box" contenteditable="true">&check;</span>
+                                    <span class="biz-brand" contenteditable="true">NORTHSTAR LABS INC.</span>
+                                </div>
+                                <div class="biz-brand-sub" contenteditable="true">
+                                    548 Market Street, San Francisco, CA 94104<br>
+                                    receipts@northstarlabs.io &bull; +1 (415) 555-0188
+                                </div>
+                            </div>
+                            <div class="biz-doc-meta-right">
+                                <div class="biz-doc-type" contenteditable="true">RECEIPT</div>
+                                <div class="biz-doc-num" contenteditable="true">#RCPT-2026-0418</div>
+                                <span class="biz-status-pill paid" contenteditable="true">&#10003; PAID IN FULL</span>
+                            </div>
+                        </div>
+
+                        <div class="biz-meta-bar">
+                            <div>
+                                <div class="biz-meta-cell-lbl">Payment Date</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 15, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Payment Method</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Stripe / Visa &bull;&bull;4242</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Transaction ID</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">TXN-9841028A</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Invoice Ref</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">#INV-2026-0418</div>
+                            </div>
+                        </div>
+
+                        <div class="biz-parties">
+                            <div>
+                                <div class="biz-sec-lbl">Received From</div>
+                                <div class="biz-party-name" contenteditable="true">Apex Cloud Retail LLC</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Attn: Rachel Morgan<br>
+                                    210 Congress Ave, Austin, TX 78701<br>
+                                    accounts@apexcloudretail.com
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sec-lbl">Confirmation Note</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    This receipt confirms full settlement of the services listed below. No further balance is due on this invoice.
+                                </div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">Item Paid</th>
+                                    <th class="num" style="width:12%;">Qty</th>
+                                    <th class="num" style="width:18%;">Unit Price</th>
+                                    <th class="num" style="width:18%;">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">UI/UX Design System &amp; Component Library</span><span class="biz-item-desc" contenteditable="true">Milestone 2 final payment</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$2,400.00</td>
+                                    <td class="num amount-cell" data-col="amount">$2,400.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Core Web Vitals &amp; QA Engineering Sprint</span><span class="biz-item-desc" contenteditable="true">Performance optimization &amp; Playwright test suite</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">1</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$1,200.00</td>
+                                    <td class="num amount-cell" data-col="amount">$1,200.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Tax &amp; Accounting Record</div>
+                                <p contenteditable="true">
+                                    Keep this official receipt for your bookkeeping and tax filings. For billing questions, reach out to receipts@northstarlabs.io referencing #RCPT-2026-0418.
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$3,600.00</strong></div>
+                                <div class="biz-tot-row"><span>Tax (<span data-sum="tax-pct" contenteditable="true">0</span>%)</span><strong data-sum="tax">$0.00</strong></div>
+                                <div class="biz-tot-grand"><span>Amount Paid</span><span data-sum="total">$3,600.00</span></div>
+                                <div class="biz-tot-row" style="margin-top:6px;"><span>Remaining Balance</span><strong style="color:#059669;" contenteditable="true">$0.00</strong></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-doc-footer">
+                            <span contenteditable="true">Thank you for your prompt payment!</span>
+                            <span contenteditable="true">Officially Issued by Northstar Labs Inc.</span>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'po-standard',
+                name: 'Purchase Order (PO)',
+                cat: 'receipt',
+                catLabel: 'Purchase Order',
+                desc: 'Corporate vendor purchase order with SKU table & buyer approval.',
+                defaultColor: '#1e293b',
+                html: `
+                <div class="a4-sheet">
+                    <div class="biz-dark-banner" style="padding:30px 52px 26px;">
+                        <div>
+                            <div class="biz-brand" contenteditable="true">APEX CLOUD RETAIL LLC</div>
+                            <div class="biz-brand-sub" contenteditable="true">
+                                Procurement Dept &bull; 210 Congress Ave, Austin, TX 78701<br>
+                                procurement@apexcloudretail.com &bull; +1 (512) 555-0199
+                            </div>
+                        </div>
+                        <div class="biz-doc-meta-right">
+                            <div class="biz-doc-type" style="font-size:26px;" contenteditable="true">PURCHASE ORDER</div>
+                            <div class="biz-doc-num" contenteditable="true">PO #2026-8841</div>
+                        </div>
+                    </div>
+                    <div class="biz-pad" style="padding-top:26px;">
+                        <div class="biz-parties" style="margin-top:0;">
+                            <div>
+                                <div class="biz-sec-lbl">Vendor / Supplier</div>
+                                <div class="biz-party-name" contenteditable="true">ProGear Hardware Supply Co.</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Attn: Enterprise Fulfillment Desk<br>
+                                    4900 Commerce Parkway, Dallas, TX 75247<br>
+                                    orders@progearhardware.com
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sec-lbl">Ship To</div>
+                                <div class="biz-party-name" contenteditable="true">Apex Austin Warehouse #2</div>
+                                <div class="biz-party-info" contenteditable="true">
+                                    Receiving Dock B &bull; 920 East 6th St, Austin, TX 78702<br>
+                                    Contact: Jordan Lee &bull; +1 (512) 555-0133
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="biz-meta-bar">
+                            <div>
+                                <div class="biz-meta-cell-lbl">Order Date</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 15, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Delivery By</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Dec 23, 2026</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Shipping Via</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">FedEx Ground</div>
+                            </div>
+                            <div>
+                                <div class="biz-meta-cell-lbl">Payment Terms</div>
+                                <div class="biz-meta-cell-val" contenteditable="true">Net 30</div>
+                            </div>
+                        </div>
+
+                        <table class="biz-table" data-calc-table="true" data-currency="$" style="margin-top:20px;">
+                            <thead>
+                                <tr>
+                                    <th style="width:52%;">SKU &amp; Item Description</th>
+                                    <th class="num" style="width:12%;">Qty</th>
+                                    <th class="num" style="width:18%;">Unit Price</th>
+                                    <th class="num" style="width:18%;">Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">SKU-MN27 &bull; 27" 4K USB-C Studio Monitor</span><span class="biz-item-desc" contenteditable="true">IPS anti-glare display with 90W power delivery</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">6</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$420.00</td>
+                                    <td class="num amount-cell" data-col="amount">$2,520.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">SKU-DK09 &bull; Thunderbolt 4 Workstation Dock</span><span class="biz-item-desc" contenteditable="true">Dual display output + Gigabit Ethernet</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">6</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$185.00</td>
+                                    <td class="num amount-cell" data-col="amount">$1,110.00</td>
+                                </tr>
+                                <tr>
+                                    <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">SKU-KB14 &bull; Wireless Mechanical Keyboard Kit</span><span class="biz-item-desc" contenteditable="true">Low-profile tactile switches + ergonomic wrist rest</span></td>
+                                    <td class="num" data-col="qty" contenteditable="true">10</td>
+                                    <td class="num" data-col="rate" contenteditable="true">$95.00</td>
+                                    <td class="num amount-cell" data-col="amount">$950.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div class="biz-bottom-split">
+                            <div class="biz-pay-box">
+                                <div class="biz-sec-lbl">Special Instructions</div>
+                                <p contenteditable="true">
+                                    1. Include PO #2026-8841 on all packing slips and invoices.<br>
+                                    2. Notify receiving 24 hours prior to pallet delivery.<br>
+                                    3. Send final invoice to accounts@apexcloudretail.com.
+                                </p>
+                            </div>
+                            <div class="biz-totals">
+                                <div class="biz-tot-row"><span>Subtotal</span><strong data-sum="subtotal">$4,580.00</strong></div>
+                                <div class="biz-tot-row"><span>Sales Tax (<span data-sum="tax-pct" contenteditable="true">8.25</span>%)</span><strong data-sum="tax">$377.85</strong></div>
+                                <div class="biz-tot-grand dark"><span>PO Total</span><span data-sum="total">$4,957.85</span></div>
+                            </div>
+                        </div>
+
+                        <div class="biz-sign-grid" style="padding-top:16px;">
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:24px;">
+                                    <strong contenteditable="true">Authorized Buyer Signature</strong>
+                                    <span contenteditable="true">Rachel Morgan &bull; VP Finance</span>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="biz-sign-line" style="margin-top:24px;">
+                                    <strong contenteditable="true">Date Approved</strong>
+                                    <span contenteditable="true">December 15, 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const addRowBtn = document.getElementById('studio-add-row-btn');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#059669';
+        let activeFont = 'sans';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        }
+
+        function parseMoney(str) {
+            if (!str) return 0;
+            const cleaned = String(str).replace(/[^0-9.\-]/g, '');
+            const val = parseFloat(cleaned);
+            return Number.isFinite(val) ? val : 0;
+        }
+
+        function detectCurrency(table) {
+            const firstRate = table.querySelector('tbody td[data-col="rate"]');
+            if (firstRate) {
+                const txt = firstRate.textContent.trim();
+                const m = txt.match(/^([£$€¥])/);
+                if (m) return m[1];
+            }
+            return table.getAttribute('data-currency') || '$';
+        }
+
+        function formatMoney(num, sym) {
+            const rounded = Math.round((num + Number.EPSILON) * 100) / 100;
+            return sym + rounded.toLocaleString('en-US', {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
+
+        function recalculateSheet(sheet) {
+            if (!sheet) return;
+            const table = sheet.querySelector('table[data-calc-table="true"]');
+            if (!table) return;
+            const sym = detectCurrency(table);
+            let subtotal = 0;
+
+            table.querySelectorAll('tbody tr').forEach(tr => {
+                const qtyEl = tr.querySelector('[data-col="qty"]');
+                const rateEl = tr.querySelector('[data-col="rate"]');
+                const amtEl = tr.querySelector('[data-col="amount"]');
+                const qty = parseMoney(qtyEl ? qtyEl.textContent : 0);
+                const rate = parseMoney(rateEl ? rateEl.textContent : 0);
+                const lineTotal = Math.round((qty * rate + Number.EPSILON) * 100) / 100;
+                subtotal = Math.round((subtotal + lineTotal + Number.EPSILON) * 100) / 100;
+                if (amtEl) amtEl.textContent = formatMoney(lineTotal, sym);
+            });
+
+            const taxPctEl = sheet.querySelector('[data-sum="tax-pct"]');
+            const taxPct = taxPctEl ? parseMoney(taxPctEl.textContent) : 0;
+            const tax = Math.round((subtotal * (taxPct / 100) + Number.EPSILON) * 100) / 100;
+            const grand = Math.round((subtotal + tax + Number.EPSILON) * 100) / 100;
+
+            const subEl = sheet.querySelector('[data-sum="subtotal"]');
+            const taxEl = sheet.querySelector('[data-sum="tax"]');
+            const totEl = sheet.querySelector('[data-sum="total"]');
+            if (subEl) subEl.textContent = formatMoney(subtotal, sym);
+            if (taxEl) taxEl.textContent = formatMoney(tax, sym);
+            if (totEl) totEl.textContent = formatMoney(grand, sym);
+        }
+
+        function getSavedState(id) {
+            try {
+                const raw = localStorage.getItem(STORAGE_PREFIX + id);
+                return raw ? JSON.parse(raw) : null;
+            } catch (_) {
+                return null;
+            }
+        }
+
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            try {
+                localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({
+                    html: sheet.outerHTML,
+                    color: activeColor,
+                    font: activeFont
+                }));
+            } catch (_) {}
+        }
+
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.sans;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+
+        function wireSheetInteractions(sheet) {
+            if (!sheet) return;
+            const hasTable = !!sheet.querySelector('table[data-calc-table="true"]');
+            addRowBtn.style.display = hasTable ? 'inline-flex' : 'none';
+
+            let saveTimer = null;
+            sheet.addEventListener('input', () => {
+                recalculateSheet(sheet);
+                clearTimeout(saveTimer);
+                saveTimer = setTimeout(saveCurrentState, 300);
+            });
+
+            sheet.addEventListener('click', (e) => {
+                const delBtn = e.target.closest('.row-del-btn');
+                if (!delBtn) return;
+                const tbody = delBtn.closest('tbody');
+                const tr = delBtn.closest('tr');
+                if (tbody && tr) {
+                    if (tbody.querySelectorAll('tr').length <= 1) {
+                        showToast('Keep at least one line item row.');
+                        return;
+                    }
+                    tr.remove();
+                    recalculateSheet(sheet);
+                    saveCurrentState();
+                    showToast('Line item removed.');
+                }
+            });
+
+            recalculateSheet(sheet);
+        }
+
+        function renderGallery() {
+            const list = activeFilter === 'all'
+                ? TEMPLATES
+                : TEMPLATES.filter(t => t.cat === activeFilter);
+
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay">
+                            <span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Export</span>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info">
+                            <h2>${tpl.name}</h2>
+                            <p>${tpl.desc}</p>
+                        </div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                const sheet = scaler.querySelector('.a4-sheet');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'sans');
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 794 ? Math.max(0.42, avail / 794) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(1123 * (1 - scale))}px` : '0';
+        }
+
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'sans';
+
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            wireSheetInteractions(sheet);
+
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+
+        filterPills.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterPills.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.cat;
+                renderGallery();
+            });
+        });
+
+        swatches.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeColor = btn.dataset.color;
+                swatches.forEach(s => s.classList.toggle('active', s === btn));
+                applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+                saveCurrentState();
+            });
+        });
+
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        });
+
+        addRowBtn.addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            const table = sheet ? sheet.querySelector('table[data-calc-table="true"]') : null;
+            if (!table) return;
+            const tbody = table.querySelector('tbody');
+            const sym = detectCurrency(table);
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td><button type="button" class="row-del-btn" title="Remove row">&times;</button><span class="biz-item-title" contenteditable="true">Additional Service / Item</span><span class="biz-item-desc" contenteditable="true">Click to describe deliverable or SKU</span></td>
+                <td class="num" data-col="qty" contenteditable="true">1</td>
+                <td class="num" data-col="rate" contenteditable="true">${sym}250.00</td>
+                <td class="num amount-cell" data-col="amount">${sym}250.00</td>
+            `;
+            tbody.appendChild(tr);
+            recalculateSheet(sheet);
+            saveCurrentState();
+            showToast('New line item row added.');
+        });
+
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'sans';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            wireSheetInteractions(sheet);
+            showToast('Template restored to original sample.');
+        });
+
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            const text = sheet.innerText.replace(/\n{3,}/g, '\n\n').trim();
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('Document text copied to clipboard!');
+            }).catch(() => {
+                showToast('Unable to copy automatically — select text to copy.');
+            });
+        });
+
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet || typeof window.html2canvas !== 'function') {
+                showToast('PNG renderer is loading, please try again in a second.');
+                return;
+            }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const delBtns = sheet.querySelectorAll('.row-del-btn');
+            delBtns.forEach(b => b.style.display = 'none');
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
+                studioPaperHost.style.transform = prevTransform;
+                const url = canvas.toDataURL('image/png');
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'template'}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('High-res PNG downloaded!');
+            } catch (err) {
+                console.error(err);
+                showToast('PNG export failed — use Save PDF instead.');
+            } finally {
+                delBtns.forEach(b => b.style.display = '');
+                btn.disabled = false;
+                btn.innerHTML = origHtml;
+            }
+        });
+
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio();
+        });
+        window.addEventListener('resize', fitStudioPaper);
+
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>
