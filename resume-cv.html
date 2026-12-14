@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume &amp; CV Kits — Free Editable Templates | Jetpap</title>
+    <meta name="description" content="9 free, visually crafted ATS resumes, matching cover letters, and 1-page portfolios. Click any text to edit live in your browser and export clean PDF or PNG — zero signup, no watermarks.">
+    <link rel="canonical" href="https://template.jetpap.com/resume-cv.html">
+    <meta property="og:title" content="Resume & CV Kits — Free Editable Templates | Jetpap">
+    <meta property="og:description" content="Click any template, edit text directly on the A4 paper, pick your accent color, and export crisp PDF or PNG instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/resume-cv.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-violet: #7c3aed;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(37, 99, 235, 0.06), transparent 30%),
+                radial-gradient(circle at 92% 0%, rgba(124, 58, 237, 0.05), transparent 30%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Slim Navbar matching template.jetpap.com */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0.28rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-size: 1.3rem;
+            line-height: 1;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 800;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--brand-blue);
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 0.14rem 0.45rem;
+            border-radius: 6px;
+        }
+        .nav-sep { color: #cbd5e1; font-size: 0.9rem; }
+        .nav-crumb {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #334155;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            padding: 0.26rem 0.72rem;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--ink);
+            font-size: 0.8rem;
+            font-weight: 700;
+            line-height: 1.1;
+            text-decoration: none;
+            transition: all 0.18s ease;
+        }
+        .nav-btn:hover {
+            border-color: rgba(37, 99, 235, 0.35);
+            color: var(--brand-blue);
+            transform: translateY(-1px);
+        }
+        .nav-btn.primary {
+            background: #eff6ff;
+            border-color: #bfdbfe;
+            color: var(--brand-blue);
+        }
+
+        /* Compact Header + Filter Bar */
+        .page-bar {
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 1rem 1.5rem 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .page-bar-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+        .page-bar h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            line-height: 1.15;
+        }
+        .page-bar-hint {
+            font-size: 0.82rem;
+            color: var(--muted);
+            font-weight: 500;
+        }
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.38rem;
+        }
+        .filter-pill {
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: #475569;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.36rem 0.78rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .filter-pill:hover {
+            border-color: #93c5fd;
+            color: var(--brand-blue);
+        }
+        .filter-pill.active {
+            background: #0f172a;
+            border-color: #0f172a;
+            color: #ffffff;
+        }
+        .filter-count {
+            font-size: 0.68rem;
+            opacity: 0.78;
+        }
+
+        /* Visual Template Gallery Grid */
+        main {
+            flex: 1;
+            max-width: 1240px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0.25rem 1.5rem 2.5rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+        @media (max-width: 980px) {
+            .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 620px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .nav-sep, .nav-crumb { display: none; }
+        }
+
+        .tpl-showcase-card {
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+            cursor: pointer;
+        }
+        .tpl-showcase-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+            border-color: rgba(37, 99, 235, 0.35);
+        }
+
+        /* Scaled Live A4 Thumbnail Stage */
+        .thumb-stage {
+            position: relative;
+            height: 292px;
+            background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            padding-top: 14px;
+        }
+        .thumb-paper-scaler {
+            width: 794px;
+            height: 1123px;
+            transform: scale(0.325);
+            transform-origin: top center;
+            pointer-events: none;
+            user-select: none;
+            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22);
+            border-radius: 4px;
+            overflow: hidden;
+            background: #ffffff;
+            flex-shrink: 0;
+        }
+        .thumb-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 45%, rgba(15,23,42,0.58) 100%);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 14px;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill {
+            background: #ffffff;
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.8rem;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .thumb-cat-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.2rem 0.52rem;
+            border-radius: 6px;
+            background: rgba(15, 23, 42, 0.82);
+            color: #ffffff;
+            backdrop-filter: blur(4px);
+        }
+        .thumb-saved-dot {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 0.18rem 0.48rem;
+            border-radius: 6px;
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #86efac;
+        }
+
+        .card-foot {
+            padding: 0.8rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            border-top: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--ink);
+            line-height: 1.2;
+        }
+        .card-foot p {
+            font-size: 0.76rem;
+            color: var(--muted);
+            margin-top: 0.16rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .card-use-btn {
+            flex-shrink: 0;
+            border: 1px solid #bfdbfe;
+            background: #eff6ff;
+            color: var(--brand-blue);
+            font-family: inherit;
+            font-size: 0.76rem;
+            font-weight: 800;
+            padding: 0.36rem 0.72rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.16s ease;
+        }
+        .tpl-showcase-card:hover .card-use-btn {
+            background: var(--brand-blue);
+            border-color: var(--brand-blue);
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           A4 DOCUMENT TEMPLATES (Used in BOTH Thumbnails & Live Editor)
+           Fixed 794px x 1123px (A4 @ 96dpi) for pixel-perfect scaling
+           ========================================================= */
+        .a4-sheet {
+            --accent: #2563eb;
+            --doc-font: 'Inter', sans-serif;
+            --head-font: 'Outfit', sans-serif;
+            width: 794px;
+            min-height: 1123px;
+            background: #ffffff;
+            color: #1e293b;
+            font-family: var(--doc-font);
+            line-height: 1.5;
+            position: relative;
+            overflow: hidden;
+        }
+        .a4-sheet [contenteditable="true"] {
+            outline: none;
+            border-radius: 4px;
+            transition: background 0.14s ease, box-shadow 0.14s ease;
+        }
+        .a4-sheet [contenteditable="true"]:hover {
+            background: rgba(37, 99, 235, 0.06);
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.14);
+        }
+        .a4-sheet [contenteditable="true"]:focus {
+            background: rgba(37, 99, 235, 0.08);
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.45);
+        }
+
+        /* Shared Typography inside A4 */
+        .doc-pad { padding: 48px 54px; }
+        .doc-name {
+            font-family: var(--head-font);
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: -0.025em;
+            line-height: 1.1;
+            color: #0f172a;
+        }
+        .doc-role {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--accent);
+            margin-top: 4px;
+        }
+        .doc-contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 16px;
+            font-size: 12px;
+            color: #475569;
+            margin-top: 10px;
+        }
+        .doc-sec { margin-top: 22px; }
+        .doc-sec-title {
+            font-family: var(--head-font);
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            border-bottom: 1.5px solid #e2e8f0;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .doc-p { font-size: 12.6px; color: #334155; line-height: 1.58; }
+        .doc-item { margin-bottom: 14px; }
+        .doc-item:last-child { margin-bottom: 0; }
+        .doc-item-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+        }
+        .doc-item-title { font-size: 14px; font-weight: 800; color: #0f172a; }
+        .doc-item-date { font-size: 11.5px; font-weight: 600; color: #64748b; white-space: nowrap; }
+        .doc-item-sub { font-size: 12.5px; font-weight: 600; color: var(--accent); margin-top: 1px; }
+        .doc-ul {
+            margin: 6px 0 0 18px;
+            font-size: 12.2px;
+            color: #334155;
+            line-height: 1.55;
+        }
+        .doc-ul li { margin-bottom: 4px; }
+        .doc-chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .doc-chip {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: #1e293b;
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            padding: 3px 10px;
+            border-radius: 6px;
+        }
+
+        /* Variant 2: Executive Dark Banner */
+        .exec-banner {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 40px 54px 34px;
+            border-bottom: 5px solid var(--accent);
+        }
+        .exec-banner .doc-name { color: #ffffff; font-size: 34px; }
+        .exec-banner .doc-role { color: #93c5fd; font-size: 15px; margin-top: 4px; }
+        .exec-banner .doc-contact { color: #cbd5e1; margin-top: 12px; }
+        .exec-banner [contenteditable="true"]:hover,
+        .exec-banner [contenteditable="true"]:focus {
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.45);
+        }
+
+        /* Variant 3: Modern Tech Split */
+        .split-layout {
+            display: grid;
+            grid-template-columns: 245px 1fr;
+            min-height: 1123px;
+        }
+        .split-side {
+            background: #f8fafc;
+            border-right: 1px solid #e2e8f0;
+            padding: 42px 26px;
+        }
+        .split-main { padding: 42px 40px; }
+        .split-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: var(--accent);
+            color: #ffffff;
+            font-family: var(--head-font);
+            font-weight: 900;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 14px;
+        }
+
+        /* Variant 4: Fresh Grad Accent Top Strip */
+        .grad-top-strip { height: 10px; background: var(--accent); }
+
+        /* Cover Letter Styling */
+        .cl-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--accent);
+        }
+        .cl-right-contact {
+            text-align: right;
+            font-size: 12px;
+            color: #475569;
+            line-height: 1.65;
+        }
+        .cl-date { font-size: 12.5px; color: #64748b; font-weight: 600; margin-top: 26px; }
+        .cl-recipient { font-size: 13px; color: #0f172a; margin-top: 14px; line-height: 1.55; }
+        .cl-subject {
+            margin-top: 22px;
+            padding: 10px 14px;
+            background: #f8fafc;
+            border-left: 4px solid var(--accent);
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #0f172a;
+        }
+        .cl-body {
+            margin-top: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 13.2px;
+            color: #334155;
+            line-height: 1.72;
+        }
+        .cl-highlights {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 6px 0;
+        }
+        .cl-stat-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px;
+        }
+        .cl-stat-num {
+            font-family: var(--head-font);
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--accent);
+            line-height: 1.1;
+        }
+        .cl-stat-lbl { font-size: 11px; color: #475569; margin-top: 4px; font-weight: 600; }
+        .cl-sign { margin-top: 30px; font-size: 13.2px; color: #0f172a; line-height: 1.65; }
+        .cl-sign-name {
+            font-family: var(--head-font);
+            font-size: 19px;
+            font-weight: 900;
+            color: var(--accent);
+            margin-top: 10px;
+        }
+
+        /* 1-Page Portfolio Grid */
+        .port-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 10px;
+        }
+        .port-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 16px;
+            background: #f8fafc;
+        }
+        .port-tag {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 2px 8px;
+            border-radius: 999px;
+            margin-bottom: 8px;
+        }
+        .port-card h4 { font-family: var(--head-font); font-size: 15px; font-weight: 800; color: #0f172a; margin-bottom: 5px; }
+        .port-card p { font-size: 12px; color: #475569; line-height: 1.52; }
+        .port-metric {
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1px dashed #cbd5e1;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        /* =========================================================
+           LIVE CLICK-TO-EDIT A4 STUDIO MODAL
+           ========================================================= */
+        .studio-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(6px);
+            display: none;
+            flex-direction: column;
+        }
+        .studio-overlay.active { display: flex; }
+
+        .studio-topbar {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1.15rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .studio-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+        .studio-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 800;
+        }
+        .studio-tip {
+            font-size: 0.74rem;
+            color: #93c5fd;
+            background: rgba(59, 130, 246, 0.15);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            padding: 0.18rem 0.55rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+        .studio-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+        .swatch-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px 7px;
+            border-radius: 999px;
+        }
+        .swatch {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: transform 0.14s ease, border-color 0.14s ease;
+        }
+        .swatch:hover { transform: scale(1.15); }
+        .swatch.active { border-color: #ffffff; transform: scale(1.12); }
+
+        .studio-select {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 8px;
+            padding: 0.32rem 0.6rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            outline: none;
+        }
+        .studio-select option { color: #0f172a; background: #ffffff; }
+
+        .studio-btn {
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: rgba(255, 255, 255, 0.09);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.38rem 0.75rem;
+            border-radius: 8px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.38rem;
+            transition: all 0.15s ease;
+        }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn.pdf {
+            background: linear-gradient(135deg, #2563eb, #4f46e5);
+            border-color: transparent;
+        }
+        .studio-btn.png {
+            background: linear-gradient(135deg, #10b981, #059669);
+            border-color: transparent;
+        }
+        .studio-btn.close-btn {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgba(239, 68, 68, 0.45);
+            color: #fecaca;
+        }
+        .studio-btn.close-btn:hover {
+            background: #dc2626;
+            color: #ffffff;
+        }
+
+        .studio-canvas-scroll {
+            flex: 1;
+            overflow: auto;
+            padding: 1.5rem 1rem 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .studio-paper-host {
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+            border-radius: 4px;
+            overflow: hidden;
+            transform-origin: top center;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            top: 64px;
+            right: 20px;
+            z-index: 10050;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+            display: none;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .toast.show { display: flex; }
+
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 0.9rem 1.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+
+        /* Clean Vector A4 Print / Save as PDF */
+        @page { size: A4; margin: 0; }
+        @media print {
+            body > *:not(#studio-overlay) { display: none !important; }
+            #studio-overlay {
+                position: static !important;
+                display: block !important;
+                background: #ffffff !important;
+            }
+            .studio-topbar { display: none !important; }
+            .studio-canvas-scroll {
+                padding: 0 !important;
+                overflow: visible !important;
+                display: block !important;
+            }
+            .studio-paper-host {
+                box-shadow: none !important;
+                transform: none !important;
+                margin: 0 !important;
+            }
+            .a4-sheet [contenteditable="true"] {
+                background: transparent !important;
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Resume &amp; CV Kits</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com/tools/cv-maker" class="nav-btn primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Full CV Builder</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Resume &amp; CV Kits</h1>
+            <span class="page-bar-hint">Click any template &rarr; edit text directly on paper &rarr; export PDF or PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="resume">ATS Resume <span class="filter-count">(4)</span></button>
+            <button type="button" class="filter-pill" data-cat="cover">Cover Letter <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="portfolio">1-Page Portfolio <span class="filter-count">(2)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <!-- Live Click-to-Edit A4 Studio Modal -->
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Live Template Editor">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Template Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-i-cursor"></i> Click any text on paper to edit</span>
+            </div>
+            <div class="studio-controls">
+                <div class="swatch-row" id="swatch-row" title="Accent Color">
+                    <button type="button" class="swatch active" data-color="#2563eb" style="background:#2563eb;" aria-label="Royal Blue"></button>
+                    <button type="button" class="swatch" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
+                    <button type="button" class="swatch" data-color="#ee4d2d" style="background:#ee4d2d;" aria-label="Coral"></button>
+                    <button type="button" class="swatch" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
+                    <button type="button" class="swatch" data-color="#0f766e" style="background:#0f766e;" aria-label="Teal"></button>
+                    <button type="button" class="swatch" data-color="#1e293b" style="background:#1e293b;" aria-label="Charcoal"></button>
+                </div>
+                <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="sans">Inter Clean</option>
+                    <option value="serif">Merriweather Editorial</option>
+                    <option value="outfit">Outfit Modern</option>
+                    <option value="mono">JetBrains Tech</option>
+                </select>
+                <button type="button" class="studio-btn" id="studio-copy-btn" title="Copy plain text"><i class="fa-regular fa-copy"></i> Copy Text</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn" title="Restore sample text"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn pdf" id="studio-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Save PDF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+        <div class="studio-canvas-scroll" id="studio-canvas-scroll">
+            <div class="studio-paper-host" id="studio-paper-host"></div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_cv_v1_';
+        const FONT_PRESETS = {
+            sans: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            serif: { body: "'Merriweather', Georgia, serif", head: "'Merriweather', Georgia, serif" },
+            outfit: { body: "'Outfit', 'Inter', sans-serif", head: "'Outfit', sans-serif" },
+            mono: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+        };
+
+        const TEMPLATES = [
+            {
+                id: 'swiss-ats',
+                name: 'Swiss Minimal ATS',
+                cat: 'resume',
+                catLabel: 'ATS Resume',
+                desc: 'Single-column ultra-clean typography built to pass any ATS scanner.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="doc-pad">
+                        <div class="doc-name" contenteditable="true">CLARA HENDRAWAN</div>
+                        <div class="doc-role" contenteditable="true">Senior Product Manager &bull; FinTech &amp; SaaS</div>
+                        <div class="doc-contact">
+                            <span contenteditable="true">clara.hendrawan@email.com</span>
+                            <span contenteditable="true">+62 812-8890-4312</span>
+                            <span contenteditable="true">Jakarta, Indonesia</span>
+                            <span contenteditable="true">linkedin.com/in/clarahendrawan</span>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Professional Summary</div>
+                            <p class="doc-p" contenteditable="true">Product Manager with 6+ years leading B2B payment platforms and self-serve SaaS onboarding. Track record of lifting activation by 34%, scaling recurring revenue to $4.2M ARR, and shipping cross-functional launches on schedule.</p>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Experience</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Senior Product Manager</span>
+                                    <span class="doc-item-date" contenteditable="true">Mar 2023 &ndash; Present</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">KaryaPay Technologies &bull; Jakarta</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Redesigned merchant KYC and checkout onboarding, lifting 7-day activation from 41% to 55% (+34% relative).</li>
+                                    <li contenteditable="true">Led a squad of 8 engineers and 2 designers to launch instant settlement APIs adopted by 1,400+ SMBs.</li>
+                                    <li contenteditable="true">Reduced payment drop-off tickets by 46% through real-time error diagnostics and automated retry flows.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Product Manager</span>
+                                    <span class="doc-item-date" contenteditable="true">Jun 2020 &ndash; Feb 2023</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">NusaCloud Workspace &bull; Singapore (Remote)</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Owned billing, analytics, and team collaboration modules serving 120K monthly active users across APAC.</li>
+                                    <li contenteditable="true">Introduced tiered self-serve upgrades that grew expansion MRR by $82K within two quarters.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Core Skills</div>
+                            <div class="doc-chip-row">
+                                <span class="doc-chip" contenteditable="true">Product Strategy</span>
+                                <span class="doc-chip" contenteditable="true">SQL &amp; Mixpanel</span>
+                                <span class="doc-chip" contenteditable="true">A/B Experimentation</span>
+                                <span class="doc-chip" contenteditable="true">Roadmap Prioritization</span>
+                                <span class="doc-chip" contenteditable="true">Figma &amp; Wireframing</span>
+                                <span class="doc-chip" contenteditable="true">Agile / Scrum</span>
+                                <span class="doc-chip" contenteditable="true">API Integrations</span>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Education</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">B.Sc. in Information Systems</span>
+                                    <span class="doc-item-date" contenteditable="true">2016 &ndash; 2020</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">Universitas Indonesia &bull; GPA 3.84 / 4.00 (Cum Laude)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'executive-slate',
+                name: 'Executive Slate',
+                cat: 'resume',
+                catLabel: 'ATS Resume',
+                desc: 'Bold dark header bar tailored for leads, managers & directors.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="exec-banner">
+                        <div class="doc-name" contenteditable="true">DANIEL PRATAMA</div>
+                        <div class="doc-role" contenteditable="true">Head of Operations &amp; Commercial Strategy</div>
+                        <div class="doc-contact">
+                            <span contenteditable="true">daniel.pratama@email.com</span>
+                            <span contenteditable="true">+62 811-2204-910</span>
+                            <span contenteditable="true">Surabaya, Indonesia</span>
+                            <span contenteditable="true">linkedin.com/in/danielpratama</span>
+                        </div>
+                    </div>
+                    <div class="doc-pad" style="padding-top:32px;">
+                        <div class="doc-sec" style="margin-top:0;">
+                            <div class="doc-sec-title" contenteditable="true">Executive Profile</div>
+                            <p class="doc-p" contenteditable="true">Operations and P&amp;L leader with 9+ years scaling regional logistics, omnichannel retail, and vendor networks across 14 cities. Known for turning complex supply bottlenecks into repeatable, margin-positive playbooks.</p>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Leadership Experience</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Head of Regional Operations</span>
+                                    <span class="doc-item-date" contenteditable="true">2022 &ndash; Present</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">AstraGrid Commerce Group &bull; East Java &amp; Bali</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Directed 65+ hub supervisors and fleet coordinators handling 42,000 weekly last-mile deliveries at 98.7% SLA.</li>
+                                    <li contenteditable="true">Cut fulfillment cost per order by 19% via route batching and quarterly carrier renegotiation.</li>
+                                    <li contenteditable="true">Expanded merchant pickup coverage to 5 new tier-2 cities ahead of annual budget targets.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Operations Manager</span>
+                                    <span class="doc-item-date" contenteditable="true">2018 &ndash; 2022</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">MetroRetail Distribution &bull; Jakarta</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Managed inventory accuracy (99.4%) across 3 central warehouses with $18M annual stock turnover.</li>
+                                    <li contenteditable="true">Implemented Power BI KPI dashboards reducing weekly executive reporting prep from 12 hours to 30 minutes.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Key Competencies</div>
+                            <div class="doc-chip-row">
+                                <span class="doc-chip" contenteditable="true">P&amp;L Management</span>
+                                <span class="doc-chip" contenteditable="true">Supply Chain Optimization</span>
+                                <span class="doc-chip" contenteditable="true">Team Leadership (60+)</span>
+                                <span class="doc-chip" contenteditable="true">Vendor Negotiation</span>
+                                <span class="doc-chip" contenteditable="true">Power BI &amp; Excel</span>
+                                <span class="doc-chip" contenteditable="true">Lean Six Sigma</span>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Education &amp; Credentials</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Master of Business Administration (MBA)</span>
+                                    <span class="doc-item-date" contenteditable="true">2016 &ndash; 2018</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">Institut Teknologi Bandung (SBM-ITB)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'modern-tech-split',
+                name: 'Modern Tech Split',
+                cat: 'resume',
+                catLabel: 'ATS Resume',
+                desc: 'Crisp two-column layout for software, QA & data engineers.',
+                defaultColor: '#059669',
+                html: `
+                <div class="a4-sheet">
+                    <div class="split-layout">
+                        <aside class="split-side">
+                            <div class="split-avatar" contenteditable="true">RA</div>
+                            <div class="doc-name" style="font-size:23px;" contenteditable="true">RAFI AKBAR</div>
+                            <div class="doc-role" style="font-size:13px;" contenteditable="true">Full-Stack &amp; QA Automation Engineer</div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Contact</div>
+                                <div class="doc-p" style="font-size:11.5px; line-height:1.75;" contenteditable="true">
+                                    rafi.akbar@devmail.io<br>
+                                    +62 856-9011-7721<br>
+                                    Bandung, Indonesia<br>
+                                    github.com/rafiakbar
+                                </div>
+                            </div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Tech Stack</div>
+                                <div class="doc-chip-row">
+                                    <span class="doc-chip" contenteditable="true">TypeScript</span>
+                                    <span class="doc-chip" contenteditable="true">React / Next.js</span>
+                                    <span class="doc-chip" contenteditable="true">Node.js</span>
+                                    <span class="doc-chip" contenteditable="true">Python</span>
+                                    <span class="doc-chip" contenteditable="true">PostgreSQL</span>
+                                    <span class="doc-chip" contenteditable="true">Playwright</span>
+                                    <span class="doc-chip" contenteditable="true">Docker</span>
+                                    <span class="doc-chip" contenteditable="true">Cloudflare</span>
+                                </div>
+                            </div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Education</div>
+                                <div class="doc-item-title" style="font-size:12.5px;" contenteditable="true">B.Eng. Informatics</div>
+                                <div class="doc-item-sub" style="font-size:11.5px;" contenteditable="true">Telkom University</div>
+                                <div class="doc-item-date" style="margin-top:2px;" contenteditable="true">2018 &ndash; 2022</div>
+                            </div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Languages</div>
+                                <div class="doc-p" style="font-size:11.8px;" contenteditable="true">Indonesian (Native)<br>English (Fluent)</div>
+                            </div>
+                        </aside>
+                        <section class="split-main">
+                            <div class="doc-sec" style="margin-top:0;">
+                                <div class="doc-sec-title" contenteditable="true">Summary</div>
+                                <p class="doc-p" contenteditable="true">Software engineer specializing in fast TypeScript web applications, resilient REST APIs, and automated end-to-end testing pipelines. Focused on clean architecture and sub-second UX.</p>
+                            </div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Work Experience</div>
+                                <div class="doc-item">
+                                    <div class="doc-item-head">
+                                        <span class="doc-item-title" contenteditable="true">Full-Stack Engineer</span>
+                                        <span class="doc-item-date" contenteditable="true">2023 &ndash; Present</span>
+                                    </div>
+                                    <div class="doc-item-sub" contenteditable="true">PulseMetrics Labs &bull; Remote</div>
+                                    <ul class="doc-ul">
+                                        <li contenteditable="true">Built real-time analytics dashboards in React + Workers serving 4M+ daily events with p95 latency under 90ms.</li>
+                                        <li contenteditable="true">Authored 140+ Playwright E2E checks in GitHub Actions, cutting production regressions by 72%.</li>
+                                        <li contenteditable="true">Optimized PostgreSQL reporting queries, reducing compute costs by 38%.</li>
+                                    </ul>
+                                </div>
+                                <div class="doc-item">
+                                    <div class="doc-item-head">
+                                        <span class="doc-item-title" contenteditable="true">Junior Software Engineer</span>
+                                        <span class="doc-item-date" contenteditable="true">2022 &ndash; 2023</span>
+                                    </div>
+                                    <div class="doc-item-sub" contenteditable="true">Kinetik Digital Studio &bull; Bandung</div>
+                                    <ul class="doc-ul">
+                                        <li contenteditable="true">Delivered client web apps using Next.js, Tailwind CSS, and Node.js across e-commerce and booking verticals.</li>
+                                        <li contenteditable="true">Improved Lighthouse mobile scores from 58 to 96 across 4 flagship storefronts.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="doc-sec">
+                                <div class="doc-sec-title" contenteditable="true">Selected Projects</div>
+                                <div class="doc-item">
+                                    <div class="doc-item-title" contenteditable="true">InvoiceFlow Open CLI</div>
+                                    <p class="doc-p" contenteditable="true">Open-source PDF invoice generator written in TypeScript with 600+ GitHub stars and zero runtime dependencies.</p>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'fresh-grad-crisp',
+                name: 'Fresh Grad Crisp',
+                cat: 'resume',
+                catLabel: 'ATS Resume',
+                desc: 'Education & project-first layout ideal for students & entry-level.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet">
+                    <div class="grad-top-strip"></div>
+                    <div class="doc-pad" style="padding-top:38px;">
+                        <div class="doc-name" contenteditable="true">NADIA KUSUMA</div>
+                        <div class="doc-role" contenteditable="true">UI/UX Designer &amp; Product Research Graduate</div>
+                        <div class="doc-contact">
+                            <span contenteditable="true">nadia.kusuma@email.com</span>
+                            <span contenteditable="true">+62 878-5512-3040</span>
+                            <span contenteditable="true">Yogyakarta, Indonesia</span>
+                            <span contenteditable="true">dribbble.com/nadiakusuma</span>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Education</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">B.Des. Visual Communication &amp; Interaction Design</span>
+                                    <span class="doc-item-date" contenteditable="true">2022 &ndash; 2026</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">Universitas Gadjah Mada &bull; GPA 3.91 / 4.00</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Relevant Coursework: Human-Computer Interaction, Design Systems, Usability Testing, Information Architecture.</li>
+                                    <li contenteditable="true">Final Thesis: Reducing checkout cognitive load in mobile micro-lending apps (tested with 32 users).</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Internship &amp; Campus Experience</div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Product Design Intern</span>
+                                    <span class="doc-item-date" contenteditable="true">Jun 2025 &ndash; Dec 2025</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">RuangKerja App &bull; Remote</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Created 45+ responsive Figma components and tokens synced cleanly with frontend engineering.</li>
+                                    <li contenteditable="true">Conducted 18 moderated usability sessions, improving task completion rate on mobile onboarding by 28%.</li>
+                                </ul>
+                            </div>
+                            <div class="doc-item">
+                                <div class="doc-item-head">
+                                    <span class="doc-item-title" contenteditable="true">Design Lead &bull; TechFest Campus Summit</span>
+                                    <span class="doc-item-date" contenteditable="true">2024 &ndash; 2025</span>
+                                </div>
+                                <div class="doc-item-sub" contenteditable="true">Student Innovation Club &bull; Yogyakarta</div>
+                                <ul class="doc-ul">
+                                    <li contenteditable="true">Led visual identity, event landing page, and digital ticketing experience for 1,200+ attendees.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Tools &amp; Skills</div>
+                            <div class="doc-chip-row">
+                                <span class="doc-chip" contenteditable="true">Figma</span>
+                                <span class="doc-chip" contenteditable="true">Design Systems</span>
+                                <span class="doc-chip" contenteditable="true">Prototyping</span>
+                                <span class="doc-chip" contenteditable="true">Usability Testing</span>
+                                <span class="doc-chip" contenteditable="true">HTML / CSS</span>
+                                <span class="doc-chip" contenteditable="true">Framer</span>
+                                <span class="doc-chip" contenteditable="true">Notion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cover-executive',
+                name: 'Executive Cover Letter',
+                cat: 'cover',
+                catLabel: 'Cover Letter',
+                desc: 'Classic structured business cover letter matching ATS resumes.',
+                defaultColor: '#2563eb',
+                html: `
+                <div class="a4-sheet">
+                    <div class="doc-pad">
+                        <div class="cl-header">
+                            <div>
+                                <div class="doc-name" style="font-size:28px;" contenteditable="true">CLARA HENDRAWAN</div>
+                                <div class="doc-role" contenteditable="true">Senior Product Manager</div>
+                            </div>
+                            <div class="cl-right-contact" contenteditable="true">
+                                clara.hendrawan@email.com<br>
+                                +62 812-8890-4312<br>
+                                Jakarta, Indonesia<br>
+                                linkedin.com/in/clarahendrawan
+                            </div>
+                        </div>
+                        <div class="cl-date" contenteditable="true">December 15, 2026</div>
+                        <div class="cl-recipient" contenteditable="true">
+                            <strong>Hiring Team &mdash; Product Organization</strong><br>
+                            Horizon Digital Commerce<br>
+                            Jakarta, Indonesia
+                        </div>
+                        <div class="cl-subject" contenteditable="true">Application for Senior Product Manager &mdash; Growth &amp; Checkout</div>
+                        <div class="cl-body">
+                            <p contenteditable="true">Dear Hiring Manager,</p>
+                            <p contenteditable="true">I am excited to apply for the Senior Product Manager role at Horizon Digital Commerce. Over the past six years leading B2B payments and self-serve SaaS onboarding, I have focused on turning complex merchant journeys into fast, high-converting experiences that drive measurable revenue.</p>
+                            <p contenteditable="true">Most recently at KaryaPay Technologies, I partnered with engineering and design to overhaul our merchant KYC and checkout flow, raising 7-day activation by 34% while cutting onboarding support tickets nearly in half. Previously at NusaCloud, I launched self-serve billing upgrades that generated $82K in new expansion MRR within two quarters.</p>
+                            <p contenteditable="true">What draws me to Horizon is your focus on practical, friction-free tools for Southeast Asian SMEs. I would love to bring my hands-on experimentation mindset, SQL-backed discovery process, and cross-functional execution to accelerate your 2027 checkout roadmap.</p>
+                            <p contenteditable="true">Thank you for considering my application. I would welcome the chance to discuss how my background aligns with your team's goals.</p>
+                        </div>
+                        <div class="cl-sign">
+                            <div contenteditable="true">Warm regards,</div>
+                            <div class="cl-sign-name" contenteditable="true">Clara Hendrawan</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cover-impact',
+                name: 'Impact Highlights Letter',
+                cat: 'cover',
+                catLabel: 'Cover Letter',
+                desc: 'Modern cover letter with 3 KPI callout boxes recruiters read first.',
+                defaultColor: '#ee4d2d',
+                html: `
+                <div class="a4-sheet">
+                    <div class="grad-top-strip"></div>
+                    <div class="doc-pad" style="padding-top:38px;">
+                        <div class="cl-header">
+                            <div>
+                                <div class="doc-name" style="font-size:28px;" contenteditable="true">DANIEL PRATAMA</div>
+                                <div class="doc-role" contenteditable="true">Operations &amp; Commercial Strategy Leader</div>
+                            </div>
+                            <div class="cl-right-contact" contenteditable="true">
+                                daniel.pratama@email.com<br>
+                                +62 811-2204-910<br>
+                                Surabaya, Indonesia
+                            </div>
+                        </div>
+                        <div class="cl-date" contenteditable="true">December 15, 2026</div>
+                        <div class="cl-recipient" contenteditable="true">
+                            <strong>VP of Operations</strong> &bull; Nusantara Logistics Group
+                        </div>
+                        <div class="cl-body" style="margin-top:18px;">
+                            <p contenteditable="true">Dear Hiring Committee,</p>
+                            <p contenteditable="true">Scaling nationwide fulfillment while protecting unit economics requires disciplined daily execution. With 9+ years leading multi-city operations and P&amp;L optimization, I am eager to help Nusantara Logistics expand reliably across Indonesia.</p>
+                            <div class="cl-highlights">
+                                <div class="cl-stat-box">
+                                    <div class="cl-stat-num" contenteditable="true">98.7%</div>
+                                    <div class="cl-stat-lbl" contenteditable="true">On-time SLA across 42K weekly deliveries</div>
+                                </div>
+                                <div class="cl-stat-box">
+                                    <div class="cl-stat-num" contenteditable="true">-19%</div>
+                                    <div class="cl-stat-lbl" contenteditable="true">Fulfillment cost per order via route batching</div>
+                                </div>
+                                <div class="cl-stat-box">
+                                    <div class="cl-stat-num" contenteditable="true">65+</div>
+                                    <div class="cl-stat-lbl" contenteditable="true">Regional ops &amp; hub leaders managed</div>
+                                </div>
+                            </div>
+                            <p contenteditable="true">Beyond operational metrics, I build transparent reporting systems and empower local hub leads so performance holds steady even during peak seasonal volume. I look forward to sharing a concrete 90-day plan for your regional hubs.</p>
+                        </div>
+                        <div class="cl-sign">
+                            <div contenteditable="true">Sincerely,</div>
+                            <div class="cl-sign-name" contenteditable="true">Daniel Pratama</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cover-startup',
+                name: 'Tech & Startup Pitch',
+                cat: 'cover',
+                catLabel: 'Cover Letter',
+                desc: 'Short, punchy pitch letter made for fast-moving tech teams.',
+                defaultColor: '#0f766e',
+                html: `
+                <div class="a4-sheet">
+                    <div class="exec-banner" style="padding:32px 54px 28px;">
+                        <div class="doc-name" style="font-size:28px;" contenteditable="true">RAFI AKBAR</div>
+                        <div class="doc-role" contenteditable="true">Full-Stack &amp; QA Automation Engineer &bull; Remote / APAC</div>
+                        <div class="doc-contact" style="margin-top:8px;">
+                            <span contenteditable="true">rafi.akbar@devmail.io</span>
+                            <span contenteditable="true">github.com/rafiakbar</span>
+                            <span contenteditable="true">Bandung, Indonesia</span>
+                        </div>
+                    </div>
+                    <div class="doc-pad" style="padding-top:30px;">
+                        <div class="cl-subject" style="margin-top:0;" contenteditable="true">Why I want to build with your engineering team</div>
+                        <div class="cl-body">
+                            <p contenteditable="true">Hi Engineering Team,</p>
+                            <p contenteditable="true">I have followed your product releases closely and admire how fast your small team ships polished browser-first experiences. I am applying for the Full-Stack Engineer role because I love working at the intersection of clean TypeScript frontend craft, fast edge APIs, and rock-solid test automation.</p>
+                            <p contenteditable="true"><strong>What I can contribute in Week 1:</strong></p>
+                            <ul class="doc-ul" style="margin-top:0; font-size:13px;">
+                                <li contenteditable="true"><strong>Shipping fast without breaking things:</strong> Built 140+ Playwright E2E checks that dropped production bugs by 72%.</li>
+                                <li contenteditable="true"><strong>Performance obsession:</strong> Cut dashboard p95 latency under 90ms and lifted mobile Lighthouse scores from 58 to 96.</li>
+                                <li contenteditable="true"><strong>Low-ego ownership:</strong> Comfortable jumping from Figma specs to SQL indexing and CI/CD pipelines.</li>
+                            </ul>
+                            <p contenteditable="true">I would love a quick 20-minute chat to hear what technical challenges are top of mind for your next quarter.</p>
+                        </div>
+                        <div class="cl-sign">
+                            <div contenteditable="true">Best,</div>
+                            <div class="cl-sign-name" contenteditable="true">Rafi Akbar</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'portfolio-creator',
+                name: 'Designer 1-Page Portfolio',
+                cat: 'portfolio',
+                catLabel: '1-Page Portfolio',
+                desc: 'Visual 4-project showcase sheet ready to attach as a crisp PDF.',
+                defaultColor: '#7c3aed',
+                html: `
+                <div class="a4-sheet">
+                    <div class="grad-top-strip"></div>
+                    <div class="doc-pad" style="padding-top:36px;">
+                        <div class="cl-header">
+                            <div>
+                                <div class="doc-name" style="font-size:30px;" contenteditable="true">NADIA KUSUMA</div>
+                                <div class="doc-role" contenteditable="true">Product Designer &amp; Design Systems Specialist</div>
+                            </div>
+                            <div class="cl-right-contact" contenteditable="true">
+                                nadia.kusuma@email.com<br>
+                                dribbble.com/nadiakusuma<br>
+                                Yogyakarta, Indonesia
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">About &amp; Approach</div>
+                            <p class="doc-p" contenteditable="true">I design crisp, high-conversion web and mobile interfaces that feel effortless on first click. Combining lean user research with component-driven Figma systems so engineering ships pixel-accurate screens faster.</p>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Featured Case Studies</div>
+                            <div class="port-grid">
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Mobile App &bull; FinTech</span>
+                                    <h4 contenteditable="true">KaryaPay Merchant Onboarding</h4>
+                                    <p contenteditable="true">Simplified a 9-step KYC verification flow into 3 progressive cards with instant ID camera guidance.</p>
+                                    <div class="port-metric" contenteditable="true">Result: +34% onboarding completion in 60 days</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Design System &bull; SaaS</span>
+                                    <h4 contenteditable="true">RuangKerja UI Kit (v2.0)</h4>
+                                    <p contenteditable="true">Unified 68 Figma components, spacing tokens, and accessible dark/light color primitives for 4 squads.</p>
+                                    <div class="port-metric" contenteditable="true">Result: 2x faster feature handoff to React devs</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Web App &bull; Analytics</span>
+                                    <h4 contenteditable="true">PulseMetrics Live Dashboard</h4>
+                                    <p contenteditable="true">Crafted an executive zero-clutter metrics layout with customizable KPI cards and instant PDF export.</p>
+                                    <div class="port-metric" contenteditable="true">Result: 4.9/5 user satisfaction across 800+ teams</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Brand &amp; Web &bull; Event</span>
+                                    <h4 contenteditable="true">TechFest Summit Identity</h4>
+                                    <p contenteditable="true">End-to-end visual direction, ticketing web flow, speaker cards, and print collateral for 1,200 guests.</p>
+                                    <div class="port-metric" contenteditable="true">Result: Sold out 2 weeks ahead of schedule</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Capabilities &amp; Tools</div>
+                            <div class="doc-chip-row">
+                                <span class="doc-chip" contenteditable="true">UI / UX Design</span>
+                                <span class="doc-chip" contenteditable="true">Figma &amp; Framer</span>
+                                <span class="doc-chip" contenteditable="true">Design Systems</span>
+                                <span class="doc-chip" contenteditable="true">Interactive Prototyping</span>
+                                <span class="doc-chip" contenteditable="true">Usability Testing</span>
+                                <span class="doc-chip" contenteditable="true">HTML &amp; CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'portfolio-freelancer',
+                name: 'Freelancer Capabilities Sheet',
+                cat: 'portfolio',
+                catLabel: '1-Page Portfolio',
+                desc: 'Client-ready 1-page services, outcomes & booking sheet.',
+                defaultColor: '#1e293b',
+                html: `
+                <div class="a4-sheet">
+                    <div class="exec-banner">
+                        <div class="doc-name" style="font-size:30px;" contenteditable="true">ARIAN STUDIO</div>
+                        <div class="doc-role" contenteditable="true">Web Engineering, Conversion Design &amp; Technical Consulting</div>
+                        <div class="doc-contact">
+                            <span contenteditable="true">hello@yourdomain.com</span>
+                            <span contenteditable="true">yourdomain.com</span>
+                            <span contenteditable="true">Available for Q1 &ndash; Q2 Projects</span>
+                        </div>
+                    </div>
+                    <div class="doc-pad" style="padding-top:30px;">
+                        <div class="cl-highlights" style="margin-top:0;">
+                            <div class="cl-stat-box">
+                                <div class="cl-stat-num" contenteditable="true">35+</div>
+                                <div class="cl-stat-lbl" contenteditable="true">Web apps &amp; landing pages shipped</div>
+                            </div>
+                            <div class="cl-stat-box">
+                                <div class="cl-stat-num" contenteditable="true">98+</div>
+                                <div class="cl-stat-lbl" contenteditable="true">Avg. Google Lighthouse speed score</div>
+                            </div>
+                            <div class="cl-stat-box">
+                                <div class="cl-stat-num" contenteditable="true">100%</div>
+                                <div class="cl-stat-lbl" contenteditable="true">On-time milestone delivery record</div>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">Core Services</div>
+                            <div class="port-grid">
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Package 01</span>
+                                    <h4 contenteditable="true">High-Converting Landing Page</h4>
+                                    <p contenteditable="true">Custom responsive UI, sharp copy hierarchy, SEO schema, and ultra-fast Cloudflare edge deployment.</p>
+                                    <div class="port-metric" contenteditable="true">Turnaround: 5&ndash;7 business days</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Package 02</span>
+                                    <h4 contenteditable="true">Browser Web Tool / MVP</h4>
+                                    <p contenteditable="true">Full interactive web application built with modern JS/TypeScript, zero server bloat, and QA verified.</p>
+                                    <div class="port-metric" contenteditable="true">Turnaround: 2&ndash;3 weeks</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Package 03</span>
+                                    <h4 contenteditable="true">Speed &amp; UX Audit</h4>
+                                    <p contenteditable="true">Full Core Web Vitals tune-up, conversion friction fixes, and actionable engineering checklist.</p>
+                                    <div class="port-metric" contenteditable="true">Turnaround: 3 business days</div>
+                                </div>
+                                <div class="port-card">
+                                    <span class="port-tag" contenteditable="true">Package 04</span>
+                                    <h4 contenteditable="true">Monthly Product Retainer</h4>
+                                    <p contenteditable="true">Ongoing feature iterations, bug fixes, and priority design-engineering support for growing teams.</p>
+                                    <div class="port-metric" contenteditable="true">Flexible weekly sprints</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doc-sec">
+                            <div class="doc-sec-title" contenteditable="true">How We Work</div>
+                            <p class="doc-p" contenteditable="true"><strong>1. Discovery Call (20 min)</strong> &rarr; Align on goals and timeline. &nbsp; <strong>2. Live Interactive Preview</strong> &rarr; Review real working screens early. &nbsp; <strong>3. Clean Handoff</strong> &rarr; Full source code ownership with zero lock-in.</p>
+                        </div>
+                    </div>
+                </div>`
+            }
+        ];
+
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioPaperHost = document.getElementById('studio-paper-host');
+        const studioFontSelect = document.getElementById('studio-font-select');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeColor = '#2563eb';
+        let activeFont = 'sans';
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+        }
+
+        function getSavedState(id) {
+            try {
+                const raw = localStorage.getItem(STORAGE_PREFIX + id);
+                return raw ? JSON.parse(raw) : null;
+            } catch (_) {
+                return null;
+            }
+        }
+
+        function saveCurrentState() {
+            if (!activeTpl) return;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            try {
+                localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({
+                    html: sheet.outerHTML,
+                    color: activeColor,
+                    font: activeFont
+                }));
+            } catch (_) {}
+        }
+
+        function applyStyleToSheet(sheet, color, fontKey) {
+            if (!sheet) return;
+            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.sans;
+            sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--doc-font', fp.body);
+            sheet.style.setProperty('--head-font', fp.head);
+        }
+
+        function renderGallery() {
+            const list = activeFilter === 'all'
+                ? TEMPLATES
+                : TEMPLATES.filter(t => t.cat === activeFilter);
+
+            galleryGrid.innerHTML = '';
+            list.forEach(tpl => {
+                const saved = getSavedState(tpl.id);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <div class="thumb-paper-scaler"></div>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        ${saved ? '<span class="thumb-saved-dot"><i class="fa-solid fa-check"></i> Edited</span>' : ''}
+                        <div class="thumb-overlay">
+                            <span class="thumb-cta-pill"><i class="fa-solid fa-pen-to-square"></i> Edit Live &amp; Export</span>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info">
+                            <h2>${tpl.name}</h2>
+                            <p>${tpl.desc}</p>
+                        </div>
+                        <button type="button" class="card-use-btn">Use</button>
+                    </div>
+                `;
+                const scaler = card.querySelector('.thumb-paper-scaler');
+                scaler.innerHTML = saved ? saved.html : tpl.html;
+                const sheet = scaler.querySelector('.a4-sheet');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'sans');
+                // Strip contenteditable inside thumbnails
+                scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
+
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function fitStudioPaper() {
+            if (!studioOverlay.classList.contains('active')) return;
+            const avail = window.innerWidth - 36;
+            const scale = avail < 794 ? Math.max(0.42, avail / 794) : 1;
+            studioPaperHost.style.transform = scale < 1 ? `scale(${scale})` : 'none';
+            studioPaperHost.style.marginBottom = scale < 1 ? `-${Math.round(1123 * (1 - scale))}px` : '0';
+        }
+
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            const saved = getSavedState(tpl.id);
+            activeColor = saved ? saved.color : tpl.defaultColor;
+            activeFont = saved ? saved.font : 'sans';
+
+            studioTitle.textContent = tpl.name;
+            studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => {
+                    clearTimeout(saveTimer);
+                    saveTimer = setTimeout(saveCurrentState, 350);
+                });
+            }
+
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            fitStudioPaper();
+        }
+
+        function closeStudio() {
+            saveCurrentState();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+
+        filterPills.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterPills.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeFilter = btn.dataset.cat;
+                renderGallery();
+            });
+        });
+
+        swatches.forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeColor = btn.dataset.color;
+                swatches.forEach(s => s.classList.toggle('active', s === btn));
+                applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+                saveCurrentState();
+            });
+        });
+
+        studioFontSelect.addEventListener('change', () => {
+            activeFont = studioFontSelect.value;
+            applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
+            saveCurrentState();
+        });
+
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeColor = activeTpl.defaultColor;
+            activeFont = 'sans';
+            studioPaperHost.innerHTML = activeTpl.html;
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            applyStyleToSheet(sheet, activeColor, activeFont);
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeColor));
+            studioFontSelect.value = activeFont;
+            if (sheet) {
+                let saveTimer = null;
+                sheet.addEventListener('input', () => {
+                    clearTimeout(saveTimer);
+                    saveTimer = setTimeout(saveCurrentState, 350);
+                });
+            }
+            showToast('Template restored to original sample.');
+        });
+
+        document.getElementById('studio-copy-btn').addEventListener('click', () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet) return;
+            const text = sheet.innerText.replace(/\n{3,}/g, '\n\n').trim();
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('Document text copied to clipboard!');
+            }).catch(() => {
+                showToast('Unable to copy automatically — select text to copy.');
+            });
+        });
+
+        document.getElementById('studio-pdf-btn').addEventListener('click', () => {
+            saveCurrentState();
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTitle = document.title;
+            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+            window.print();
+            setTimeout(() => { document.title = prevTitle; }, 500);
+        });
+
+        document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const sheet = studioPaperHost.querySelector('.a4-sheet');
+            if (!sheet || typeof window.html2canvas !== 'function') {
+                showToast('PNG renderer is loading, please try again in a second.');
+                return;
+            }
+            const btn = document.getElementById('studio-png-btn');
+            const origHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
+            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            try {
+                const prevTransform = studioPaperHost.style.transform;
+                studioPaperHost.style.transform = 'none';
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
+                studioPaperHost.style.transform = prevTransform;
+                const url = canvas.toDataURL('image/png');
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'template'}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('High-res PNG downloaded!');
+            } catch (err) {
+                console.error(err);
+                showToast('PNG export failed — use Save PDF instead.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = origHtml;
+            }
+        });
+
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio();
+        });
+        window.addEventListener('resize', fitStudioPaper);
+
+        renderGallery();
+    })();
+    </script>
+</body>
+</html>
