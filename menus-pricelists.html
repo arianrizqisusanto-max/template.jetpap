@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://template.jetpap.com/menus-pricelists">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Pacifico&family=Cinzel:wght@500;700;900&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <style>
@@ -130,6 +130,122 @@
         }
         .mn-dark .mn-footer { color: #94a3b8; }
 
+
+        /* =========================================================
+           PER-TEMPLATE THEMES (each of the 9 menus has its own look)
+           ========================================================= */
+        .a4-sheet[class*="th-"] .mn-title, .a4-sheet[class*="th-"] .mn-sec-title { font-family: var(--theme-head, var(--head-font)); }
+        .a4-sheet[class*="th-"] .mn-item-name { font-family: var(--theme-item, var(--doc-font)); }
+
+        /* 1. Cafe — kraft paper, coffee ribbon, pill section tags */
+        .th-cafe { --theme-head: 'Fraunces', Georgia, serif; }
+        .th-cafe .mn-cream { background: radial-gradient(circle at 100% 0%, rgba(180,83,9,0.16), transparent 38%), radial-gradient(circle at 0% 100%, rgba(180,83,9,0.12), transparent 40%), #f7ecd9; }
+        .th-cafe .mn-frame { border: 3px double var(--accent); border-radius: 22px; background: rgba(255,253,248,0.72); }
+        .th-cafe .mn-head { border-bottom: none; position: relative; padding-bottom: 22px; }
+        .th-cafe .mn-kicker { display: inline-block; background: var(--accent); color: #fff; padding: 5px 16px; border-radius: 999px; letter-spacing: 0.16em; }
+        .th-cafe .mn-title { font-size: 54px; font-weight: 800; font-style: italic; color: #3b2314; margin-top: 12px; }
+        .th-cafe .mn-sub { margin-top: 10px; }
+        .th-cafe .mn-sec-title { display: inline-block; border: none; background: var(--accent); color: #fff; padding: 5px 16px; border-radius: 999px; font-size: 13px; letter-spacing: 0.14em; }
+        .th-cafe .mn-item-name { font-weight: 800; }
+        .th-cafe .mn-footer { border-top: 2px dashed var(--accent); }
+
+        /* 2. Bistro — formal ivory, double border, centered ornamental headings */
+        .th-bistro { --theme-head: 'Cormorant Garamond', Georgia, serif; }
+        .th-bistro .mn-clean { background: #fbf9f4; padding: 34px; }
+        .th-bistro .mn-frame { border: 1px solid var(--accent); outline: 1px solid var(--accent); outline-offset: 6px; padding: 38px 44px; margin: 6px; }
+        .th-bistro .mn-head { border-bottom: none; padding-bottom: 6px; }
+        .th-bistro .mn-kicker { letter-spacing: 0.4em; font-size: 10.5px; }
+        .th-bistro .mn-title { font-size: 60px; font-weight: 700; letter-spacing: 0.08em; }
+        .th-bistro .mn-head::after { content: '\2767'; display: block; font-size: 22px; color: var(--accent); margin-top: 8px; }
+        .th-bistro .mn-sec-title { display: flex; align-items: center; gap: 10px; justify-content: center; border: none; color: var(--accent); font-size: 21px; font-style: italic; text-transform: none; letter-spacing: 0.04em; }
+        .th-bistro .mn-sec-title::before, .th-bistro .mn-sec-title::after { content: ''; flex: 1; height: 1px; background: var(--accent); opacity: 0.55; }
+        .th-bistro .mn-item-name { font-family: 'Cormorant Garamond', serif; font-size: 16.5px; font-weight: 700; }
+        .th-bistro .mn-item-desc { font-style: italic; }
+        .th-bistro .mn-2col > div + div { border-left: 1px solid rgba(15,23,42,0.15); padding-left: 34px; }
+
+        /* 3. Bakery — pastel pink, script title, cupcake-pink pills */
+        .th-bakery { --theme-head: 'Pacifico', cursive; --theme-item: 'Inter', sans-serif; }
+        .th-bakery .mn-cream { background: linear-gradient(180deg, #fff1f4 0%, #ffe3ea 100%); }
+        .th-bakery .mn-cream::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 22px; background: radial-gradient(circle at 12px 0, var(--accent) 12px, transparent 13px) 0 0/24px 22px repeat-x; }
+        .th-bakery .mn-frame { border: 2px dashed var(--accent); border-radius: 28px; background: rgba(255,255,255,0.78); margin-top: 14px; }
+        .th-bakery .mn-head { border-bottom: none; }
+        .th-bakery .mn-title { font-size: 46px; font-weight: 400; color: var(--accent); line-height: 1.25; text-transform: none; letter-spacing: 0; }
+        .th-bakery .mn-kicker { background: #fff; border: 1.5px solid var(--accent); padding: 4px 14px; border-radius: 999px; display: inline-block; font-size: 10px; }
+        .th-bakery .mn-sec-title { border: none; background: var(--accent); color: #fff; text-align: center; padding: 6px 12px; border-radius: 14px 14px 14px 2px; font-size: 14px; letter-spacing: 0.06em; font-weight: 400; }
+        .th-bakery .mn-item-price { background: #fff; border: 1.5px solid var(--accent); border-radius: 999px; padding: 0 9px; }
+        .th-bakery .mn-item-dots { border-bottom-color: rgba(190,18,60,0.3); }
+
+        /* 4. Bar — art-deco midnight & gold */
+        .th-bar { --theme-head: 'Cinzel', serif; --theme-item: 'Cinzel', serif; }
+        .th-bar .mn-dark { background: radial-gradient(ellipse at 50% -10%, rgba(217,119,6,0.30), transparent 55%), repeating-linear-gradient(135deg, rgba(255,255,255,0.02) 0 2px, transparent 2px 14px), #0b0b14; }
+        .th-bar .mn-frame { border: 1.5px solid var(--accent); box-shadow: inset 0 0 0 6px #0b0b14, inset 0 0 0 7px var(--accent); padding: 42px 46px; }
+        .th-bar .mn-head { border-bottom: none; padding-bottom: 8px; }
+        .th-bar .mn-title { font-size: 46px; font-weight: 900; letter-spacing: 0.12em; background: linear-gradient(180deg, #fde68a, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+        .th-bar .mn-head::after { content: '\25C6  \25C6  \25C6'; display: block; color: var(--accent); letter-spacing: 8px; font-size: 10px; margin-top: 10px; }
+        .th-bar .mn-sec-title { text-align: center; border: none; border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent); padding: 6px 0; font-size: 14px; letter-spacing: 0.22em; }
+        .th-bar .mn-item-name { font-size: 12.5px; letter-spacing: 0.04em; }
+        .th-bar .mn-item-desc { font-style: italic; }
+
+        /* 5. Salon — soft sage, arch & airy serif */
+        .th-salon { --theme-head: 'Cormorant Garamond', serif; }
+        .th-salon .mn-cream { background: linear-gradient(180deg, #eef4f1 0%, #fdfcfb 45%) !important; }
+        .th-salon .mn-frame { border: none; border-radius: 300px 300px 12px 12px; background: #fff; box-shadow: 0 0 0 1.5px var(--accent), 0 18px 40px rgba(15,118,110,0.14); padding: 46px 40px 28px; }
+        .th-salon .mn-head { border-bottom: none; padding-top: 14px; }
+        .th-salon .mn-kicker { letter-spacing: 0.38em; }
+        .th-salon .mn-title { font-size: 52px; font-weight: 600; letter-spacing: 0.14em; }
+        .th-salon .mn-sec-title { border: none; font-size: 19px; font-weight: 700; font-style: italic; text-transform: none; letter-spacing: 0.02em; position: relative; padding-left: 28px; }
+        .th-salon .mn-sec-title::before { content: '\2740'; position: absolute; left: 0; top: -1px; color: var(--accent); }
+        .th-salon .mn-item-name { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 700; }
+
+        /* 6. Barber — candy-stripe poles, condensed bold type */
+        .th-barber { --theme-head: 'Bebas Neue', Impact, sans-serif; --theme-item: 'Oswald', sans-serif; }
+        .th-barber .mn-dark { background: #14110f; position: relative; padding-top: 64px; }
+        .th-barber .mn-dark::before, .th-barber .mn-dark::after { content: ''; position: absolute; left: 0; right: 0; height: 20px; background: repeating-linear-gradient(-45deg, var(--accent) 0 16px, #f8fafc 16px 32px, #1d4ed8 32px 48px, #f8fafc 48px 64px); }
+        .th-barber .mn-dark::before { top: 0; }
+        .th-barber .mn-dark::after { bottom: 0; }
+        .th-barber .mn-frame { border: 3px solid #f8fafc; padding: 32px 38px; }
+        .th-barber .mn-head { border-bottom: 4px double var(--accent); }
+        .th-barber .mn-title { font-size: 76px !important; font-weight: 400 !important; letter-spacing: 0.06em; line-height: 1; }
+        .th-barber .mn-kicker { letter-spacing: 0.3em; color: #f8fafc; }
+        .th-barber .mn-sec-title { background: var(--accent); color: #fff; border: none; padding: 5px 12px; font-size: 22px; font-weight: 400; letter-spacing: 0.1em; clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 50%, 100% 100%, 0 100%); width: 85%; }
+        .th-barber .mn-item-name { text-transform: uppercase; letter-spacing: 0.05em; font-size: 14px; }
+        .th-barber .mn-item-price { font-family: 'Oswald', sans-serif; font-size: 16px; }
+
+        /* 7. Nails — pastel blobs, glossy rounded cards */
+        .th-nails { --theme-head: 'DM Serif Display', Georgia, serif; }
+        .th-nails .mn-clean { background: radial-gradient(circle at 90% 8%, #fecdd3 0, transparent 30%), radial-gradient(circle at 5% 40%, #fae8ff 0, transparent 28%), radial-gradient(circle at 95% 92%, #ffe4e6 0, transparent 32%), #fffafb; }
+        .th-nails .mn-frame { border: none; padding: 10px 6px; }
+        .th-nails .mn-head { border-bottom: none; background: var(--accent); color: #fff; border-radius: 26px; padding: 26px 20px; box-shadow: 0 14px 30px rgba(190,18,60,0.28); }
+        .th-nails .mn-kicker, .th-nails .mn-sub { color: rgba(255,255,255,0.9); }
+        .th-nails .mn-title { font-size: 50px; font-weight: 400; font-style: italic; color: #fff; }
+        .th-nails .mn-2col { gap: 22px; }
+        .th-nails .mn-sec { background: rgba(255,255,255,0.88); border: 1.5px solid rgba(190,18,60,0.18); border-radius: 20px; padding: 16px 18px 6px; box-shadow: 0 6px 16px rgba(15,23,42,0.05); }
+        .th-nails .mn-sec-title { border: none; font-size: 20px; font-weight: 400; text-transform: none; font-style: italic; letter-spacing: 0; margin-bottom: 8px; }
+        .th-nails .mn-item-price { background: #ffe4e6; border-radius: 999px; padding: 0 9px; }
+
+        /* 8. Photography — editorial full-bleed header & bold tiers */
+        .th-photo { --theme-head: 'DM Serif Display', Georgia, serif; }
+        .th-photo .mn-clean { padding-top: 0; }
+        .th-photo .mn-head { margin: 0 -48px; padding: 52px 48px 34px; background: linear-gradient(135deg, var(--accent), #0f172a); color: #fff; border-bottom: none !important; text-align: left; }
+        .th-photo .mn-kicker, .th-photo .mn-sub { color: rgba(255,255,255,0.82); }
+        .th-photo .mn-title { font-size: 50px; font-weight: 400; line-height: 1.05; color: #fff; }
+        .th-photo .mn-tier { border-radius: 4px; border: 1.5px solid #e2e8f0; border-top: 6px solid #cbd5e1; box-shadow: 0 6px 16px rgba(15,23,42,0.05); }
+        .th-photo .mn-tier.pop { border-top-color: var(--accent); background: #fff; transform: translateY(-10px); box-shadow: 0 18px 36px rgba(37,99,235,0.2); }
+        .th-photo .mn-tier-price { font-size: 38px; font-weight: 400; }
+        .th-photo .mn-sec-title { font-size: 20px; text-transform: none; font-weight: 400; letter-spacing: 0; }
+        .th-photo .mn-tier-grid { margin-top: 36px; }
+
+        /* 9. Catering — fresh green banner, ribboned sections */
+        .th-catering { --theme-head: 'Fraunces', Georgia, serif; }
+        .th-catering .mn-cream { background: #fbf7ee; padding: 0; }
+        .th-catering .mn-frame { border: none; padding: 0 44px 28px; }
+        .th-catering .mn-head { margin: 0 -44px; padding: 40px 44px 30px; background: var(--accent); color: #fff; border-bottom: 8px solid #f59e0b; border-image: none; }
+        .th-catering .mn-kicker, .th-catering .mn-sub { color: rgba(255,255,255,0.88); }
+        .th-catering .mn-title { color: #fff; font-size: 44px; font-weight: 800; }
+        .th-catering .mn-sec-title { border: none; border-left: 6px solid #f59e0b; background: rgba(15,118,110,0.08); padding: 6px 12px; font-size: 14px; letter-spacing: 0.06em; }
+        .th-catering .mn-2col { margin-top: 28px; }
+        .th-catering .mn-item-name { font-weight: 800; }
+
         /* Studio Modal */
         .studio-overlay { position: fixed; inset: 0; z-index: 9999; background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(6px); display: none; flex-direction: column; }
         .studio-overlay.active { display: flex; }
@@ -222,6 +338,7 @@
                     <button type="button" class="swatch" data-color="#1e293b" style="background:#1e293b;" aria-label="Charcoal"></button>
                 </div>
                 <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="auto">Template Default</option>
                     <option value="editorial">Playfair Editorial</option>
                     <option value="modern">Outfit Modern</option>
                     <option value="clean">Inter Minimal</option>
@@ -248,8 +365,9 @@
     (function () {
         'use strict';
 
-        const STORAGE_PREFIX = 'jetpap_tpl_menu_v1_';
+        const STORAGE_PREFIX = 'jetpap_tpl_menu_v2_';
         const FONT_PRESETS = {
+            auto: null,
             editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
             modern: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
             clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" }
@@ -276,7 +394,7 @@
                 desc: 'Warm parchment coffeehouse menu with espresso, iced & pastry sections.',
                 defaultColor: '#b45309',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-cafe">
                     <div class="mn-cream">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -338,7 +456,7 @@
                 desc: 'Classic two-column bistro dinner menu with starters, mains & desserts.',
                 defaultColor: '#1e293b',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-bistro">
                     <div class="mn-clean">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -396,7 +514,7 @@
                 desc: 'Custom cake sizes, cupcake boxes & celebration pastry price sheet.',
                 defaultColor: '#be123c',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-bakery">
                     <div class="mn-cream">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -457,7 +575,7 @@
                 desc: 'Moody midnight bar menu for house cocktails, zero-proof & bar bites.',
                 defaultColor: '#d97706',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-bar">
                     <div class="mn-dark">
                         <div class="mn-frame" style="border-color:var(--accent);">
                             <div class="mn-head">
@@ -514,7 +632,7 @@
                 desc: 'Serene hair, facial & massage service menu with session durations.',
                 defaultColor: '#0f766e',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-salon">
                     <div class="mn-cream" style="background:#fdfcfb;">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -570,12 +688,12 @@
                 desc: 'Sharp dark wall-ready barbershop grooming & shave price sheet.',
                 defaultColor: '#ee4d2d',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-barber">
                     <div class="mn-dark">
                         <div class="mn-frame">
                             <div class="mn-head">
                                 <div class="mn-kicker" contenteditable="true">TRADITIONAL GROOMING &bull; WALK-INS WELCOME</div>
-                                <div class="mn-title" style="color:#ffffff; font-family:'Outfit', sans-serif; font-weight:900;" contenteditable="true">IRONWOOD BARBERS</div>
+                                <div class="mn-title" style="color:#ffffff;" contenteditable="true">IRONWOOD BARBERS</div>
                                 <div class="mn-sub" contenteditable="true">Tue &ndash; Sat 9:00 AM &ndash; 7:00 PM &bull; Cold Brew &amp; Hot Towel Finish Included</div>
                             </div>
                             <div class="mn-2col">
@@ -624,7 +742,7 @@
                 desc: 'Clean modern manicure, builder gel, nail art & lash service sheet.',
                 defaultColor: '#be123c',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-nails">
                     <div class="mn-clean">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -678,7 +796,7 @@
                 desc: '3-tier photography investment guide with add-ons & booking terms.',
                 defaultColor: '#2563eb',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-photo">
                     <div class="mn-clean">
                         <div class="mn-head" style="border-bottom:2px solid var(--accent);">
                             <div class="mn-kicker" contenteditable="true">2027 INVESTMENT &amp; PACKAGES GUIDE</div>
@@ -758,7 +876,7 @@
                 desc: 'Per-guest corporate lunch & wedding catering menu with booking terms.',
                 defaultColor: '#0f766e',
                 html: `
-                <div class="a4-sheet">
+                <div class="a4-sheet th-catering">
                     <div class="mn-cream">
                         <div class="mn-frame">
                             <div class="mn-head">
@@ -820,7 +938,7 @@
         let activeFilter = 'all';
         let activeTpl = null;
         let activeColor = '#0f766e';
-        let activeFont = 'editorial';
+        let activeFont = 'auto';
         let toastTimer = null;
 
         function showToast(msg) { toastMsg.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600); }
@@ -833,8 +951,9 @@
         }
         function applyStyleToSheet(sheet, color, fontKey) {
             if (!sheet) return;
-            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.editorial;
             sheet.style.setProperty('--accent', color);
+            const fp = FONT_PRESETS[fontKey];
+            if (!fp) { sheet.style.removeProperty('--doc-font'); sheet.style.removeProperty('--head-font'); return; }
             sheet.style.setProperty('--doc-font', fp.body);
             sheet.style.setProperty('--head-font', fp.head);
         }
@@ -859,7 +978,7 @@
                 `;
                 const scaler = card.querySelector('.thumb-paper-scaler');
                 scaler.innerHTML = saved ? saved.html : tpl.html;
-                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'editorial');
+                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'auto');
                 scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
                 card.addEventListener('click', () => openStudio(tpl));
                 galleryGrid.appendChild(card);
@@ -876,7 +995,7 @@
             activeTpl = tpl;
             const saved = getSavedState(tpl.id);
             activeColor = saved ? saved.color : tpl.defaultColor;
-            activeFont = saved ? saved.font : 'editorial';
+            activeFont = saved ? saved.font : 'auto';
             studioTitle.textContent = tpl.name;
             studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
@@ -919,7 +1038,7 @@
             if (!activeTpl) return;
             try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
             activeColor = activeTpl.defaultColor;
-            activeFont = 'editorial';
+            activeFont = 'auto';
             studioPaperHost.innerHTML = activeTpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             applyStyleToSheet(sheet, activeColor, activeFont);
