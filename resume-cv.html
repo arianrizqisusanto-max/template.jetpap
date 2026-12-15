@@ -10,7 +10,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume &amp; CV Kits — Free Editable Templates | Jetpap</title>
-    <meta name="description" content="9 free, visually crafted ATS resumes, matching cover letters, and 1-page portfolios. Click any text to edit live in your browser and export clean PDF or PNG — zero signup, no watermarks.">
+    <meta name="description" content="18 free, visually crafted resumes, matching cover letters, and 1-page portfolios. Click any text to edit live in your browser and export clean PDF or PNG — zero signup, no watermarks.">
     <link rel="canonical" href="https://template.jetpap.com/resume-cv.html">
     <meta property="og:title" content="Resume & CV Kits — Free Editable Templates | Jetpap">
     <meta property="og:description" content="Click any template, edit text directly on the A4 paper, pick your accent color, and export crisp PDF or PNG instantly.">
@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://template.jetpap.com/resume-cv.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Outfit:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <style>
@@ -807,10 +807,10 @@
             <span class="page-bar-hint">Click any template &rarr; edit text directly on paper &rarr; export PDF or PNG</span>
         </div>
         <div class="filter-pills" id="filter-pills" role="tablist">
-            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
-            <button type="button" class="filter-pill" data-cat="resume">ATS Resume <span class="filter-count">(4)</span></button>
-            <button type="button" class="filter-pill" data-cat="cover">Cover Letter <span class="filter-count">(3)</span></button>
-            <button type="button" class="filter-pill" data-cat="portfolio">1-Page Portfolio <span class="filter-count">(2)</span></button>
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(18)</span></button>
+            <button type="button" class="filter-pill" data-cat="resume">Resumes <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="cover">Cover Letter <span class="filter-count">(5)</span></button>
+            <button type="button" class="filter-pill" data-cat="portfolio">1-Page Portfolio <span class="filter-count">(4)</span></button>
         </div>
     </section>
 
@@ -839,6 +839,9 @@
                     <option value="serif">Merriweather Editorial</option>
                     <option value="outfit">Outfit Modern</option>
                     <option value="mono">JetBrains Tech</option>
+                    <option value="editorial">Playfair Editorial</option>
+                    <option value="grotesk">Space Grotesk</option>
+                    <option value="terminal">Terminal Mono</option>
                 </select>
                 <button type="button" class="studio-btn" id="studio-copy-btn" title="Copy plain text"><i class="fa-regular fa-copy"></i> Copy Text</button>
                 <button type="button" class="studio-btn" id="studio-reset-btn" title="Restore sample text"><i class="fa-solid fa-rotate-left"></i> Reset</button>
@@ -867,7 +870,10 @@
             sans: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
             serif: { body: "'Merriweather', Georgia, serif", head: "'Merriweather', Georgia, serif" },
             outfit: { body: "'Outfit', 'Inter', sans-serif", head: "'Outfit', sans-serif" },
-            mono: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+            mono: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" },
+            editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
+            grotesk: { body: "'Inter', sans-serif", head: "'Space Grotesk', 'Outfit', sans-serif" },
+            terminal: { body: "'JetBrains Mono', monospace", head: "'JetBrains Mono', monospace" }
         };
 
         const TEMPLATES = [
@@ -1449,6 +1455,328 @@
                         </div>
                     </div>
                 </div>`
+            },
+            {
+                id: 'cv-creative-sidebar',
+                name: 'Creative Dark Sidebar Resume',
+                cat: 'resume',
+                catLabel: 'Creative Resume',
+                desc: 'Dark sidebar with avatar, skill bars & tools beside a clean white main column.',
+                defaultColor: '#f97316',
+                defaultFont: 'grotesk',
+                html: `
+                <div class="a4-sheet" style="display:grid; grid-template-columns:268px 1fr;">
+                    <aside style="background:#111827; color:#ffffff; padding:44px 26px;">
+                        <div style="width:104px; height:104px; border-radius:50%; background:linear-gradient(135deg,var(--accent),#ec4899); display:flex; align-items:center; justify-content:center; font-family:var(--head-font); font-size:38px; font-weight:700; margin:0 auto 26px;" contenteditable="true">NW</div>
+                        <div style="font-family:var(--head-font); font-size:11px; font-weight:700; letter-spacing:0.2em; color:var(--accent); border-bottom:1px solid rgba(255,255,255,0.18); padding-bottom:6px; margin-bottom:10px;">CONTACT</div>
+                        <div style="font-size:12px; line-height:1.9; color:#d1d5db;" contenteditable="true">noah@westbrook.design<br>+1 (718) 555-0132<br>Brooklyn, New York<br>westbrook.design<br>behance.net/noahwestbrook</div>
+                        <div style="font-family:var(--head-font); font-size:11px; font-weight:700; letter-spacing:0.2em; color:var(--accent); border-bottom:1px solid rgba(255,255,255,0.18); padding-bottom:6px; margin:26px 0 12px;">SKILLS</div>
+                        <div style="font-size:12px; margin-bottom:10px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Brand Identity</span><span>95%</span></div><div style="height:5px; background:rgba(255,255,255,0.15); border-radius:9px; margin-top:4px;"><div style="width:95%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                        <div style="font-size:12px; margin-bottom:10px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Motion Graphics</span><span>90%</span></div><div style="height:5px; background:rgba(255,255,255,0.15); border-radius:9px; margin-top:4px;"><div style="width:90%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                        <div style="font-size:12px; margin-bottom:10px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">UI / UX Design</span><span>86%</span></div><div style="height:5px; background:rgba(255,255,255,0.15); border-radius:9px; margin-top:4px;"><div style="width:86%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                        <div style="font-size:12px; margin-bottom:10px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">3D &amp; Illustration</span><span>78%</span></div><div style="height:5px; background:rgba(255,255,255,0.15); border-radius:9px; margin-top:4px;"><div style="width:78%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                        <div style="font-family:var(--head-font); font-size:11px; font-weight:700; letter-spacing:0.2em; color:var(--accent); border-bottom:1px solid rgba(255,255,255,0.18); padding-bottom:6px; margin:26px 0 12px;">TOOLS</div>
+                        <div style="display:flex; flex-wrap:wrap; gap:6px;"><span style="background:rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; font-size:11px;" contenteditable="true">Figma</span><span style="background:rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; font-size:11px;" contenteditable="true">After Effects</span><span style="background:rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; font-size:11px;" contenteditable="true">Blender</span><span style="background:rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; font-size:11px;" contenteditable="true">Illustrator</span><span style="background:rgba(255,255,255,0.1); border-radius:6px; padding:4px 10px; font-size:11px;" contenteditable="true">Framer</span></div>
+                        <div style="font-family:var(--head-font); font-size:11px; font-weight:700; letter-spacing:0.2em; color:var(--accent); border-bottom:1px solid rgba(255,255,255,0.18); padding-bottom:6px; margin:26px 0 10px;">LANGUAGES</div>
+                        <div style="font-size:12px; line-height:1.9; color:#d1d5db;" contenteditable="true">English &mdash; Native<br>Spanish &mdash; Professional</div>
+                    </aside>
+                    <section style="padding:46px 40px;">
+                        <div style="font-family:var(--head-font); font-size:46px; font-weight:700; line-height:1; letter-spacing:-0.02em; color:#111827;" contenteditable="true">Noah Westbrook</div>
+                        <div style="font-size:15px; font-weight:700; color:var(--accent); margin-top:8px; letter-spacing:0.06em; text-transform:uppercase;" contenteditable="true">Brand &amp; Motion Designer</div>
+                        <p style="font-size:13px; line-height:1.7; color:#475569; margin-top:14px;" contenteditable="true">Designer with 8+ years crafting identity systems and motion for startups and global consumer brands. Led rebrands that lifted brand recall by 41% and shipped launch films with 6M+ organic views.</p>
+                        <div style="font-family:var(--head-font); font-size:13px; font-weight:700; letter-spacing:0.18em; color:#111827; margin:26px 0 12px; display:flex; align-items:center; gap:10px;">EXPERIENCE<span style="flex:1; height:2px; background:var(--accent);"></span></div>
+                        <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;"><span contenteditable="true">Senior Brand Designer &mdash; Lumen Studio</span><span style="color:var(--accent); font-size:12px;" contenteditable="true">2022 &ndash; Now</span></div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Led end-to-end rebrand for 12 clients across fintech, wellness and retail.</li><li contenteditable="true">Built a motion library cutting video production time by 35%.</li><li contenteditable="true">Mentored 4 junior designers and ran weekly critique sessions.</li></ul></div>
+                        <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;"><span contenteditable="true">Motion Designer &mdash; Pixelforge Agency</span><span style="color:var(--accent); font-size:12px;" contenteditable="true">2019 &ndash; 2022</span></div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Produced 90+ explainer and launch videos for SaaS and consumer apps.</li><li contenteditable="true">Created a signature animated logo system adopted by 3 global brands.</li></ul></div>
+                        <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:14px;"><span contenteditable="true">Junior Graphic Designer &mdash; Brightside Print</span><span style="color:var(--accent); font-size:12px;" contenteditable="true">2017 &ndash; 2019</span></div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Designed packaging, posters and social campaigns for 30+ local brands.</li></ul></div>
+                        <div style="font-family:var(--head-font); font-size:13px; font-weight:700; letter-spacing:0.18em; color:#111827; margin:24px 0 12px; display:flex; align-items:center; gap:10px;">EDUCATION<span style="flex:1; height:2px; background:var(--accent);"></span></div>
+                        <div style="font-size:13px; font-weight:700;" contenteditable="true">B.F.A. Graphic Design &mdash; Pratt Institute</div><div style="font-size:12px; color:#64748b;" contenteditable="true">2013 &ndash; 2017 &bull; Dean's List</div>
+                        <div style="font-family:var(--head-font); font-size:13px; font-weight:700; letter-spacing:0.18em; color:#111827; margin:24px 0 12px; display:flex; align-items:center; gap:10px;">AWARDS<span style="flex:1; height:2px; background:var(--accent);"></span></div>
+                        <div style="font-size:12.4px; line-height:1.8; color:#475569;" contenteditable="true">&bull; Webby Honoree &mdash; Best Brand Identity, 2025<br>&bull; Awwwards Site of the Day &mdash; 2024<br>&bull; ADC Young Guns Finalist &mdash; 2023</div>
+                    </section>
+                </div>`
+            },
+            {
+                id: 'cv-timeline',
+                name: 'Gradient Timeline Resume',
+                cat: 'resume',
+                catLabel: 'Modern Resume',
+                desc: 'Vivid gradient header with a vertical career timeline and glowing milestones.',
+                defaultColor: '#7c3aed',
+                defaultFont: 'outfit',
+                html: `
+                <div class="a4-sheet">
+                    <div style="background:linear-gradient(120deg,var(--accent) 0%,#ec4899 100%); color:#ffffff; padding:44px 50px 38px; position:relative; overflow:hidden;">
+                        <div style="position:absolute; right:-50px; top:-60px; width:240px; height:240px; border-radius:50%; background:rgba(255,255,255,0.14);"></div>
+                        <div style="font-family:var(--head-font); font-size:48px; font-weight:800; letter-spacing:-0.02em; line-height:1; position:relative;" contenteditable="true">SOFIA MARTINEZ</div>
+                        <div style="font-size:16px; font-weight:600; margin-top:8px; opacity:0.95; position:relative;" contenteditable="true">Marketing Director &bull; Growth &amp; Brand Strategy</div>
+                        <div style="display:flex; flex-wrap:wrap; gap:8px 22px; font-size:12.5px; margin-top:16px; position:relative;"><span contenteditable="true">sofia@martinez.co</span><span contenteditable="true">+1 (305) 555-0176</span><span contenteditable="true">Miami, FL</span><span contenteditable="true">linkedin.com/in/sofiamartinez</span></div>
+                    </div>
+                    <div style="padding:30px 50px 40px;">
+                        <div style="background:#faf5ff; border-left:4px solid var(--accent); border-radius:0 12px 12px 0; padding:14px 18px; font-size:13px; line-height:1.65; color:#475569;" contenteditable="true">Data-driven marketing leader with 10+ years scaling consumer brands from seed to Series C. Grew pipeline 3.4&times;, cut CAC by 38%, and built a 22-person team across brand, lifecycle and performance.</div>
+                        <div style="font-family:var(--head-font); font-size:15px; font-weight:800; letter-spacing:0.12em; color:var(--accent); margin:26px 0 16px;">CAREER TIMELINE</div>
+                        <div style="position:relative; margin-left:8px; padding-left:30px; border-left:3px solid rgba(124,58,237,0.25);">
+                            <div style="position:relative; margin-bottom:20px;"><span style="position:absolute; left:-41px; top:3px; width:17px; height:17px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px rgba(124,58,237,0.2);"></span><div style="font-size:11.5px; font-weight:800; color:var(--accent); letter-spacing:0.08em;" contenteditable="true">2023 &ndash; PRESENT</div><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Director of Marketing &mdash; Bloomly Health</div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Scaled ARR from $8M to $26M with an omnichannel growth engine.</li><li contenteditable="true">Launched a creator program driving 1.2M monthly organic visits.</li></ul></div>
+                            <div style="position:relative; margin-bottom:20px;"><span style="position:absolute; left:-41px; top:3px; width:17px; height:17px; border-radius:50%; background:#ec4899; box-shadow:0 0 0 5px rgba(236,72,153,0.2);"></span><div style="font-size:11.5px; font-weight:800; color:#ec4899; letter-spacing:0.08em;" contenteditable="true">2020 &ndash; 2023</div><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Head of Growth &mdash; Fable Foods</div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Cut blended CAC 38% via lifecycle email and referral loops.</li><li contenteditable="true">Ran 140+ A/B tests lifting checkout conversion by 22%.</li></ul></div>
+                            <div style="position:relative; margin-bottom:20px;"><span style="position:absolute; left:-41px; top:3px; width:17px; height:17px; border-radius:50%; background:#06b6d4; box-shadow:0 0 0 5px rgba(6,182,212,0.2);"></span><div style="font-size:11.5px; font-weight:800; color:#0891b2; letter-spacing:0.08em;" contenteditable="true">2017 &ndash; 2020</div><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Senior Brand Manager &mdash; Coastline Apparel</div><ul style="margin:6px 0 0 18px; font-size:12.4px; line-height:1.65; color:#475569;"><li contenteditable="true">Relaunched the flagship line, driving $4.1M in first-quarter sales.</li></ul></div>
+                            <div style="position:relative;"><span style="position:absolute; left:-41px; top:3px; width:17px; height:17px; border-radius:50%; background:#f59e0b; box-shadow:0 0 0 5px rgba(245,158,11,0.2);"></span><div style="font-size:11.5px; font-weight:800; color:#d97706; letter-spacing:0.08em;" contenteditable="true">2014 &ndash; 2017</div><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Marketing Associate &mdash; Sunrise Media</div></div>
+                        </div>
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:26px;">
+                            <div><div style="font-family:var(--head-font); font-size:15px; font-weight:800; letter-spacing:0.12em; color:var(--accent); margin-bottom:10px;">SKILLS</div><div style="display:flex; flex-wrap:wrap; gap:7px;"><span style="background:#f3e8ff; color:#6b21a8; border-radius:999px; padding:5px 13px; font-size:11.5px; font-weight:700;" contenteditable="true">Growth Strategy</span><span style="background:#fce7f3; color:#9d174d; border-radius:999px; padding:5px 13px; font-size:11.5px; font-weight:700;" contenteditable="true">Lifecycle CRM</span><span style="background:#cffafe; color:#155e75; border-radius:999px; padding:5px 13px; font-size:11.5px; font-weight:700;" contenteditable="true">SEO &amp; Content</span><span style="background:#fef3c7; color:#92400e; border-radius:999px; padding:5px 13px; font-size:11.5px; font-weight:700;" contenteditable="true">Paid Media</span><span style="background:#dcfce7; color:#166534; border-radius:999px; padding:5px 13px; font-size:11.5px; font-weight:700;" contenteditable="true">Analytics</span></div></div>
+                            <div><div style="font-family:var(--head-font); font-size:15px; font-weight:800; letter-spacing:0.12em; color:var(--accent); margin-bottom:10px;">EDUCATION</div><div style="font-size:13px; font-weight:700;" contenteditable="true">MBA, Marketing &mdash; University of Miami</div><div style="font-size:12px; color:#64748b;" contenteditable="true">2012 &ndash; 2014</div><div style="font-size:13px; font-weight:700; margin-top:8px;" contenteditable="true">B.A. Communications &mdash; Florida State</div></div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cv-executive-serif',
+                name: 'Executive Serif Resume',
+                cat: 'resume',
+                catLabel: 'Executive Resume',
+                desc: 'Timeless centered serif layout with double rules for finance & C-suite roles.',
+                defaultColor: '#92400e',
+                defaultFont: 'editorial',
+                html: `
+                <div class="a4-sheet" style="padding:48px 56px; background:#fffdf9;">
+                    <div style="text-align:center; border-top:4px double var(--accent); border-bottom:4px double var(--accent); padding:20px 0;">
+                        <div style="font-family:var(--head-font); font-size:44px; font-weight:700; letter-spacing:0.06em; color:#1c1917;" contenteditable="true">JAMES HARRINGTON III</div>
+                        <div style="font-family:var(--head-font); font-style:italic; font-size:17px; color:var(--accent); margin-top:4px;" contenteditable="true">Chief Financial Officer &bull; Strategy, M&amp;A &amp; Capital Markets</div>
+                        <div style="font-size:12px; color:#57534e; margin-top:10px; letter-spacing:0.04em;" contenteditable="true">Boston, MA &nbsp;&bull;&nbsp; james@harringtoncfo.com &nbsp;&bull;&nbsp; +1 (617) 555-0121 &nbsp;&bull;&nbsp; linkedin.com/in/jharrington</div>
+                    </div>
+                    <div style="font-family:var(--head-font); font-size:16px; font-weight:700; letter-spacing:0.18em; color:var(--accent); text-align:center; margin:24px 0 8px;">EXECUTIVE SUMMARY</div>
+                    <p style="font-size:13px; line-height:1.75; color:#44403c; text-align:center; max-width:640px; margin:0 auto;" contenteditable="true">Transformational finance executive with 18 years leading public and private-equity-backed companies. Delivered $410M in M&amp;A value, led an IPO raising $320M, and improved EBITDA margins by 640 basis points.</p>
+                    <div style="font-family:var(--head-font); font-size:16px; font-weight:700; letter-spacing:0.18em; color:var(--accent); text-align:center; margin:26px 0 12px; border-bottom:1px solid #d6d3d1; padding-bottom:6px;">PROFESSIONAL EXPERIENCE</div>
+                    <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; align-items:baseline;"><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Chief Financial Officer &mdash; Meridian Industrial Group</div><div style="font-size:12px; font-style:italic; color:#78716c;" contenteditable="true">2020 &ndash; Present</div></div><ul style="margin:6px 0 0 20px; font-size:12.6px; line-height:1.7; color:#44403c;"><li contenteditable="true">Led $320M IPO and subsequent follow-on offering; market cap grew from $1.1B to $2.8B.</li><li contenteditable="true">Executed 6 acquisitions totaling $410M with 92% target synergy realization.</li><li contenteditable="true">Rebuilt FP&amp;A, reducing monthly close from 12 to 4 days.</li></ul></div>
+                    <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; align-items:baseline;"><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">VP Finance &amp; Treasurer &mdash; Atlas Capital Partners</div><div style="font-size:12px; font-style:italic; color:#78716c;" contenteditable="true">2014 &ndash; 2020</div></div><ul style="margin:6px 0 0 20px; font-size:12.6px; line-height:1.7; color:#44403c;"><li contenteditable="true">Managed a $1.4B credit facility and negotiated 140 bps savings on refinancing.</li><li contenteditable="true">Partnered with 9 portfolio CEOs on value-creation plans.</li></ul></div>
+                    <div style="margin-bottom:16px;"><div style="display:flex; justify-content:space-between; align-items:baseline;"><div style="font-family:var(--head-font); font-size:17px; font-weight:700;" contenteditable="true">Senior Manager, Corporate Finance &mdash; Deloitte</div><div style="font-size:12px; font-style:italic; color:#78716c;" contenteditable="true">2009 &ndash; 2014</div></div></div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-top:20px;">
+                        <div><div style="font-family:var(--head-font); font-size:16px; font-weight:700; letter-spacing:0.18em; color:var(--accent); border-bottom:1px solid #d6d3d1; padding-bottom:6px; margin-bottom:10px;">CORE COMPETENCIES</div><div style="font-size:12.6px; line-height:1.85; color:#44403c;" contenteditable="true">&bull; Capital Markets &amp; IPO Readiness<br>&bull; Mergers &amp; Acquisitions<br>&bull; Board &amp; Investor Relations<br>&bull; Enterprise Risk &amp; Compliance<br>&bull; Financial Planning &amp; Analysis</div></div>
+                        <div><div style="font-family:var(--head-font); font-size:16px; font-weight:700; letter-spacing:0.18em; color:var(--accent); border-bottom:1px solid #d6d3d1; padding-bottom:6px; margin-bottom:10px;">EDUCATION &amp; BOARDS</div><div style="font-size:12.6px; line-height:1.7; color:#44403c;" contenteditable="true"><strong>MBA, Finance</strong> &mdash; Harvard Business School<br><strong>B.S. Economics</strong> &mdash; Duke University<br><strong>CPA</strong> &mdash; Massachusetts, 2010<br><strong>Board:</strong> Beacon Hill Foundation (Treasurer)</div></div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cv-bold-block',
+                name: 'Bold Color-Block Resume',
+                cat: 'resume',
+                catLabel: 'Bold Resume',
+                desc: 'Giant name on a vivid color block with floating cards for standout creatives.',
+                defaultColor: '#e11d48',
+                defaultFont: 'grotesk',
+                html: `
+                <div class="a4-sheet" style="background:#fff7f5;">
+                    <div style="background:var(--accent); color:#ffffff; padding:48px 52px 90px; position:relative; overflow:hidden;">
+                        <div style="position:absolute; right:-70px; bottom:-90px; width:320px; height:320px; border-radius:50%; background:#fde047; opacity:0.9;"></div>
+                        <div style="position:absolute; right:150px; top:-40px; width:110px; height:110px; border-radius:24px; background:#111827; transform:rotate(20deg); opacity:0.9;"></div>
+                        <div style="font-size:12px; font-weight:700; letter-spacing:0.3em; position:relative;" contenteditable="true">CREATIVE DIRECTOR &bull; LONDON</div>
+                        <div style="font-family:var(--head-font); font-size:84px; font-weight:700; line-height:0.92; letter-spacing:-0.04em; margin-top:12px; position:relative;" contenteditable="true">Zara<br>Okafor</div>
+                    </div>
+                    <div style="margin:-58px 40px 0; background:#ffffff; border-radius:20px; box-shadow:0 16px 36px rgba(15,23,42,0.14); padding:22px 28px; display:grid; grid-template-columns:repeat(3,1fr); gap:12px; position:relative; z-index:2;">
+                        <div><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:var(--accent);">EMAIL</div><div style="font-size:12.5px; font-weight:600;" contenteditable="true">zara@okafor.studio</div></div>
+                        <div><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:var(--accent);">PHONE</div><div style="font-size:12.5px; font-weight:600;" contenteditable="true">+44 20 7946 0958</div></div>
+                        <div><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:var(--accent);">PORTFOLIO</div><div style="font-size:12.5px; font-weight:600;" contenteditable="true">okafor.studio</div></div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1.5fr 1fr; gap:28px; padding:28px 40px 40px;">
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-bottom:10px;">Profile</div>
+                            <p style="font-size:12.8px; line-height:1.7; color:#475569;" contenteditable="true">Award-winning creative director who turns bold ideas into campaigns people remember. 11 years leading teams of 15+ across film, digital and experiential, with work recognized at Cannes Lions and D&amp;AD.</p>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin:22px 0 10px;">Experience</div>
+                            <div style="background:#ffffff; border-radius:14px; padding:14px 16px; margin-bottom:12px; border-left:5px solid var(--accent);"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Creative Director &mdash; Neon &amp; Co.</span><span style="color:var(--accent); font-size:12px;" contenteditable="true">2021 &ndash; Now</span></div><div style="font-size:12.2px; color:#475569; margin-top:4px; line-height:1.6;" contenteditable="true">Lead 18 creatives across 5 global accounts. Won 3 Cannes Lions and grew studio revenue 54% in two years.</div></div>
+                            <div style="background:#ffffff; border-radius:14px; padding:14px 16px; margin-bottom:12px; border-left:5px solid #111827;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Art Director &mdash; Orbit Creative</span><span style="color:#111827; font-size:12px;" contenteditable="true">2017 &ndash; 2021</span></div><div style="font-size:12.2px; color:#475569; margin-top:4px; line-height:1.6;" contenteditable="true">Art-directed 40+ integrated campaigns for fashion and beverage brands.</div></div>
+                            <div style="background:#ffffff; border-radius:14px; padding:14px 16px; border-left:5px solid #fde047;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Designer &mdash; Studio Kinfolk</span><span style="color:#a16207; font-size:12px;" contenteditable="true">2014 &ndash; 2017</span></div></div>
+                        </div>
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-bottom:10px;">Expertise</div>
+                            <div style="display:flex; flex-wrap:wrap; gap:7px;"><span style="background:var(--accent); color:#fff; border-radius:999px; padding:6px 14px; font-size:11.5px; font-weight:700;" contenteditable="true">Art Direction</span><span style="background:#111827; color:#fff; border-radius:999px; padding:6px 14px; font-size:11.5px; font-weight:700;" contenteditable="true">Campaign Concepts</span><span style="background:#fde047; color:#422006; border-radius:999px; padding:6px 14px; font-size:11.5px; font-weight:700;" contenteditable="true">Film &amp; Motion</span><span style="background:#ffffff; border:2px solid var(--accent); color:var(--accent); border-radius:999px; padding:4px 12px; font-size:11.5px; font-weight:700;" contenteditable="true">Team Leadership</span><span style="background:#ffffff; border:2px solid #111827; border-radius:999px; padding:4px 12px; font-size:11.5px; font-weight:700;" contenteditable="true">Brand Strategy</span></div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin:22px 0 10px;">Recognition</div>
+                            <div style="font-size:12.4px; line-height:1.9; color:#475569;" contenteditable="true">&bull; Cannes Lions &mdash; 3 Gold<br>&bull; D&amp;AD Wood Pencil &mdash; 2024<br>&bull; Creative Review Annual<br>&bull; Forbes 30 Under 30 EU</div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin:22px 0 10px;">Education</div>
+                            <div style="font-size:12.6px; font-weight:700;" contenteditable="true">BA Visual Communication</div><div style="font-size:12px; color:#64748b;" contenteditable="true">Central Saint Martins, 2010&ndash;2013</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cv-infographic',
+                name: 'Data Infographic Resume',
+                cat: 'resume',
+                catLabel: 'Tech Resume',
+                desc: 'Stat tiles, skill meters and clean grid built for data & engineering roles.',
+                defaultColor: '#0d9488',
+                defaultFont: 'grotesk',
+                html: `
+                <div class="a4-sheet" style="padding:44px 50px; background:#f8fafc;">
+                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:24px;">
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:44px; font-weight:700; letter-spacing:-0.03em; color:#0f172a; line-height:1;" contenteditable="true">Ethan Carter</div>
+                            <div style="font-size:16px; font-weight:700; color:var(--accent); margin-top:6px;" contenteditable="true">Senior Data Scientist &bull; ML &amp; Analytics</div>
+                            <div style="font-size:12.2px; color:#64748b; margin-top:10px; line-height:1.7;" contenteditable="true">ethan@carterdata.io &bull; +1 (206) 555-0187<br>Seattle, WA &bull; github.com/ethancarter</div>
+                        </div>
+                        <div style="display:grid; grid-template-columns:repeat(3,92px); gap:10px;">
+                            <div style="background:var(--accent); color:#fff; border-radius:14px; padding:12px 6px; text-align:center;"><div style="font-family:var(--head-font); font-size:26px; font-weight:700;" contenteditable="true">9+</div><div style="font-size:9.5px; font-weight:700; letter-spacing:0.08em;">YEARS</div></div>
+                            <div style="background:#0f172a; color:#fff; border-radius:14px; padding:12px 6px; text-align:center;"><div style="font-family:var(--head-font); font-size:26px; font-weight:700;" contenteditable="true">34</div><div style="font-size:9.5px; font-weight:700; letter-spacing:0.08em;">MODELS</div></div>
+                            <div style="background:#ffffff; border:2px solid var(--accent); border-radius:14px; padding:10px 6px; text-align:center;"><div style="font-family:var(--head-font); font-size:26px; font-weight:700; color:var(--accent);" contenteditable="true">12</div><div style="font-size:9.5px; font-weight:700; letter-spacing:0.08em; color:#475569;">PAPERS</div></div>
+                        </div>
+                    </div>
+                    <p style="font-size:13px; line-height:1.7; color:#475569; margin-top:18px; background:#ffffff; border-radius:14px; padding:14px 18px; border:1px solid #e2e8f0;" contenteditable="true">Data scientist who ships production ML. Built forecasting and recommendation systems serving 30M users, saving $9M annually through demand prediction and anomaly detection.</p>
+                    <div style="display:grid; grid-template-columns:1.4fr 1fr; gap:22px; margin-top:22px;">
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:14px; font-weight:700; letter-spacing:0.14em; color:var(--accent); margin-bottom:12px;">EXPERIENCE</div>
+                            <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:14px; padding:14px 16px; margin-bottom:12px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Senior Data Scientist &mdash; Cascade Retail</span><span style="font-size:11.5px; color:var(--accent);" contenteditable="true">2021 &ndash; Now</span></div><ul style="margin:6px 0 0 18px; font-size:12.2px; line-height:1.65; color:#475569;"><li contenteditable="true">Deployed demand-forecast model reducing stockouts by 27%.</li><li contenteditable="true">Built real-time recommendations lifting AOV by 14%.</li><li contenteditable="true">Led MLOps migration to a unified feature store.</li></ul></div>
+                            <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:14px; padding:14px 16px; margin-bottom:12px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Data Scientist &mdash; Pioneer Analytics</span><span style="font-size:11.5px; color:var(--accent);" contenteditable="true">2018 &ndash; 2021</span></div><ul style="margin:6px 0 0 18px; font-size:12.2px; line-height:1.65; color:#475569;"><li contenteditable="true">Created churn models for 5 SaaS clients (AUC 0.91).</li><li contenteditable="true">Automated reporting, saving analysts 20 hours weekly.</li></ul></div>
+                            <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:14px; padding:14px 16px;"><div style="display:flex; justify-content:space-between; font-weight:700; font-size:13.5px;"><span contenteditable="true">Data Analyst &mdash; Northwind Labs</span><span style="font-size:11.5px; color:var(--accent);" contenteditable="true">2016 &ndash; 2018</span></div></div>
+                        </div>
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:14px; font-weight:700; letter-spacing:0.14em; color:var(--accent); margin-bottom:12px;">SKILL LEVEL</div>
+                            <div style="font-size:12px; font-weight:600; margin-bottom:9px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Python / PyTorch</span><span>96</span></div><div style="height:7px; background:#e2e8f0; border-radius:9px; margin-top:3px;"><div style="width:96%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                            <div style="font-size:12px; font-weight:600; margin-bottom:9px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">SQL &amp; BigQuery</span><span>92</span></div><div style="height:7px; background:#e2e8f0; border-radius:9px; margin-top:3px;"><div style="width:92%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                            <div style="font-size:12px; font-weight:600; margin-bottom:9px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Machine Learning</span><span>90</span></div><div style="height:7px; background:#e2e8f0; border-radius:9px; margin-top:3px;"><div style="width:90%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                            <div style="font-size:12px; font-weight:600; margin-bottom:9px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Experimentation</span><span>85</span></div><div style="height:7px; background:#e2e8f0; border-radius:9px; margin-top:3px;"><div style="width:85%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                            <div style="font-size:12px; font-weight:600; margin-bottom:9px;"><div style="display:flex; justify-content:space-between;"><span contenteditable="true">Data Visualization</span><span>82</span></div><div style="height:7px; background:#e2e8f0; border-radius:9px; margin-top:3px;"><div style="width:82%; height:100%; background:var(--accent); border-radius:9px;"></div></div></div>
+                            <div style="font-family:var(--head-font); font-size:14px; font-weight:700; letter-spacing:0.14em; color:var(--accent); margin:20px 0 10px;">EDUCATION</div>
+                            <div style="font-size:12.6px; font-weight:700;" contenteditable="true">M.S. Statistics &mdash; Univ. of Washington</div><div style="font-size:12px; color:#64748b;" contenteditable="true">2014 &ndash; 2016</div>
+                            <div style="font-size:12.6px; font-weight:700; margin-top:8px;" contenteditable="true">B.S. Mathematics &mdash; Oregon State</div>
+                            <div style="font-family:var(--head-font); font-size:14px; font-weight:700; letter-spacing:0.14em; color:var(--accent); margin:20px 0 10px;">CERTIFICATIONS</div>
+                            <div style="font-size:12px; line-height:1.8; color:#475569;" contenteditable="true">&bull; Google Professional ML Engineer<br>&bull; AWS Certified Data Analytics<br>&bull; DeepLearning.AI Specialization</div>
+                        </div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'cover-creative',
+                name: 'Creative Color-Block Cover Letter',
+                cat: 'cover',
+                catLabel: 'Cover Letter',
+                desc: 'Matching bold cover letter with color header band, pull-quote & footer strip.',
+                defaultColor: '#e11d48',
+                defaultFont: 'grotesk',
+                html: `
+                <div class="a4-sheet">
+                    <div style="background:var(--accent); color:#ffffff; padding:42px 54px 34px; display:flex; justify-content:space-between; align-items:flex-end; position:relative; overflow:hidden;">
+                        <div style="position:absolute; right:-40px; top:-60px; width:220px; height:220px; border-radius:50%; background:#fde047; opacity:0.9;"></div>
+                        <div style="position:relative;"><div style="font-family:var(--head-font); font-size:50px; font-weight:700; line-height:0.95; letter-spacing:-0.03em;" contenteditable="true">Zara Okafor</div><div style="font-size:13px; font-weight:700; letter-spacing:0.22em; margin-top:10px;" contenteditable="true">CREATIVE DIRECTOR</div></div>
+                        <div style="position:relative; font-size:12px; line-height:1.7; text-align:right;" contenteditable="true">zara@okafor.studio<br>+44 20 7946 0958<br>London, UK</div>
+                    </div>
+                    <div style="padding:36px 54px 30px; flex:1; display:flex; flex-direction:column;">
+                        <div style="font-size:12px; font-weight:700; color:var(--accent); letter-spacing:0.1em;" contenteditable="true">DECEMBER 15, 2026</div>
+                        <div style="font-size:13px; line-height:1.65; margin-top:12px; color:#334155;" contenteditable="true"><strong>Hiring Team &mdash; Creative Leadership</strong><br>Atlas &amp; Vine Studios<br>New York, NY</div>
+                        <div style="font-family:var(--head-font); font-size:23px; font-weight:700; margin-top:20px; line-height:1.25;" contenteditable="true">Re: Executive Creative Director &mdash; Let's make something unforgettable.</div>
+                        <div style="font-size:13.2px; line-height:1.78; color:#334155; margin-top:16px;">
+                            <p contenteditable="true">Dear Atlas &amp; Vine team,</p>
+                            <p style="margin-top:12px;" contenteditable="true">Great creative work is rarely safe, and neither is the studio you are building. For eleven years I have led teams that turn bold ideas into campaigns people talk about, and your recent launch for Aurora Spirits is exactly the kind of work I want to help make more of.</p>
+                            <div style="margin:18px 0; padding:16px 22px; border-left:5px solid var(--accent); background:#fff1f2; border-radius:0 14px 14px 0; font-family:var(--head-font); font-size:16.5px; font-weight:600; line-height:1.5; color:#1e293b;" contenteditable="true">At Neon &amp; Co. I grew studio revenue 54%, won 3 Cannes Lions, and built a creative team that ships without compromise.</div>
+                            <p contenteditable="true">I bring a rare mix of craft and commercial thinking: concepts that earn attention, systems that scale across markets, and a leadership style that helps designers do the best work of their careers.</p>
+                            <p style="margin-top:12px;" contenteditable="true">I would love to share my vision for your next chapter. Thank you for your time and consideration.</p>
+                        </div>
+                        <div style="margin-top:22px;"><div style="font-size:13px;" contenteditable="true">With creative energy,</div><div style="font-family:var(--head-font); font-size:28px; font-weight:700; color:var(--accent); margin-top:6px;" contenteditable="true">Zara Okafor</div></div>
+                    </div>
+                    <div style="height:14px; background:linear-gradient(90deg,var(--accent) 0 60%,#fde047 60% 82%,#111827 82% 100%);"></div>
+                </div>`
+            },
+            {
+                id: 'cover-minimal-mono',
+                name: 'Minimal Swiss Cover Letter',
+                cat: 'cover',
+                catLabel: 'Cover Letter',
+                desc: 'Ultra-clean Swiss grid cover letter with numbered labels and generous whitespace.',
+                defaultColor: '#111827',
+                defaultFont: 'grotesk',
+                html: `
+                <div class="a4-sheet" style="padding:56px 60px;">
+                    <div style="display:grid; grid-template-columns:120px 1fr; gap:0 26px; border-bottom:3px solid var(--accent); padding-bottom:22px;">
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">( 00 )</div>
+                        <div><div style="font-family:var(--head-font); font-size:50px; font-weight:700; letter-spacing:-0.04em; line-height:0.95; color:var(--accent);" contenteditable="true">Noah<br>Westbrook</div></div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:120px 1fr; gap:22px 26px; margin-top:26px; font-size:13px; line-height:1.7; color:#334155;">
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">01 / FROM</div>
+                        <div contenteditable="true">Noah Westbrook, Brand &amp; Motion Designer<br>noah@westbrook.design &bull; +1 (718) 555-0132<br>Brooklyn, New York</div>
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">02 / TO</div>
+                        <div contenteditable="true">Hiring Manager, Design Team<br>Northwind Creative<br>San Francisco, CA</div>
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">03 / DATE</div>
+                        <div contenteditable="true">December 15, 2026</div>
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">04 / RE</div>
+                        <div style="font-family:var(--head-font); font-size:19px; font-weight:700; color:var(--accent); line-height:1.3;" contenteditable="true">Application: Lead Brand Designer</div>
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">05 / LETTER</div>
+                        <div style="font-size:13.2px; line-height:1.82; color:#334155;">
+                            <p contenteditable="true">Dear Hiring Manager,</p>
+                            <p style="margin-top:12px;" contenteditable="true">I'm writing to apply for the Lead Brand Designer role. Northwind's work proves that clear ideas and precise craft can coexist, and that philosophy shapes everything I make.</p>
+                            <p style="margin-top:12px;" contenteditable="true">Over eight years I have built identity systems for startups and global brands, most recently leading 12 rebrands at Lumen Studio that lifted brand recall by 41%. I pair systems thinking with motion, so identities feel alive across every touchpoint.</p>
+                            <p style="margin-top:12px;" contenteditable="true">I'd welcome a conversation about how I can help Northwind's design team raise the bar. My portfolio is available at westbrook.design.</p>
+                        </div>
+                        <div style="font-size:11px; font-weight:700; letter-spacing:0.2em; color:#94a3b8;">06 / SIGN</div>
+                        <div><div style="font-size:13px; color:#334155;" contenteditable="true">Best regards,</div><div style="font-family:var(--head-font); font-size:26px; font-weight:700; margin-top:6px;" contenteditable="true">Noah Westbrook</div></div>
+                    </div>
+                </div>`
+            },
+            {
+                id: 'port-photographer',
+                name: 'Photographer Dark Portfolio Sheet',
+                cat: 'portfolio',
+                catLabel: '1-Page Portfolio',
+                desc: 'Cinematic dark sheet with a 6-tile gradient gallery, services & booking info.',
+                defaultColor: '#f59e0b',
+                defaultFont: 'editorial',
+                html: `
+                <div class="a4-sheet" style="background:#0a0a0a; color:#ffffff; padding:44px 48px;">
+                    <div style="display:flex; justify-content:space-between; align-items:flex-end; border-bottom:1px solid rgba(255,255,255,0.2); padding-bottom:18px;">
+                        <div><div style="font-size:11px; font-weight:700; letter-spacing:0.34em; color:var(--accent);" contenteditable="true">PHOTOGRAPHY &bull; FILM &bull; EDITORIAL</div><div style="font-family:var(--head-font); font-size:54px; font-weight:700; line-height:1; margin-top:8px;" contenteditable="true">Lucas Ferreira</div></div>
+                        <div style="text-align:right; font-size:12px; line-height:1.7; color:#a3a3a3;" contenteditable="true">hello@lucasferreira.photo<br>@lucasferreira.photo<br>Lisbon &bull; Worldwide</div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:2fr 1fr 1fr; grid-template-rows:200px 200px; gap:10px; margin-top:24px;">
+                        <div style="grid-row:span 2; border-radius:10px; background:linear-gradient(160deg,#f97316,#be123c 55%,#1e1b4b); position:relative;"><span style="position:absolute; left:14px; bottom:12px; font-size:12px; font-weight:700;" contenteditable="true">Golden Hour &mdash; Algarve</span></div>
+                        <div style="border-radius:10px; background:linear-gradient(135deg,#0ea5e9,#1e3a8a); position:relative;"><span style="position:absolute; left:12px; bottom:10px; font-size:11px; font-weight:700;" contenteditable="true">Blue Hour</span></div>
+                        <div style="border-radius:10px; background:linear-gradient(135deg,#a3e635,#166534); position:relative;"><span style="position:absolute; left:12px; bottom:10px; font-size:11px; font-weight:700;" contenteditable="true">Sintra Forest</span></div>
+                        <div style="border-radius:10px; background:linear-gradient(135deg,#fde68a,#b45309); position:relative;"><span style="position:absolute; left:12px; bottom:10px; font-size:11px; font-weight:700;" contenteditable="true">Desert Light</span></div>
+                        <div style="border-radius:10px; background:linear-gradient(135deg,#e879f9,#4c1d95); position:relative;"><span style="position:absolute; left:12px; bottom:10px; font-size:11px; font-weight:700;" contenteditable="true">Neon Nights</span></div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin-top:24px;">
+                        <div style="border:1px solid rgba(255,255,255,0.18); border-radius:12px; padding:16px;"><div style="font-family:var(--head-font); font-size:19px; font-weight:700; color:var(--accent);" contenteditable="true">Editorial</div><p style="font-size:12px; color:#a3a3a3; margin-top:6px; line-height:1.6;" contenteditable="true">Magazine shoots, lookbooks &amp; brand campaigns. From &euro;1,800/day.</p></div>
+                        <div style="border:1px solid rgba(255,255,255,0.18); border-radius:12px; padding:16px;"><div style="font-family:var(--head-font); font-size:19px; font-weight:700; color:var(--accent);" contenteditable="true">Weddings</div><p style="font-size:12px; color:#a3a3a3; margin-top:6px; line-height:1.6;" contenteditable="true">Cinematic coverage with film &amp; digital. Packages from &euro;2,900.</p></div>
+                        <div style="border:1px solid rgba(255,255,255,0.18); border-radius:12px; padding:16px;"><div style="font-family:var(--head-font); font-size:19px; font-weight:700; color:var(--accent);" contenteditable="true">Travel &amp; Hotels</div><p style="font-size:12px; color:#a3a3a3; margin-top:6px; line-height:1.6;" contenteditable="true">Destination stories for resorts and tourism boards. Custom quote.</p></div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:24px; font-size:12.4px; color:#d4d4d4; line-height:1.8;">
+                        <div><div style="font-size:11px; font-weight:700; letter-spacing:0.24em; color:var(--accent); margin-bottom:6px;">SELECTED CLIENTS</div><div contenteditable="true">Vogue Portugal &bull; Aman Resorts &bull; Nike &bull; Condé Nast Traveler &bull; Leica</div></div>
+                        <div><div style="font-size:11px; font-weight:700; letter-spacing:0.24em; color:var(--accent); margin-bottom:6px;">RECOGNITION</div><div contenteditable="true">Sony World Photography Finalist 2025 &bull; PX3 Gold 2024 &bull; Lens Culture Award</div></div>
+                    </div>
+                    <div style="margin-top:auto; background:var(--accent); color:#0a0a0a; border-radius:12px; padding:16px 22px; display:flex; justify-content:space-between; align-items:center; font-weight:700;"><span style="font-family:var(--head-font); font-size:20px;" contenteditable="true">Booking 2027 now &mdash; limited dates</span><span style="font-size:13px;" contenteditable="true">lucasferreira.photo</span></div>
+                </div>`
+            },
+            {
+                id: 'port-developer',
+                name: 'Developer Terminal Portfolio',
+                cat: 'portfolio',
+                catLabel: '1-Page Portfolio',
+                desc: 'Code-editor dark theme with window chrome, stack chips & GitHub-style stats.',
+                defaultColor: '#3fb950',
+                defaultFont: 'terminal',
+                html: `
+                <div class="a4-sheet" style="background:#0d1117; color:#c9d1d9; font-family:'JetBrains Mono',monospace; padding:38px 40px;">
+                    <div style="background:#161b22; border:1px solid #30363d; border-radius:12px; overflow:hidden;">
+                        <div style="background:#21262d; padding:10px 16px; display:flex; align-items:center; gap:8px; border-bottom:1px solid #30363d;"><span style="width:12px; height:12px; border-radius:50%; background:#ff5f56;"></span><span style="width:12px; height:12px; border-radius:50%; background:#ffbd2e;"></span><span style="width:12px; height:12px; border-radius:50%; background:#27c93f;"></span><span style="font-size:11.5px; color:#8b949e; margin-left:10px;" contenteditable="true">priya@portfolio:~ &mdash; zsh</span></div>
+                        <div style="padding:22px 24px; font-size:13px; line-height:1.75;">
+                            <div><span style="color:var(--accent);">$</span> whoami</div>
+                            <div style="font-family:var(--head-font); font-size:36px; font-weight:700; color:#ffffff; margin:4px 0;" contenteditable="true">Priya Shah</div>
+                            <div style="color:#58a6ff;" contenteditable="true">Staff Software Engineer &bull; Distributed Systems &amp; Developer Tools</div>
+                            <div style="color:#8b949e; margin-top:6px;" contenteditable="true"># Toronto, Canada &bull; priya@shah.dev &bull; github.com/priyashah</div>
+                        </div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px;">
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px; text-align:center;"><div style="font-size:24px; font-weight:700; color:var(--accent);" contenteditable="true">11y</div><div style="font-size:10px; color:#8b949e;">EXPERIENCE</div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px; text-align:center;"><div style="font-size:24px; font-weight:700; color:#58a6ff;" contenteditable="true">18k</div><div style="font-size:10px; color:#8b949e;">GITHUB STARS</div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px; text-align:center;"><div style="font-size:24px; font-weight:700; color:#f778ba;" contenteditable="true">240+</div><div style="font-size:10px; color:#8b949e;">PRS MERGED</div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px; text-align:center;"><div style="font-size:24px; font-weight:700; color:#d29922;" contenteditable="true">99.99%</div><div style="font-size:10px; color:#8b949e;">UPTIME OWNED</div></div>
+                    </div>
+                    <div style="margin-top:20px; font-size:13px; color:var(--accent);">// featured projects</div>
+                    <div style="display:grid; gap:12px; margin-top:10px;">
+                        <div style="background:#161b22; border:1px solid #30363d; border-left:4px solid var(--accent); border-radius:10px; padding:14px 18px;"><div style="display:flex; justify-content:space-between;"><span style="font-weight:700; color:#ffffff; font-size:14px;" contenteditable="true">streamlane &mdash; event streaming engine</span><span style="color:#d29922; font-size:12px;" contenteditable="true">&#9733; 9.4k</span></div><div style="font-size:12px; color:#8b949e; margin-top:4px; line-height:1.6;" contenteditable="true">Open-source log pipeline handling 2M events/sec with exactly-once delivery. Adopted by 300+ companies.</div><div style="display:flex; gap:6px; margin-top:8px;"><span style="background:#1f6feb33; color:#58a6ff; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">Rust</span><span style="background:#23863633; color:#3fb950; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">Kafka</span><span style="background:#8957e533; color:#bc8cff; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">gRPC</span></div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-left:4px solid #58a6ff; border-radius:10px; padding:14px 18px;"><div style="display:flex; justify-content:space-between;"><span style="font-weight:700; color:#ffffff; font-size:14px;" contenteditable="true">devkit-cli &mdash; zero-config dev environments</span><span style="color:#d29922; font-size:12px;" contenteditable="true">&#9733; 6.1k</span></div><div style="font-size:12px; color:#8b949e; margin-top:4px; line-height:1.6;" contenteditable="true">CLI that boots reproducible local stacks in seconds. Cut onboarding from 2 days to 20 minutes.</div><div style="display:flex; gap:6px; margin-top:8px;"><span style="background:#1f6feb33; color:#58a6ff; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">Go</span><span style="background:#23863633; color:#3fb950; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">Docker</span></div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-left:4px solid #f778ba; border-radius:10px; padding:14px 18px;"><div style="display:flex; justify-content:space-between;"><span style="font-weight:700; color:#ffffff; font-size:14px;" contenteditable="true">pulseboard &mdash; observability dashboard</span><span style="color:#d29922; font-size:12px;" contenteditable="true">&#9733; 2.8k</span></div><div style="font-size:12px; color:#8b949e; margin-top:4px; line-height:1.6;" contenteditable="true">Real-time metrics and tracing UI powering on-call for 40 teams.</div><div style="display:flex; gap:6px; margin-top:8px;"><span style="background:#1f6feb33; color:#58a6ff; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">TypeScript</span><span style="background:#23863633; color:#3fb950; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">React</span><span style="background:#8957e533; color:#bc8cff; border-radius:999px; padding:3px 10px; font-size:10.5px;" contenteditable="true">ClickHouse</span></div></div>
+                    </div>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px; font-size:12px; line-height:1.8;">
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px 16px;"><div style="color:var(--accent);">// experience</div><div contenteditable="true">Staff Eng &mdash; Helix Cloud (2021&ndash;now)<br>Senior Eng &mdash; Orbit Systems (2017&ndash;21)<br>Engineer &mdash; Quanta Labs (2014&ndash;17)</div></div>
+                        <div style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:14px 16px;"><div style="color:var(--accent);">// stack &amp; education</div><div contenteditable="true">Rust, Go, TypeScript, Postgres, K8s<br>B.Sc. CS &mdash; University of Toronto<br>Speaker: KubeCon, RustConf</div></div>
+                    </div>
+                    <div style="margin-top:auto; padding-top:14px; font-size:12.5px; color:var(--accent);"><span>$</span> <span contenteditable="true">open-to-work --role "Principal Engineer" --remote</span><span style="display:inline-block; width:8px; height:15px; background:var(--accent); vertical-align:middle; margin-left:4px;"></span></div>
+                </div>`
             }
         ];
 
@@ -1535,7 +1863,7 @@
                 const scaler = card.querySelector('.thumb-paper-scaler');
                 scaler.innerHTML = saved ? saved.html : tpl.html;
                 const sheet = scaler.querySelector('.a4-sheet');
-                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'sans');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : (tpl.defaultFont || 'sans'));
                 // Strip contenteditable inside thumbnails
                 scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
 
@@ -1556,7 +1884,7 @@
             activeTpl = tpl;
             const saved = getSavedState(tpl.id);
             activeColor = saved ? saved.color : tpl.defaultColor;
-            activeFont = saved ? saved.font : 'sans';
+            activeFont = saved ? saved.font : (tpl.defaultFont || 'sans');
 
             studioTitle.textContent = tpl.name;
             studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
@@ -1615,7 +1943,7 @@
             if (!activeTpl) return;
             try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
             activeColor = activeTpl.defaultColor;
-            activeFont = 'sans';
+            activeFont = activeTpl.defaultFont || 'sans';
             studioPaperHost.innerHTML = activeTpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             applyStyleToSheet(sheet, activeColor, activeFont);
