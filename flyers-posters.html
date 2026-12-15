@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://template.jetpap.com/flyers-posters">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:wght@700;800&family=JetBrains+Mono:wght@500;700&family=Anton&family=Bebas+Neue&family=Fredoka:wght@500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <style>
@@ -209,12 +209,20 @@
                     <button type="button" class="swatch" data-color="#059669" style="background:#059669;" aria-label="Emerald"></button>
                     <button type="button" class="swatch" data-color="#7c3aed" style="background:#7c3aed;" aria-label="Violet"></button>
                     <button type="button" class="swatch" data-color="#dc2626" style="background:#dc2626;" aria-label="Crimson"></button>
+                    <button type="button" class="swatch" data-color="#ec4899" style="background:#ec4899;" aria-label="Pink"></button>
+                    <button type="button" class="swatch" data-color="#a3e635" style="background:#a3e635;" aria-label="Lime"></button>
+                    <button type="button" class="swatch" data-color="#0891b2" style="background:#0891b2;" aria-label="Aqua"></button>
+                    <button type="button" class="swatch" data-color="#d4a537" style="background:#d4a537;" aria-label="Gold"></button>
                 </div>
                 <select id="studio-font-select" class="studio-select" aria-label="Font Family">
                     <option value="bold">Outfit Impact</option>
                     <option value="editorial">Playfair Editorial</option>
                     <option value="clean">Inter Clean</option>
                     <option value="tech">JetBrains Mono</option>
+                    <option value="impact">Anton Impact</option>
+                    <option value="display">Bebas Display</option>
+                    <option value="playful">Fredoka Playful</option>
+                    <option value="grotesk">Space Grotesk</option>
                 </select>
                 <button type="button" class="studio-btn" id="studio-copy-btn"><i class="fa-regular fa-copy"></i> Copy Text</button>
                 <button type="button" class="studio-btn" id="studio-reset-btn"><i class="fa-solid fa-rotate-left"></i> Reset</button>
@@ -238,12 +246,16 @@
     (function () {
         'use strict';
 
-        const STORAGE_PREFIX = 'jetpap_tpl_flyer_v1_';
+        const STORAGE_PREFIX = 'jetpap_tpl_flyer_v2_';
         const FONT_PRESETS = {
             bold: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
             editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
             clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" },
-            tech: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" }
+            tech: { body: "'JetBrains Mono', monospace", head: "'Outfit', sans-serif" },
+            impact: { body: "'Inter', sans-serif", head: "'Anton', 'Impact', sans-serif" },
+            display: { body: "'Inter', sans-serif", head: "'Bebas Neue', 'Anton', sans-serif" },
+            playful: { body: "'Inter', sans-serif", head: "'Fredoka', 'Outfit', sans-serif" },
+            grotesk: { body: "'Inter', sans-serif", head: "'Space Grotesk', 'Outfit', sans-serif" }
         };
 
         const TEMPLATES = [
@@ -252,54 +264,55 @@
                 name: 'Real Estate Open House',
                 cat: 'business',
                 catLabel: 'Real Estate',
-                desc: 'Luxury property listing sheet with specs grid, price & agent CTA.',
-                defaultColor: '#2563eb',
+                desc: 'Navy & gold luxury listing sheet with diagonal hero, specs & agent bar.',
+                defaultColor: '#d4a537',
+                defaultFont: 'editorial',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-dark">
-                        <div style="display:flex; justify-content:space-between; align-items:center;">
-                            <span class="fl-tag" contenteditable="true">OPEN HOUSE &bull; THIS SUNDAY</span>
-                            <span style="font-family:var(--head-font); font-size:32px; font-weight:900; color:#ffffff;" contenteditable="true">$849,000</span>
+                <div class="a4-sheet" style="background:#0b1f3a; color:#ffffff;">
+                    <div style="position:relative; height:440px; background:linear-gradient(135deg, #1e3a8a 0%, #0b1f3a 70%); clip-path:polygon(0 0,100% 0,100% 84%,0 100%); padding:46px 54px;">
+                        <div style="position:absolute; right:-60px; top:-40px; width:360px; height:360px; border-radius:50%; background:radial-gradient(circle, var(--accent) 0%, rgba(212,165,55,0) 68%); opacity:0.55;"></div>
+                        <i class="fa-solid fa-house-chimney" style="position:absolute; right:56px; top:70px; font-size:170px; color:rgba(255,255,255,0.12);"></i>
+                        <div style="position:relative; z-index:2;">
+                            <span style="display:inline-block; background:var(--accent); color:#0b1f3a; font-family:var(--head-font); font-weight:800; font-size:13px; letter-spacing:0.18em; text-transform:uppercase; padding:8px 18px; border-radius:4px;" contenteditable="true">Open House &bull; This Sunday</span>
+                            <div style="font-family:var(--head-font); font-size:52px; font-weight:800; line-height:1.04; margin-top:20px; max-width:620px;" contenteditable="true">Modern Architectural Home</div>
+                            <div style="font-size:16px; color:#cbd5e1; margin-top:14px; max-width:480px;" contenteditable="true">1420 Cedar Ridge Boulevard, Austin, TX 78704<br>Touring 1:00 PM &ndash; 4:00 PM</div>
+                            <div style="margin-top:20px; display:inline-block; border:2px solid var(--accent); border-radius:10px; padding:8px 22px; font-family:var(--head-font); font-size:34px; font-weight:800; color:var(--accent);" contenteditable="true">$849,000</div>
                         </div>
-                        <div class="fl-h1" style="font-size:54px;" contenteditable="true">MODERN ARCHITECTURAL HOME</div>
-                        <p style="font-size:16px; color:#cbd5e1; margin-top:12px;" contenteditable="true">1420 Cedar Ridge Boulevard, Austin, TX 78704 &bull; Touring 1:00 PM &ndash; 4:00 PM</p>
                     </div>
-                    <div class="fl-body">
-                        <div class="fl-grid-4">
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">4</div><div class="fl-stat-lbl">Bedrooms</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">3.5</div><div class="fl-stat-lbl">Bathrooms</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">2,860</div><div class="fl-stat-lbl">Sq. Ft.</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">2024</div><div class="fl-stat-lbl">Year Built</div></div>
+                    <div style="padding:6px 54px 40px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:12px;">
+                            <div style="border:1.5px solid var(--accent); border-radius:12px; padding:16px 10px; text-align:center;"><i class="fa-solid fa-bed" style="color:var(--accent); font-size:20px;"></i><div style="font-family:var(--head-font); font-size:28px; font-weight:800; margin-top:6px;" contenteditable="true">4</div><div style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:#94a3b8;">Bedrooms</div></div>
+                            <div style="border:1.5px solid var(--accent); border-radius:12px; padding:16px 10px; text-align:center;"><i class="fa-solid fa-bath" style="color:var(--accent); font-size:20px;"></i><div style="font-family:var(--head-font); font-size:28px; font-weight:800; margin-top:6px;" contenteditable="true">3.5</div><div style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:#94a3b8;">Bathrooms</div></div>
+                            <div style="border:1.5px solid var(--accent); border-radius:12px; padding:16px 10px; text-align:center;"><i class="fa-solid fa-ruler-combined" style="color:var(--accent); font-size:20px;"></i><div style="font-family:var(--head-font); font-size:28px; font-weight:800; margin-top:6px;" contenteditable="true">2,860</div><div style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:#94a3b8;">Sq. Ft.</div></div>
+                            <div style="border:1.5px solid var(--accent); border-radius:12px; padding:16px 10px; text-align:center;"><i class="fa-solid fa-car" style="color:var(--accent); font-size:20px;"></i><div style="font-family:var(--head-font); font-size:28px; font-weight:800; margin-top:6px;" contenteditable="true">2</div><div style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:#94a3b8;">Car Garage</div></div>
                         </div>
-
-                        <div class="fl-grid-2" style="margin-top:24px;">
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Interior Highlights</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
-                                    <li contenteditable="true">Chef's kitchen with waterfall quartz island &amp; Bosch appliances</li>
-                                    <li contenteditable="true">Floor-to-ceiling sliding glass opening to shaded patio</li>
-                                    <li contenteditable="true">Primary suite with spa soaking tub &amp; walk-in closet</li>
-                                    <li contenteditable="true">Dedicated sunlit home office with fiber gigabit wiring</li>
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+                            <div style="background:rgba(255,255,255,0.06); border-radius:14px; padding:20px 22px; border-top:3px solid var(--accent);">
+                                <div style="font-family:var(--head-font); font-size:19px; font-weight:800; color:var(--accent);" contenteditable="true">Interior Highlights</div>
+                                <ul style="margin:10px 0 0 18px; font-size:13.5px; line-height:1.75; color:#e2e8f0;">
+                                    <li contenteditable="true">Chef's kitchen, waterfall quartz island</li>
+                                    <li contenteditable="true">Floor-to-ceiling sliding glass to patio</li>
+                                    <li contenteditable="true">Primary suite with spa soaking tub</li>
+                                    <li contenteditable="true">Sunlit office with gigabit fiber</li>
                                 </ul>
                             </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Neighborhood &amp; Exterior</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
-                                    <li contenteditable="true">Private landscaped backyard with cedar pergola &amp; firepit</li>
-                                    <li contenteditable="true">2-car epoxy garage with Level-2 EV charger installed</li>
-                                    <li contenteditable="true">5 minutes to top-rated Zilker schools &amp; trailhead</li>
-                                    <li contenteditable="true">Energy Star solar-ready roof &amp; smart zoned HVAC</li>
+                            <div style="background:rgba(255,255,255,0.06); border-radius:14px; padding:20px 22px; border-top:3px solid #38bdf8;">
+                                <div style="font-family:var(--head-font); font-size:19px; font-weight:800; color:#38bdf8;" contenteditable="true">Outdoor &amp; Location</div>
+                                <ul style="margin:10px 0 0 18px; font-size:13.5px; line-height:1.75; color:#e2e8f0;">
+                                    <li contenteditable="true">Landscaped yard, cedar pergola &amp; firepit</li>
+                                    <li contenteditable="true">EV-ready garage, solar-ready roof</li>
+                                    <li contenteditable="true">5 min to top-rated schools &amp; trails</li>
+                                    <li contenteditable="true">Smart zoned HVAC, Energy Star</li>
                                 </ul>
                             </div>
                         </div>
-
-                        <div class="fl-cta-bar" style="margin-top:24px;">
+                        <div style="background:#ffffff; color:#0b1f3a; border-radius:14px; padding:20px 26px; display:flex; justify-content:space-between; align-items:center; gap:20px;">
                             <div>
-                                <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; color:#93c5fd;" contenteditable="true">LISTING AGENT &bull; PRIVATE SHOWINGS</div>
-                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:3px;" contenteditable="true">Evelyn Brooks &bull; Summit Realty</div>
-                                <div style="font-size:14px; color:#cbd5e1; margin-top:2px;" contenteditable="true">+1 (512) 555-0193 &bull; evelyn@summitrealty.com &bull; Lic #TX-774102</div>
+                                <div style="font-size:11px; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; color:#64748b;" contenteditable="true">Listing Agent &bull; Private Showings</div>
+                                <div style="font-family:var(--head-font); font-size:24px; font-weight:800;" contenteditable="true">Evelyn Brooks &bull; Summit Realty</div>
+                                <div style="font-size:13.5px; color:#475569;" contenteditable="true">+1 (512) 555-0193 &bull; evelyn@summitrealty.com</div>
                             </div>
-                            <div style="background:var(--accent); color:#ffffff; padding:12px 20px; border-radius:10px; font-family:var(--head-font); font-weight:900; font-size:14px; text-align:center;" contenteditable="true">SUN 1&ndash;4 PM<br>NO RSVP NEEDED</div>
+                            <div style="background:var(--accent); color:#0b1f3a; border-radius:10px; padding:12px 20px; text-align:center; font-family:var(--head-font); font-weight:800; font-size:15px; line-height:1.3;" contenteditable="true">SUN 1&ndash;4 PM<br>NO RSVP</div>
                         </div>
                     </div>
                 </div>`
@@ -309,52 +322,45 @@
                 name: 'Local Service & Contractor Flyer',
                 cat: 'business',
                 catLabel: 'Local Business',
-                desc: 'High-converting home service promo sheet with 4 packages & offer.',
-                defaultColor: '#059669',
+                desc: 'Fresh aqua cleaning-service flyer with bubbles, colorful packages & offer burst.',
+                defaultColor: '#0891b2',
+                defaultFont: 'playful',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-accent">
-                        <span class="fl-tag fl-tag-white" contenteditable="true">NEW CUSTOMER SPECIAL &bull; SAVE 20%</span>
-                        <div class="fl-h1" style="font-size:56px;" contenteditable="true">SPARKLE PRO HOME &amp; OFFICE CLEANING</div>
-                        <p style="font-size:17px; opacity:0.94; margin-top:14px; max-width:580px;" contenteditable="true">Eco-friendly, background-checked cleaning teams serving Greater Seattle 7 days a week &mdash; backed by our 100% spotless guarantee.</p>
+                <div class="a4-sheet" style="background:linear-gradient(180deg,#ecfeff 0%,#ffffff 45%);">
+                    <div style="position:relative; background:linear-gradient(135deg, var(--accent) 0%, #22d3ee 100%); color:#ffffff; padding:50px 54px 70px; border-radius:0 0 60px 60px; overflow:hidden;">
+                        <div style="position:absolute; right:-40px; top:-50px; width:240px; height:240px; border-radius:50%; background:rgba(255,255,255,0.16);"></div>
+                        <div style="position:absolute; right:150px; top:150px; width:90px; height:90px; border-radius:50%; background:rgba(255,255,255,0.18);"></div>
+                        <div style="position:absolute; left:-30px; bottom:-40px; width:150px; height:150px; border-radius:50%; background:rgba(255,255,255,0.14);"></div>
+                        <div style="position:relative; z-index:2;">
+                            <span style="display:inline-block; background:#fde047; color:#0f172a; font-family:var(--head-font); font-weight:700; font-size:13px; letter-spacing:0.1em; padding:7px 18px; border-radius:999px;" contenteditable="true">&#10024; NEW CUSTOMER SPECIAL</span>
+                            <div style="font-family:var(--head-font); font-size:62px; font-weight:700; line-height:1.02; margin-top:18px; max-width:520px;" contenteditable="true">Sparkle Pro Home &amp; Office Cleaning</div>
+                            <p style="font-size:17px; margin-top:14px; max-width:500px; opacity:0.95;" contenteditable="true">Eco-friendly, background-checked teams serving Greater Seattle 7 days a week &mdash; with our 100% spotless guarantee.</p>
+                        </div>
+                        <div style="position:absolute; right:48px; bottom:34px; width:150px; height:150px; border-radius:50%; background:#fde047; color:#0f172a; display:flex; flex-direction:column; align-items:center; justify-content:center; transform:rotate(10deg); box-shadow:0 0 0 7px rgba(255,255,255,0.4); text-align:center; z-index:3;">
+                            <div style="font-family:var(--head-font); font-size:46px; font-weight:700; line-height:1;" contenteditable="true">20%</div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700;" contenteditable="true">OFF</div>
+                            <div style="font-size:10px; font-weight:800; letter-spacing:0.08em;" contenteditable="true">FIRST CLEAN</div>
+                        </div>
                     </div>
-                    <div class="fl-body">
-                        <div class="fl-grid-2">
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Standard Home Refresh</h3>
-                                <p contenteditable="true">Kitchen, bathrooms, dusting, vacuuming &amp; mopping for 1&ndash;3 bedroom homes.</p>
-                                <span class="fl-price-pill" contenteditable="true">From $119 / visit</span>
-                            </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Deep Seasonal Reset</h3>
-                                <p contenteditable="true">Baseboards, inside oven &amp; fridge, blinds, vents, and detailed grout scrub.</p>
-                                <span class="fl-price-pill" contenteditable="true">From $219 / visit</span>
-                            </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Move-In / Move-Out Clean</h3>
-                                <p contenteditable="true">Landlord-approved full empty-home turnaround for stress-free deposit return.</p>
-                                <span class="fl-price-pill" contenteditable="true">From $269 / flat</span>
-                            </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Weekly Office Care</h3>
-                                <p contenteditable="true">After-hours desks, breakrooms, glass doors &amp; restroom sanitization.</p>
-                                <span class="fl-price-pill" contenteditable="true">Custom Monthly Plan</span>
-                            </div>
+                    <div style="padding:34px 54px 40px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                            <div style="background:#ffffff; border-radius:18px; padding:20px 22px; border:2px solid #a5f3fc; box-shadow:0 8px 20px rgba(8,145,178,0.1);"><div style="width:42px; height:42px; border-radius:12px; background:#06b6d4; color:#fff; display:flex; align-items:center; justify-content:center; font-size:19px;"><i class="fa-solid fa-broom"></i></div><div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-top:10px;" contenteditable="true">Home Refresh</div><p style="font-size:13px; color:#475569; margin-top:4px;" contenteditable="true">Kitchen, baths, dusting, vacuum &amp; mop for 1&ndash;3 bedrooms.</p><div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#0891b2; margin-top:8px;" contenteditable="true">From $119</div></div>
+                            <div style="background:#ffffff; border-radius:18px; padding:20px 22px; border:2px solid #bfdbfe; box-shadow:0 8px 20px rgba(37,99,235,0.1);"><div style="width:42px; height:42px; border-radius:12px; background:#3b82f6; color:#fff; display:flex; align-items:center; justify-content:center; font-size:19px;"><i class="fa-solid fa-spray-can-sparkles"></i></div><div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-top:10px;" contenteditable="true">Deep Seasonal Reset</div><p style="font-size:13px; color:#475569; margin-top:4px;" contenteditable="true">Baseboards, oven, fridge, blinds, vents &amp; grout scrub.</p><div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#2563eb; margin-top:8px;" contenteditable="true">From $219</div></div>
+                            <div style="background:#ffffff; border-radius:18px; padding:20px 22px; border:2px solid #fbcfe8; box-shadow:0 8px 20px rgba(219,39,119,0.1);"><div style="width:42px; height:42px; border-radius:12px; background:#ec4899; color:#fff; display:flex; align-items:center; justify-content:center; font-size:19px;"><i class="fa-solid fa-box-open"></i></div><div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-top:10px;" contenteditable="true">Move-In / Move-Out</div><p style="font-size:13px; color:#475569; margin-top:4px;" contenteditable="true">Landlord-approved full empty-home turnaround.</p><div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#db2777; margin-top:8px;" contenteditable="true">From $269</div></div>
+                            <div style="background:#ffffff; border-radius:18px; padding:20px 22px; border:2px solid #fed7aa; box-shadow:0 8px 20px rgba(234,88,12,0.1);"><div style="width:42px; height:42px; border-radius:12px; background:#f97316; color:#fff; display:flex; align-items:center; justify-content:center; font-size:19px;"><i class="fa-solid fa-building"></i></div><div style="font-family:var(--head-font); font-size:20px; font-weight:700; margin-top:10px;" contenteditable="true">Weekly Office Care</div><p style="font-size:13px; color:#475569; margin-top:4px;" contenteditable="true">After-hours desks, breakrooms &amp; restroom sanitizing.</p><div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#ea580c; margin-top:8px;" contenteditable="true">Custom Plan</div></div>
                         </div>
-
-                        <div class="fl-grid-3" style="margin-top:20px;">
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">4.9&#9733;</div><div class="fl-stat-lbl">620+ Google Reviews</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">100%</div><div class="fl-stat-lbl">Bonded &amp; Insured</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Non-Toxic</div><div class="fl-stat-lbl">Pet &amp; Kid Safe</div></div>
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;">
+                            <div style="background:#fef9c3; border-radius:14px; padding:14px; text-align:center;"><i class="fa-solid fa-star" style="color:#eab308; font-size:20px;"></i><div style="font-family:var(--head-font); font-size:22px; font-weight:700; margin-top:4px;" contenteditable="true">4.9 Rating</div><div style="font-size:11px; color:#64748b; font-weight:700;">620+ REVIEWS</div></div>
+                            <div style="background:#dcfce7; border-radius:14px; padding:14px; text-align:center;"><i class="fa-solid fa-shield-halved" style="color:#16a34a; font-size:20px;"></i><div style="font-family:var(--head-font); font-size:22px; font-weight:700; margin-top:4px;" contenteditable="true">Insured</div><div style="font-size:11px; color:#64748b; font-weight:700;">BONDED &amp; VETTED</div></div>
+                            <div style="background:#fae8ff; border-radius:14px; padding:14px; text-align:center;"><i class="fa-solid fa-leaf" style="color:#c026d3; font-size:20px;"></i><div style="font-family:var(--head-font); font-size:22px; font-weight:700; margin-top:4px;" contenteditable="true">Non-Toxic</div><div style="font-size:11px; color:#64748b; font-weight:700;">PET &amp; KID SAFE</div></div>
                         </div>
-
-                        <div class="fl-cta-bar" style="margin-top:20px;">
+                        <div style="background:linear-gradient(135deg,#0f172a,#164e63); color:#ffffff; border-radius:20px; padding:22px 28px; display:flex; justify-content:space-between; align-items:center;">
                             <div>
-                                <div style="font-size:12px; font-weight:800; color:#6ee7b7; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">CALL OR TEXT FOR A 60-SECOND QUOTE</div>
-                                <div style="font-family:var(--head-font); font-size:32px; font-weight:900; margin-top:2px;" contenteditable="true">(206) 555-0182</div>
-                                <div style="font-size:14px; color:#cbd5e1;" contenteditable="true">Book online: sparkleproseattle.com &bull; Mention code CLEAN20</div>
+                                <div style="font-size:12px; font-weight:800; letter-spacing:0.12em; color:#67e8f9;" contenteditable="true">CALL OR TEXT FOR A 60-SECOND QUOTE</div>
+                                <div style="font-family:var(--head-font); font-size:38px; font-weight:700;" contenteditable="true">(206) 555-0182</div>
+                                <div style="font-size:13px; color:#cbd5e1;" contenteditable="true">sparkleproseattle.com &bull; Code: CLEAN20</div>
                             </div>
-                            <div style="background:var(--accent); padding:14px 20px; border-radius:12px; font-family:var(--head-font); font-weight:900; font-size:20px; text-align:center;" contenteditable="true">20% OFF<br><span style="font-size:11px; font-weight:700;">FIRST BOOKING</span></div>
+                            <i class="fa-solid fa-phone-volume" style="font-size:54px; color:#22d3ee;"></i>
                         </div>
                     </div>
                 </div>`
@@ -364,52 +370,32 @@
                 name: 'Now Hiring Storefront Poster',
                 cat: 'business',
                 catLabel: 'Hiring Poster',
-                desc: 'High-visibility window & office recruitment poster with pay & perks.',
-                defaultColor: '#ee4d2d',
+                desc: 'Neo-brutalist sunny yellow hiring poster with bold black outlines & color cards.',
+                defaultColor: '#ef4444',
+                defaultFont: 'impact',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-dark" style="text-align:center;">
-                        <span class="fl-tag" contenteditable="true">IMMEDIATE OPENINGS &bull; FULL &amp; PART TIME</span>
-                        <div class="fl-h1" style="font-size:78px;" contenteditable="true">WE ARE HIRING!</div>
-                        <p style="font-size:18px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Join the friendly, fast-growing team at Verdant Coffee Roastery &amp; Bakery</p>
+                <div class="a4-sheet" style="background:#fde047; background-image:repeating-linear-gradient(45deg, rgba(0,0,0,0.05) 0 2px, transparent 2px 16px);">
+                    <div style="padding:46px 50px 0; position:relative;">
+                        <div style="position:absolute; right:40px; top:34px; background:var(--accent); color:#ffffff; font-family:var(--head-font); font-size:20px; letter-spacing:0.06em; padding:10px 20px; border:4px solid #111827; transform:rotate(7deg); box-shadow:6px 6px 0 #111827;" contenteditable="true">PAID TRAINING!</div>
+                        <div style="display:inline-block; background:#111827; color:#fde047; font-family:var(--head-font); font-size:18px; letter-spacing:0.14em; padding:8px 18px;" contenteditable="true">FULL &amp; PART TIME &bull; APPLY TODAY</div>
+                        <div style="font-family:var(--head-font); font-size:150px; line-height:0.88; color:#111827; text-transform:uppercase; margin-top:14px; text-shadow:6px 6px 0 #ffffff;" contenteditable="true">WE'RE<br>HIRING</div>
+                        <p style="font-size:19px; font-weight:700; color:#111827; margin-top:14px; max-width:560px;" contenteditable="true">Join the friendly, fast-growing team at Verdant Coffee Roastery &amp; Bakery.</p>
                     </div>
-                    <div class="fl-body">
-                        <div>
-                            <div style="font-family:var(--head-font); font-size:14px; font-weight:900; text-transform:uppercase; letter-spacing:0.14em; color:var(--accent); margin-bottom:12px;">OPEN POSITIONS</div>
-                            <div class="fl-grid-2">
-                                <div class="fl-card">
-                                    <h3 contenteditable="true">Specialty Barista</h3>
-                                    <p contenteditable="true">Craft espresso &amp; pour-over drinks, greet regulars, keep bar spotless.</p>
-                                    <span class="fl-price-pill" contenteditable="true">$18 &ndash; $21 / hr + Tips</span>
-                                </div>
-                                <div class="fl-card">
-                                    <h3 contenteditable="true">Morning Shift Lead</h3>
-                                    <p contenteditable="true">Open store, coach baristas, manage daily pastry &amp; bean inventory.</p>
-                                    <span class="fl-price-pill" contenteditable="true">$23 &ndash; $26 / hr + Tips</span>
-                                </div>
-                                <div class="fl-card">
-                                    <h3 contenteditable="true">Pastry &amp; Prep Baker</h3>
-                                    <p contenteditable="true">Early morning lamination, seasonal scones, and cafe sandwiches.</p>
-                                    <span class="fl-price-pill" contenteditable="true">$20 &ndash; $24 / hr</span>
-                                </div>
-                                <div class="fl-card">
-                                    <h3 contenteditable="true">Weekend Cafe Host</h3>
-                                    <p contenteditable="true">Great fit for students! Flexible Sat &amp; Sun 8 AM &ndash; 3 PM shifts.</p>
-                                    <span class="fl-price-pill" contenteditable="true">$17 / hr + Tips</span>
-                                </div>
-                            </div>
+                    <div style="padding:26px 50px 40px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+                            <div style="background:#ffffff; border:4px solid #111827; box-shadow:7px 7px 0 #111827; border-radius:6px;"><div style="background:#fb7185; border-bottom:4px solid #111827; padding:10px 16px; font-family:var(--head-font); font-size:22px; letter-spacing:0.04em;" contenteditable="true">BARISTA</div><div style="padding:12px 16px;"><p style="font-size:13px; font-weight:600; color:#334155;" contenteditable="true">Craft espresso drinks, greet regulars, keep the bar spotless.</p><div style="font-family:var(--head-font); font-size:22px; margin-top:6px;" contenteditable="true">$18&ndash;21/HR + TIPS</div></div></div>
+                            <div style="background:#ffffff; border:4px solid #111827; box-shadow:7px 7px 0 #111827; border-radius:6px;"><div style="background:#38bdf8; border-bottom:4px solid #111827; padding:10px 16px; font-family:var(--head-font); font-size:22px; letter-spacing:0.04em;" contenteditable="true">SHIFT LEAD</div><div style="padding:12px 16px;"><p style="font-size:13px; font-weight:600; color:#334155;" contenteditable="true">Open the store, coach baristas, manage daily inventory.</p><div style="font-family:var(--head-font); font-size:22px; margin-top:6px;" contenteditable="true">$23&ndash;26/HR + TIPS</div></div></div>
+                            <div style="background:#ffffff; border:4px solid #111827; box-shadow:7px 7px 0 #111827; border-radius:6px;"><div style="background:#4ade80; border-bottom:4px solid #111827; padding:10px 16px; font-family:var(--head-font); font-size:22px; letter-spacing:0.04em;" contenteditable="true">PASTRY BAKER</div><div style="padding:12px 16px;"><p style="font-size:13px; font-weight:600; color:#334155;" contenteditable="true">Early morning lamination, scones &amp; cafe sandwiches.</p><div style="font-family:var(--head-font); font-size:22px; margin-top:6px;" contenteditable="true">$20&ndash;24/HR</div></div></div>
+                            <div style="background:#ffffff; border:4px solid #111827; box-shadow:7px 7px 0 #111827; border-radius:6px;"><div style="background:#c084fc; border-bottom:4px solid #111827; padding:10px 16px; font-family:var(--head-font); font-size:22px; letter-spacing:0.04em;" contenteditable="true">WEEKEND HOST</div><div style="padding:12px 16px;"><p style="font-size:13px; font-weight:600; color:#334155;" contenteditable="true">Perfect for students! Flexible Sat &amp; Sun shifts.</p><div style="font-family:var(--head-font); font-size:22px; margin-top:6px;" contenteditable="true">$17/HR + TIPS</div></div></div>
                         </div>
-
-                        <div class="fl-card" style="margin-top:20px; border-left:5px solid var(--accent);">
-                            <h3 contenteditable="true">Why You'll Love Working Here</h3>
-                            <p style="font-size:14px; margin-top:6px;" contenteditable="true">&check; Paid barista training &nbsp;&bull;&nbsp; &check; Free drinks &amp; bakery shift meals &nbsp;&bull;&nbsp; &check; Flexible scheduling &nbsp;&bull;&nbsp; &check; Health stipend for 25+ hrs/week</p>
+                        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                            <span style="background:#111827; color:#ffffff; border-radius:999px; padding:9px 18px; font-weight:800; font-size:13px;" contenteditable="true">&#10003; Free Drinks &amp; Meals</span>
+                            <span style="background:#111827; color:#ffffff; border-radius:999px; padding:9px 18px; font-weight:800; font-size:13px;" contenteditable="true">&#10003; Flexible Scheduling</span>
+                            <span style="background:#111827; color:#ffffff; border-radius:999px; padding:9px 18px; font-weight:800; font-size:13px;" contenteditable="true">&#10003; Health Stipend 25+ hrs</span>
                         </div>
-
-                        <div class="fl-cta-bar accent" style="margin-top:20px;">
-                            <div>
-                                <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; opacity:0.9;" contenteditable="true">HOW TO APPLY IN 2 MINUTES</div>
-                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:4px;" contenteditable="true">Email jobs@verdantroasters.com or ask at the counter!</div>
-                            </div>
+                        <div style="background:#111827; color:#fde047; border-radius:6px; padding:20px 26px; display:flex; justify-content:space-between; align-items:center;">
+                            <div style="font-family:var(--head-font); font-size:28px; letter-spacing:0.03em;" contenteditable="true">EMAIL: JOBS@VERDANTROASTERS.COM</div>
+                            <div style="font-size:13px; font-weight:800; color:#ffffff;" contenteditable="true">OR ASK AT THE COUNTER</div>
                         </div>
                     </div>
                 </div>`
@@ -419,52 +405,37 @@
                 name: 'Live Music & Night Event Poster',
                 cat: 'event',
                 catLabel: 'Event Poster',
-                desc: 'Bold midnight concert & vinyl DJ lineup poster with ticket tiers.',
-                defaultColor: '#7c3aed',
+                desc: 'Neon purple-to-pink concert poster with glowing orbs & giant outlined title.',
+                defaultColor: '#f472b6',
+                defaultFont: 'display',
                 html: `
-                <div class="a4-sheet" style="background:#0f172a; color:#ffffff;">
-                    <div style="height:14px; background:var(--accent);"></div>
-                    <div class="fl-body" style="padding:52px 54px;">
+                <div class="a4-sheet" style="background:linear-gradient(160deg,#1e1b4b 0%,#581c87 45%,#be185d 100%); color:#ffffff;">
+                    <div style="position:absolute; left:-120px; top:120px; width:400px; height:400px; border-radius:50%; background:radial-gradient(circle,#22d3ee 0%,rgba(34,211,238,0) 65%); opacity:0.5;"></div>
+                    <div style="position:absolute; right:-140px; top:360px; width:460px; height:460px; border-radius:50%; background:radial-gradient(circle,var(--accent) 0%,rgba(244,114,182,0) 65%); opacity:0.55;"></div>
+                    <div style="position:absolute; left:80px; bottom:-120px; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,#facc15 0%,rgba(250,204,21,0) 65%); opacity:0.32;"></div>
+                    <div style="position:relative; z-index:2; padding:50px 54px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
                         <div style="display:flex; justify-content:space-between; align-items:center;">
-                            <span class="fl-tag" contenteditable="true">LIVE ON STAGE &bull; ONE NIGHT ONLY</span>
-                            <span style="font-family:'JetBrains Mono', monospace; font-size:15px; color:#cbd5e1; font-weight:700;" contenteditable="true">21+ EVENT</span>
+                            <span style="background:#22d3ee; color:#0f172a; font-family:'Inter',sans-serif; font-weight:800; font-size:12px; letter-spacing:0.2em; padding:8px 16px; border-radius:999px;" contenteditable="true">LIVE ON STAGE &bull; ONE NIGHT</span>
+                            <span style="border:2px solid #ffffff; border-radius:8px; padding:5px 12px; font-weight:800; font-size:13px;" contenteditable="true">21+</span>
                         </div>
-
-                        <div style="margin-top:34px;">
-                            <div style="font-size:16px; font-weight:800; letter-spacing:0.24em; text-transform:uppercase; color:#c4b5fd;" contenteditable="true">SOUNDWAVE PRESENTS</div>
-                            <div class="fl-h1" style="font-size:84px; color:#ffffff; margin-top:10px;" contenteditable="true">MIDNIGHT<br>GROOVE</div>
-                            <div style="font-family:var(--head-font); font-size:26px; font-weight:700; color:var(--accent); margin-top:12px;" contenteditable="true">LIVE FUNK, SOUL &amp; VINYL SESSIONS</div>
+                        <div>
+                            <div style="font-size:16px; font-weight:800; letter-spacing:0.3em; color:#fde68a;" contenteditable="true">SOUNDWAVE PRESENTS</div>
+                            <div style="font-family:var(--head-font); font-size:196px; line-height:0.82; text-transform:uppercase; color:transparent; -webkit-text-stroke:3px #ffffff; margin-top:6px;" contenteditable="true">MID<br>NIGHT</div>
+                            <div style="font-family:var(--head-font); font-size:120px; line-height:0.9; text-transform:uppercase; background:linear-gradient(90deg,#22d3ee,var(--accent),#facc15); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;" contenteditable="true">GROOVE</div>
+                            <div style="font-size:20px; font-weight:700; margin-top:14px; letter-spacing:0.06em;" contenteditable="true">LIVE FUNK &bull; SOUL &bull; VINYL SESSIONS</div>
                         </div>
-
-                        <div style="margin-top:34px; border-top:1px solid rgba(255,255,255,0.16); border-bottom:1px solid rgba(255,255,255,0.16); padding:26px 0;">
-                            <div style="font-size:11px; font-weight:800; letter-spacing:0.2em; color:#94a3b8; text-transform:uppercase;">FEATURING LIVE SETS BY</div>
-                            <div style="font-family:var(--head-font); font-size:32px; font-weight:900; margin-top:10px; line-height:1.25;" contenteditable="true">
-                                THE VELVET ECHOES &bull; DJ NOVA<br>
-                                <span style="font-size:22px; color:#cbd5e1; font-weight:700;">MARCUS REED QUARTET &bull; LUNA SYNTH</span>
-                            </div>
+                        <div style="background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.3); border-radius:18px; padding:22px 26px; backdrop-filter:blur(8px);">
+                            <div style="font-size:11px; font-weight:800; letter-spacing:0.22em; color:#fde68a;">FEATURING</div>
+                            <div style="font-family:var(--head-font); font-size:40px; line-height:1.1; margin-top:6px;" contenteditable="true">THE VELVET ECHOES &bull; DJ NOVA &bull; LUNA SYNTH</div>
                         </div>
-
-                        <div class="fl-grid-3" style="margin-top:30px;">
-                            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:12px; padding:18px;">
-                                <div style="font-size:10px; font-weight:800; color:#94a3b8; letter-spacing:0.12em;">DATE</div>
-                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">SAT, FEB 20</div>
-                            </div>
-                            <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:12px; padding:18px;">
-                                <div style="font-size:10px; font-weight:800; color:#94a3b8; letter-spacing:0.12em;">DOORS OPEN</div>
-                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">8:00 PM</div>
-                            </div>
-                            <div style="background:var(--accent); border-radius:12px; padding:18px;">
-                                <div style="font-size:10px; font-weight:800; opacity:0.9; letter-spacing:0.12em;">TICKETS</div>
-                                <div style="font-family:var(--head-font); font-size:20px; font-weight:900; margin-top:4px;" contenteditable="true">$20 ADV / $25 DOOR</div>
-                            </div>
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;">
+                            <div style="background:#ffffff; color:#1e1b4b; border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:#7c3aed;">DATE</div><div style="font-family:var(--head-font); font-size:32px;" contenteditable="true">SAT FEB 20</div></div>
+                            <div style="background:#ffffff; color:#1e1b4b; border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:#7c3aed;">DOORS</div><div style="font-family:var(--head-font); font-size:32px;" contenteditable="true">8:00 PM</div></div>
+                            <div style="background:var(--accent); color:#1e1b4b; border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em;">TICKETS</div><div style="font-family:var(--head-font); font-size:32px;" contenteditable="true">$20 / $25</div></div>
                         </div>
-
-                        <div style="margin-top:32px; display:flex; justify-content:space-between; align-items:flex-end;">
-                            <div>
-                                <div style="font-family:var(--head-font); font-size:22px; font-weight:900;" contenteditable="true">THE BLUE NOTE WAREHOUSE</div>
-                                <div style="font-size:14px; color:#94a3b8;" contenteditable="true">812 Industrial Way, Brooklyn, NY 11211</div>
-                            </div>
-                            <div style="font-size:15px; font-weight:800; color:#c4b5fd;" contenteditable="true">soundwavelive.com</div>
+                        <div style="display:flex; justify-content:space-between; align-items:flex-end; font-size:14px;">
+                            <div><div style="font-family:var(--head-font); font-size:28px;" contenteditable="true">THE BLUE NOTE WAREHOUSE</div><div style="color:#e9d5ff;" contenteditable="true">812 Industrial Way, Brooklyn, NY</div></div>
+                            <div style="font-weight:800; color:#22d3ee;" contenteditable="true">soundwavelive.com</div>
                         </div>
                     </div>
                 </div>`
@@ -474,49 +445,33 @@
                 name: 'Fitness Bootcamp Challenge',
                 cat: 'event',
                 catLabel: 'Fitness Flyer',
-                desc: 'High-energy 6-week gym transformation poster with pricing & perks.',
-                defaultColor: '#dc2626',
+                desc: 'Electric black & neon-lime gym poster with diagonal slashes & impact type.',
+                defaultColor: '#a3e635',
+                defaultFont: 'impact',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-dark">
-                        <span class="fl-tag" contenteditable="true">STARTS MONDAY, JANUARY 11</span>
-                        <div class="fl-h1" style="font-size:66px;" contenteditable="true">6-WEEK STRENGTH<br>BOOTCAMP</div>
-                        <p style="font-size:17px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Small-group strength conditioning, nutrition coaching &amp; accountability &mdash; all fitness levels welcome.</p>
-                    </div>
-                    <div class="fl-body">
-                        <div class="fl-grid-3">
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">18</div><div class="fl-stat-lbl">Coached Sessions</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">45 Min</div><div class="fl-stat-lbl">High-Impact Class</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Max 12</div><div class="fl-stat-lbl">Per Group</div></div>
+                <div class="a4-sheet" style="background:#0a0a0a; color:#ffffff;">
+                    <div style="position:absolute; right:-80px; top:-60px; width:340px; height:900px; background:var(--accent); transform:rotate(18deg); opacity:0.95;"></div>
+                    <div style="position:absolute; right:150px; top:-100px; width:70px; height:900px; background:#f97316; transform:rotate(18deg);"></div>
+                    <div style="position:relative; z-index:2; padding:50px 54px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <span style="background:#f97316; color:#0a0a0a; font-family:var(--head-font); font-size:20px; letter-spacing:0.08em; padding:8px 18px;" contenteditable="true">STARTS MON, JAN 11</span>
+                            <div style="font-family:var(--head-font); font-size:160px; line-height:0.86; text-transform:uppercase; margin-top:16px; max-width:560px;" contenteditable="true">6-WEEK</div>
+                            <div style="font-family:var(--head-font); font-size:122px; line-height:0.9; text-transform:uppercase; color:var(--accent); max-width:560px;" contenteditable="true">STRENGTH</div>
+                            <div style="font-family:var(--head-font); font-size:122px; line-height:0.9; text-transform:uppercase; color:#ffffff; -webkit-text-stroke:0; max-width:560px;" contenteditable="true">BOOTCAMP</div>
+                            <p style="font-size:17px; color:#d4d4d8; margin-top:16px; max-width:420px; font-weight:500;" contenteditable="true">Small-group strength, nutrition coaching &amp; accountability &mdash; all fitness levels welcome.</p>
                         </div>
-
-                        <div class="fl-grid-2" style="margin-top:22px;">
-                            <div class="fl-card">
-                                <h3 contenteditable="true">What's Included</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
-                                    <li contenteditable="true">3&times; weekly coach-led kettlebell &amp; HIIT sessions</li>
-                                    <li contenteditable="true">High-protein meal blueprint &amp; grocery guide</li>
-                                    <li contenteditable="true">Before &amp; after body composition scan</li>
-                                    <li contenteditable="true">Private accountability group with Coach Jordan</li>
-                                </ul>
-                            </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Class Time Slots</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.5px;">
-                                    <li contenteditable="true"><strong>Early Bird:</strong> Mon / Wed / Fri at 6:00 AM</li>
-                                    <li contenteditable="true"><strong>Mid-Morning:</strong> Mon / Wed / Fri at 9:30 AM</li>
-                                    <li contenteditable="true"><strong>After Work:</strong> Tue / Thu 6:00 PM + Sat 9:00 AM</li>
-                                </ul>
-                            </div>
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px; max-width:520px;">
+                            <div style="border:2px solid var(--accent); background:rgba(10,10,10,0.8); padding:14px; text-align:center;"><div style="font-family:var(--head-font); font-size:46px; color:var(--accent); line-height:1;" contenteditable="true">18</div><div style="font-size:10.5px; font-weight:800; letter-spacing:0.12em; color:#a1a1aa;">COACHED SESSIONS</div></div>
+                            <div style="border:2px solid #f97316; background:rgba(10,10,10,0.8); padding:14px; text-align:center;"><div style="font-family:var(--head-font); font-size:46px; color:#f97316; line-height:1;" contenteditable="true">45'</div><div style="font-size:10.5px; font-weight:800; letter-spacing:0.12em; color:#a1a1aa;">HIGH-IMPACT CLASS</div></div>
+                            <div style="border:2px solid #ffffff; background:rgba(10,10,10,0.8); padding:14px; text-align:center;"><div style="font-family:var(--head-font); font-size:46px; line-height:1;" contenteditable="true">12</div><div style="font-size:10.5px; font-weight:800; letter-spacing:0.12em; color:#a1a1aa;">MAX PER GROUP</div></div>
                         </div>
-
-                        <div class="fl-cta-bar accent" style="margin-top:24px;">
-                            <div>
-                                <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.14em; opacity:0.92;" contenteditable="true">EARLY BIRD RATE ENDS JAN 5</div>
-                                <div style="font-family:var(--head-font); font-size:36px; font-weight:900;" contenteditable="true">$149 Full 6 Weeks</div>
-                                <div style="font-size:14px; opacity:0.95;" contenteditable="true">IronPulse Athletic Club &bull; 320 Oak Street, Denver &bull; (303) 555-0149</div>
-                            </div>
-                            <div style="background:#0f172a; padding:14px 20px; border-radius:10px; font-family:var(--head-font); font-weight:900; font-size:15px; text-align:center;" contenteditable="true">ONLY 6 SPOTS<br>LEFT!</div>
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:560px;">
+                            <div style="background:rgba(10,10,10,0.88); border-left:5px solid var(--accent); padding:16px 18px;"><div style="font-family:var(--head-font); font-size:22px; color:var(--accent);" contenteditable="true">WHAT'S INCLUDED</div><ul style="margin:8px 0 0 16px; font-size:12.5px; line-height:1.7; color:#e4e4e7;"><li contenteditable="true">3&times; weekly kettlebell &amp; HIIT</li><li contenteditable="true">Meal blueprint &amp; grocery guide</li><li contenteditable="true">Before/after body scan</li></ul></div>
+                            <div style="background:rgba(10,10,10,0.88); border-left:5px solid #f97316; padding:16px 18px;"><div style="font-family:var(--head-font); font-size:22px; color:#f97316;" contenteditable="true">CLASS TIMES</div><ul style="margin:8px 0 0 16px; font-size:12.5px; line-height:1.7; color:#e4e4e7;"><li contenteditable="true">M/W/F 6:00 AM</li><li contenteditable="true">M/W/F 9:30 AM</li><li contenteditable="true">T/Th 6 PM + Sat 9 AM</li></ul></div>
+                        </div>
+                        <div style="background:#f97316; color:#0a0a0a; padding:20px 28px; display:flex; justify-content:space-between; align-items:center; transform:skewX(-6deg);">
+                            <div style="transform:skewX(6deg);"><div style="font-size:12px; font-weight:800; letter-spacing:0.14em;" contenteditable="true">EARLY BIRD ENDS JAN 5</div><div style="font-family:var(--head-font); font-size:52px; line-height:1;" contenteditable="true">$149 / 6 WEEKS</div></div>
+                            <div style="transform:skewX(6deg); text-align:right; font-size:13px; font-weight:800;" contenteditable="true">IRONPULSE ATHLETIC CLUB<br>320 Oak St, Denver &bull; (303) 555-0149</div>
                         </div>
                     </div>
                 </div>`
@@ -526,38 +481,43 @@
                 name: 'Community Fundraiser & 5K',
                 cat: 'event',
                 catLabel: 'Community',
-                desc: 'Warm neighborhood charity run & benefit flyer with schedule & goal.',
-                defaultColor: '#059669',
+                desc: 'Sunny coral-to-pink charity run flyer with progress bar & friendly round cards.',
+                defaultColor: '#f97316',
+                defaultFont: 'playful',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-accent">
-                        <span class="fl-tag fl-tag-white" contenteditable="true">ANNUAL COMMUNITY BENEFIT</span>
-                        <div class="fl-h1" style="font-size:58px;" contenteditable="true">SPRING HARBOR<br>CHARITY 5K RUN</div>
-                        <p style="font-size:17px; opacity:0.94; margin-top:12px;" contenteditable="true">100% of registration proceeds fund hot school lunches and weekend backpacks for local youth.</p>
+                <div class="a4-sheet" style="background:linear-gradient(180deg,#fff7ed 0%,#ffe4e6 100%);">
+                    <div style="position:relative; background:linear-gradient(135deg,var(--accent) 0%,#ec4899 100%); color:#ffffff; padding:48px 54px 80px; overflow:hidden; border-radius:0 0 80px 0;">
+                        <div style="position:absolute; right:-50px; top:-50px; width:300px; height:300px; border-radius:50%; background:rgba(255,255,255,0.15);"></div>
+                        <div style="position:absolute; right:60px; top:60px; width:150px; height:150px; border-radius:50%; background:rgba(255,255,255,0.18);"></div>
+                        <i class="fa-solid fa-person-running" style="position:absolute; right:70px; top:70px; font-size:110px; color:#ffffff;"></i>
+                        <div style="position:relative; z-index:2;">
+                            <span style="background:#ffffff; color:#be185d; font-family:var(--head-font); font-weight:700; font-size:13px; letter-spacing:0.1em; padding:7px 16px; border-radius:999px;" contenteditable="true">&#10084; ANNUAL COMMUNITY BENEFIT</span>
+                            <div style="font-family:var(--head-font); font-size:64px; font-weight:700; line-height:1.02; margin-top:18px; max-width:480px;" contenteditable="true">Spring Harbor Charity 5K Run</div>
+                            <p style="font-size:17px; margin-top:12px; max-width:480px;" contenteditable="true">100% of proceeds fund hot school lunches and weekend backpacks for local kids.</p>
+                        </div>
                     </div>
-                    <div class="fl-body">
-                        <div class="fl-grid-3">
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">$25,000</div><div class="fl-stat-lbl">Fundraising Goal</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">Sat, Apr 17</div><div class="fl-stat-lbl">Race Morning</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">$25</div><div class="fl-stat-lbl">Entry + T-Shirt</div></div>
+                    <div style="padding:0 54px 40px; margin-top:-38px; flex:1; display:flex; flex-direction:column; justify-content:space-between; position:relative; z-index:3;">
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px;">
+                            <div style="background:#ffffff; border-radius:22px; padding:18px; text-align:center; box-shadow:0 10px 24px rgba(236,72,153,0.18);"><i class="fa-solid fa-calendar-day" style="color:#ec4899; font-size:22px;"></i><div style="font-family:var(--head-font); font-size:24px; font-weight:700; margin-top:4px;" contenteditable="true">Sat, Apr 17</div><div style="font-size:11px; font-weight:800; color:#64748b; letter-spacing:0.1em;">RACE MORNING</div></div>
+                            <div style="background:#ffffff; border-radius:22px; padding:18px; text-align:center; box-shadow:0 10px 24px rgba(249,115,22,0.18);"><i class="fa-solid fa-ticket" style="color:#f97316; font-size:22px;"></i><div style="font-family:var(--head-font); font-size:24px; font-weight:700; margin-top:4px;" contenteditable="true">$25 Entry</div><div style="font-size:11px; font-weight:800; color:#64748b; letter-spacing:0.1em;">INCLUDES T-SHIRT</div></div>
+                            <div style="background:#ffffff; border-radius:22px; padding:18px; text-align:center; box-shadow:0 10px 24px rgba(14,165,233,0.18);"><i class="fa-solid fa-location-dot" style="color:#0ea5e9; font-size:22px;"></i><div style="font-family:var(--head-font); font-size:24px; font-weight:700; margin-top:4px;" contenteditable="true">Waterfront Park</div><div style="font-size:11px; font-weight:800; color:#64748b; letter-spacing:0.1em;">CHECK-IN 7:30 AM</div></div>
                         </div>
-
-                        <div class="fl-card" style="margin-top:22px;">
-                            <h3 contenteditable="true">Event Morning Schedule &bull; Waterfront Park</h3>
-                            <ul class="fl-ul" style="margin-top:10px; font-size:14px;">
-                                <li contenteditable="true"><strong>7:30 AM:</strong> Runner check-in, bib pickup &amp; complimentary coffee</li>
-                                <li contenteditable="true"><strong>8:30 AM:</strong> 5K Run &amp; Family Stroller Walk official start</li>
-                                <li contenteditable="true"><strong>9:45 AM:</strong> Kids 1K Fun Dash + local live acoustic band</li>
-                                <li contenteditable="true"><strong>10:30 AM:</strong> Finisher medals, raffle prizes &amp; community pancake breakfast</li>
-                            </ul>
+                        <div style="background:#ffffff; border-radius:24px; padding:22px 26px;">
+                            <div style="display:flex; justify-content:space-between; font-family:var(--head-font); font-weight:700; font-size:18px;"><span contenteditable="true">Fundraising Goal: $25,000</span><span style="color:#16a34a;" contenteditable="true">$16,400 raised</span></div>
+                            <div style="height:16px; background:#fde2e4; border-radius:99px; margin-top:10px; overflow:hidden;"><div style="width:66%; height:100%; background:linear-gradient(90deg,#f97316,#ec4899); border-radius:99px;"></div></div>
                         </div>
-
-                        <div class="fl-cta-bar" style="margin-top:22px;">
-                            <div>
-                                <div style="font-size:12px; font-weight:800; color:#6ee7b7; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">REGISTER, DONATE OR VOLUNTEER</div>
-                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900; margin-top:3px;" contenteditable="true">harborhope5k.org &bull; (503) 555-0174</div>
-                                <div style="font-size:13.5px; color:#cbd5e1;" contenteditable="true">Hosted by Harbor Hope Foundation (501c3 Tax-Deductible)</div>
+                        <div style="background:#ffffff; border-radius:24px; padding:22px 26px;">
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#be185d;" contenteditable="true">Race Morning Schedule</div>
+                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px 20px; margin-top:10px; font-size:13.5px; color:#334155;">
+                                <div contenteditable="true"><strong style="color:#f97316;">7:30</strong> &nbsp;Check-in &amp; free coffee</div>
+                                <div contenteditable="true"><strong style="color:#ec4899;">8:30</strong> &nbsp;5K Run &amp; Stroller Walk</div>
+                                <div contenteditable="true"><strong style="color:#0ea5e9;">9:45</strong> &nbsp;Kids 1K Fun Dash + live band</div>
+                                <div contenteditable="true"><strong style="color:#16a34a;">10:30</strong> &nbsp;Medals, raffle &amp; pancakes</div>
                             </div>
+                        </div>
+                        <div style="background:linear-gradient(135deg,#be185d,#7c3aed); color:#ffffff; border-radius:24px; padding:22px 28px; text-align:center;">
+                            <div style="font-family:var(--head-font); font-size:26px; font-weight:700;" contenteditable="true">Register, donate or volunteer: harborhope5k.org</div>
+                            <div style="font-size:13px; opacity:0.9; margin-top:2px;" contenteditable="true">(503) 555-0174 &bull; Harbor Hope Foundation (501c3, tax-deductible)</div>
                         </div>
                     </div>
                 </div>`
@@ -567,32 +527,30 @@
                 name: 'Seasonal Storefront Sale Poster',
                 cat: 'promo',
                 catLabel: 'Retail Sale',
-                desc: 'Giant window-ready clearance poster built to stop foot traffic.',
+                desc: 'Loud red polka-dot clearance poster with giant yellow SALE & coupon tiles.',
                 defaultColor: '#dc2626',
+                defaultFont: 'impact',
                 html: `
-                <div class="a4-sheet">
-                    <div style="background:var(--accent); color:#ffffff; padding:70px 54px; text-align:center;">
-                        <span class="fl-tag fl-tag-white" contenteditable="true">LIMITED TIME &bull; THIS WEEKEND ONLY</span>
-                        <div style="font-family:var(--head-font); font-size:140px; font-weight:900; line-height:0.88; letter-spacing:-0.04em; margin-top:24px;" contenteditable="true">50% OFF</div>
-                        <div style="font-family:var(--head-font); font-size:38px; font-weight:900; letter-spacing:0.06em; text-transform:uppercase; margin-top:16px;" contenteditable="true">END OF SEASON CLEARANCE</div>
+                <div class="a4-sheet" style="background-color:var(--accent); background-image:radial-gradient(rgba(255,255,255,0.16) 3px, transparent 3px); background-size:26px 26px; color:#ffffff;">
+                    <div style="padding:46px 50px 0; text-align:center; position:relative;">
+                        <div style="display:inline-block; background:#111827; color:#fde047; font-family:var(--head-font); font-size:22px; letter-spacing:0.12em; padding:10px 26px; transform:rotate(-2deg);" contenteditable="true">THIS WEEKEND ONLY &bull; LIMITED TIME</div>
+                        <div style="font-family:var(--head-font); font-size:300px; line-height:0.82; color:#fde047; text-shadow:10px 10px 0 #111827; margin-top:10px; letter-spacing:0.01em;" contenteditable="true">SALE</div>
+                        <div style="display:inline-block; background:#ffffff; color:var(--accent); font-family:var(--head-font); font-size:78px; line-height:1; padding:12px 40px; transform:rotate(-3deg) skewX(-6deg); box-shadow:8px 8px 0 #111827; margin-top:6px;" contenteditable="true">UP TO 50% OFF</div>
+                        <div style="font-family:var(--head-font); font-size:36px; letter-spacing:0.08em; margin-top:26px;" contenteditable="true">END OF SEASON CLEARANCE</div>
                     </div>
-                    <div class="fl-body" style="text-align:center;">
-                        <div class="fl-grid-3">
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">30% OFF</div><div class="fl-stat-lbl">New Arrivals</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">50% OFF</div><div class="fl-stat-lbl">Winter Apparel</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" contenteditable="true">BUY 2 GET 1</div><div class="fl-stat-lbl">Accessories</div></div>
+                    <div style="padding:26px 50px 40px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px;">
+                            <div style="background:#fde047; color:#111827; border:3px dashed #111827; border-radius:12px; padding:18px 10px; text-align:center;"><div style="font-family:var(--head-font); font-size:56px; line-height:1;" contenteditable="true">30%</div><div style="font-size:12px; font-weight:800; letter-spacing:0.1em;">NEW ARRIVALS</div></div>
+                            <div style="background:#ffffff; color:var(--accent); border:3px dashed #111827; border-radius:12px; padding:18px 10px; text-align:center;"><div style="font-family:var(--head-font); font-size:56px; line-height:1;" contenteditable="true">50%</div><div style="font-size:12px; font-weight:800; letter-spacing:0.1em; color:#111827;">WINTER APPAREL</div></div>
+                            <div style="background:#38bdf8; color:#111827; border:3px dashed #111827; border-radius:12px; padding:18px 10px; text-align:center;"><div style="font-family:var(--head-font); font-size:56px; line-height:1;" contenteditable="true">B2G1</div><div style="font-size:12px; font-weight:800; letter-spacing:0.1em;">ACCESSORIES</div></div>
                         </div>
-
-                        <div style="margin-top:26px;">
-                            <div style="font-family:var(--head-font); font-size:28px; font-weight:900; color:#0f172a;" contenteditable="true">FRIDAY DEC 18 &ndash; SUNDAY DEC 20</div>
-                            <p style="font-size:16px; color:#475569; margin-top:8px;" contenteditable="true">Doors open 9:00 AM &ndash; 8:00 PM &bull; Extra 10% off for loyalty members!</p>
+                        <div style="text-align:center;">
+                            <div style="font-family:var(--head-font); font-size:42px; letter-spacing:0.05em;" contenteditable="true">FRI DEC 18 &ndash; SUN DEC 20</div>
+                            <div style="font-size:17px; font-weight:700; margin-top:4px;" contenteditable="true">Open 9 AM &ndash; 8 PM &bull; Extra 10% off for loyalty members!</div>
                         </div>
-
-                        <div class="fl-cta-bar" style="justify-content:center; text-align:center;">
-                            <div>
-                                <div style="font-family:var(--head-font); font-size:24px; font-weight:900;" contenteditable="true">NORTHWEST GOODS &amp; APPAREL</div>
-                                <div style="font-size:15px; color:#cbd5e1; margin-top:4px;" contenteditable="true">740 Main Street, Downtown &bull; northwestgoods.com</div>
-                            </div>
+                        <div style="background:#111827; border-radius:8px; padding:20px 26px; text-align:center;">
+                            <div style="font-family:var(--head-font); font-size:30px; letter-spacing:0.06em; color:#fde047;" contenteditable="true">NORTHWEST GOODS &amp; APPAREL</div>
+                            <div style="font-size:14px; color:#e5e7eb; margin-top:2px;" contenteditable="true">740 Main Street, Downtown &bull; northwestgoods.com</div>
                         </div>
                     </div>
                 </div>`
@@ -602,37 +560,32 @@
                 name: 'Tech & Design Workshop Flyer',
                 cat: 'promo',
                 catLabel: 'Workshop',
-                desc: 'Crisp seminar & hands-on bootcamp flyer with syllabus & fee bar.',
-                defaultColor: '#2563eb',
+                desc: 'Indigo-to-cyan tech workshop with grid pattern, glow & glassmorphism modules.',
+                defaultColor: '#6366f1',
+                defaultFont: 'grotesk',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-dark">
-                        <span class="fl-tag" contenteditable="true">HANDS-ON SATURDAY WORKSHOP</span>
-                        <div class="fl-h1" style="font-size:54px;" contenteditable="true">AI WORKFLOWS FOR MODERN TEAMS</div>
-                        <p style="font-size:16.5px; color:#cbd5e1; margin-top:12px;" contenteditable="true">Go from zero to building real automated research, writing, and reporting workflows in one afternoon.</p>
-                    </div>
-                    <div class="fl-body">
-                        <div class="fl-card">
-                            <h3 contenteditable="true">What You Will Build Live</h3>
-                            <ul class="fl-ul" style="margin-top:10px;">
-                                <li contenteditable="true"><strong>Module 1:</strong> Prompt engineering patterns that produce consistent, accurate outputs</li>
-                                <li contenteditable="true"><strong>Module 2:</strong> Automating meeting summaries, client proposals, and spreadsheet cleanup</li>
-                                <li contenteditable="true"><strong>Module 3:</strong> Building a private no-code assistant tailored to your daily workflow</li>
-                                <li contenteditable="true"><strong>Bonus Takeaway:</strong> 25 copy-and-paste workflow templates + certificate of completion</li>
-                            </ul>
+                <div class="a4-sheet" style="background-color:#0b1020; background-image:linear-gradient(rgba(148,163,184,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,0.08) 1px, transparent 1px); background-size:38px 38px; color:#ffffff;">
+                    <div style="position:absolute; left:-100px; top:-80px; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,var(--accent) 0%,rgba(99,102,241,0) 68%); opacity:0.7;"></div>
+                    <div style="position:absolute; right:-120px; top:260px; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,#06b6d4 0%,rgba(6,182,212,0) 68%); opacity:0.5;"></div>
+                    <div style="position:absolute; left:120px; bottom:-140px; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,#ec4899 0%,rgba(236,72,153,0) 68%); opacity:0.4;"></div>
+                    <div style="position:relative; z-index:2; padding:50px 54px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <span style="background:linear-gradient(90deg,var(--accent),#06b6d4); color:#ffffff; font-weight:700; font-size:12px; letter-spacing:0.18em; padding:8px 18px; border-radius:999px;" contenteditable="true">&#9679; HANDS-ON SATURDAY WORKSHOP</span>
+                            <div style="font-family:var(--head-font); font-size:78px; font-weight:700; line-height:1; margin-top:22px; letter-spacing:-0.03em;" contenteditable="true">AI Workflows<br><span style="background:linear-gradient(90deg,#67e8f9,#c4b5fd,#f9a8d4); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;">For Modern Teams</span></div>
+                            <p style="font-size:17px; color:#cbd5e1; margin-top:16px; max-width:520px;" contenteditable="true">Go from zero to building real automated research, writing and reporting workflows in one afternoon.</p>
                         </div>
-
-                        <div class="fl-grid-3" style="margin-top:22px;">
-                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">Sat, Feb 13</div><div class="fl-stat-lbl">1:00 PM &ndash; 5:00 PM</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">In-Person</div><div class="fl-stat-lbl">WeWork Civic Center</div></div>
-                            <div class="fl-stat-box"><div class="fl-stat-num" style="font-size:22px;" contenteditable="true">$79 Seat</div><div class="fl-stat-lbl">Snacks Included</div></div>
+                        <div style="display:grid; gap:12px;">
+                            <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); border-radius:16px; padding:16px 20px; display:flex; gap:16px; align-items:center;"><div style="width:46px; height:46px; border-radius:50%; background:linear-gradient(135deg,var(--accent),#8b5cf6); display:flex; align-items:center; justify-content:center; font-family:var(--head-font); font-weight:700; font-size:20px; flex-shrink:0;">1</div><div><div style="font-family:var(--head-font); font-size:20px; font-weight:700;" contenteditable="true">Prompt Patterns That Work</div><div style="font-size:13px; color:#cbd5e1;" contenteditable="true">Consistent, accurate outputs every time.</div></div></div>
+                            <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); border-radius:16px; padding:16px 20px; display:flex; gap:16px; align-items:center;"><div style="width:46px; height:46px; border-radius:50%; background:linear-gradient(135deg,#06b6d4,#3b82f6); display:flex; align-items:center; justify-content:center; font-family:var(--head-font); font-weight:700; font-size:20px; flex-shrink:0;">2</div><div><div style="font-family:var(--head-font); font-size:20px; font-weight:700;" contenteditable="true">Automate The Boring Work</div><div style="font-size:13px; color:#cbd5e1;" contenteditable="true">Meeting summaries, proposals &amp; spreadsheet cleanup.</div></div></div>
+                            <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); border-radius:16px; padding:16px 20px; display:flex; gap:16px; align-items:center;"><div style="width:46px; height:46px; border-radius:50%; background:linear-gradient(135deg,#ec4899,#f97316); display:flex; align-items:center; justify-content:center; font-family:var(--head-font); font-weight:700; font-size:20px; flex-shrink:0;">3</div><div><div style="font-family:var(--head-font); font-size:20px; font-weight:700;" contenteditable="true">Build Your Private Assistant</div><div style="font-size:13px; color:#cbd5e1;" contenteditable="true">No-code, tailored to your daily workflow + 25 templates.</div></div></div>
                         </div>
-
-                        <div class="fl-cta-bar" style="margin-top:22px;">
-                            <div>
-                                <div style="font-size:11px; font-weight:800; color:#93c5fd; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">INSTRUCTOR: CLAIRE BENNETT &bull; NORTHSTAR LABS</div>
-                                <div style="font-family:var(--head-font); font-size:22px; font-weight:900; margin-top:3px;" contenteditable="true">Reserve Your Seat &rarr; northstarlabs.io/workshop</div>
-                            </div>
+                        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:12px;">
+                            <div style="background:#ffffff; color:#0b1020; border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:var(--accent);">WHEN</div><div style="font-family:var(--head-font); font-size:22px; font-weight:700;" contenteditable="true">Sat, Feb 13</div><div style="font-size:12px; color:#64748b;">1:00 &ndash; 5:00 PM</div></div>
+                            <div style="background:#ffffff; color:#0b1020; border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em; color:#06b6d4;">WHERE</div><div style="font-family:var(--head-font); font-size:22px; font-weight:700;" contenteditable="true">In-Person</div><div style="font-size:12px; color:#64748b;">WeWork Civic Center</div></div>
+                            <div style="background:linear-gradient(135deg,var(--accent),#ec4899); border-radius:14px; padding:14px 16px;"><div style="font-size:10px; font-weight:800; letter-spacing:0.14em;">SEAT</div><div style="font-family:var(--head-font); font-size:22px; font-weight:700;" contenteditable="true">$79 Only</div><div style="font-size:12px; opacity:0.9;">Snacks included</div></div>
+                        </div>
+                        <div style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.25); border-radius:16px; padding:18px 24px; display:flex; justify-content:space-between; align-items:center;">
+                            <div><div style="font-size:11px; font-weight:800; letter-spacing:0.14em; color:#67e8f9;" contenteditable="true">INSTRUCTOR: CLAIRE BENNETT &bull; NORTHSTAR LABS</div><div style="font-family:var(--head-font); font-size:22px; font-weight:700;" contenteditable="true">Reserve your seat &rarr; northstarlabs.io/workshop</div></div>
                         </div>
                     </div>
                 </div>`
@@ -642,47 +595,50 @@
                 name: 'Private Tutoring & Lessons Flyer',
                 cat: 'promo',
                 catLabel: 'Education',
-                desc: 'Friendly academic tutoring & exam prep flyer with package rates.',
-                defaultColor: '#d97706',
+                desc: 'Playful cream flyer with colorful blobs, pastel subject chips & rate cards.',
+                defaultColor: '#f59e0b',
+                defaultFont: 'playful',
                 html: `
-                <div class="a4-sheet">
-                    <div class="fl-hero-accent">
-                        <span class="fl-tag fl-tag-white" contenteditable="true">1-ON-1 IN-PERSON OR ONLINE</span>
-                        <div class="fl-h1" style="font-size:56px;" contenteditable="true">MATH, SCIENCE &amp; SAT PREP TUTORING</div>
-                        <p style="font-size:17px; opacity:0.94; margin-top:12px;" contenteditable="true">Patient, structured coaching for Middle School, High School &amp; College students aiming for top grades and exam confidence.</p>
+                <div class="a4-sheet" style="background:#fffbeb;">
+                    <div style="position:relative; padding:50px 54px 44px; overflow:hidden;">
+                        <div style="position:absolute; right:-60px; top:-60px; width:280px; height:280px; border-radius:50%; background:var(--accent);"></div>
+                        <div style="position:absolute; right:110px; top:70px; width:120px; height:120px; border-radius:50%; background:#f472b6;"></div>
+                        <div style="position:absolute; right:30px; top:200px; width:80px; height:80px; border-radius:22px; background:#38bdf8; transform:rotate(18deg);"></div>
+                        <div style="position:absolute; right:150px; top:290px; width:80px; height:80px; border-radius:50%; background:#4ade80; opacity:0.7;"></div>
+                        <div style="position:relative; z-index:2;">
+                            <span style="background:#0f172a; color:#fde68a; font-family:var(--head-font); font-weight:600; font-size:14px; letter-spacing:0.08em; padding:8px 18px; border-radius:999px;" contenteditable="true">&#9998; 1-ON-1 &bull; IN-PERSON OR ONLINE</span>
+                            <div style="font-family:var(--head-font); font-size:68px; font-weight:700; line-height:1.02; margin-top:18px; max-width:480px; color:#0f172a;" contenteditable="true">Math, Science &amp; SAT Prep Tutoring</div>
+                            <p style="font-size:17px; color:#475569; margin-top:14px; max-width:470px;" contenteditable="true">Patient, structured coaching for middle school, high school &amp; college students aiming for top grades and exam confidence.</p>
+                        </div>
                     </div>
-                    <div class="fl-body">
-                        <div class="fl-grid-2">
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Subjects Covered</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.8px;">
-                                    <li contenteditable="true">Algebra I &amp; II, Geometry, Pre-Calculus &amp; AP Calculus</li>
-                                    <li contenteditable="true">AP Physics, General Chemistry &amp; Biology</li>
-                                    <li contenteditable="true">Digital SAT &amp; ACT Math Strategy</li>
-                                    <li contenteditable="true">Python Programming &amp; AP Computer Science</li>
-                                </ul>
-                            </div>
-                            <div class="fl-card">
-                                <h3 contenteditable="true">Simple Transparent Rates</h3>
-                                <ul class="fl-ul" style="margin-top:8px; font-size:13.8px;">
-                                    <li contenteditable="true"><strong>Trial Assessment (30m):</strong> FREE</li>
-                                    <li contenteditable="true"><strong>Single 60-Min Session:</strong> $55</li>
-                                    <li contenteditable="true"><strong>Monthly 4-Pack:</strong> $195 (Save $25)</li>
-                                    <li contenteditable="true"><strong>Exam Intensive 8-Pack:</strong> $360</li>
-                                </ul>
+                    <div style="padding:0 54px 40px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#0f172a; margin-bottom:10px;" contenteditable="true">Subjects I teach</div>
+                            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                                <span style="background:#fde68a; color:#78350f; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">Algebra &amp; Geometry</span>
+                                <span style="background:#fbcfe8; color:#831843; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">AP Calculus</span>
+                                <span style="background:#bae6fd; color:#0c4a6e; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">Physics &amp; Chemistry</span>
+                                <span style="background:#bbf7d0; color:#14532d; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">Biology</span>
+                                <span style="background:#ddd6fe; color:#4c1d95; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">Digital SAT / ACT</span>
+                                <span style="background:#fed7aa; color:#7c2d12; border-radius:999px; padding:9px 18px; font-weight:700; font-size:14px;" contenteditable="true">Python &amp; AP CS</span>
                             </div>
                         </div>
-
-                        <div class="fl-card" style="margin-top:20px; border-left:5px solid var(--accent);">
-                            <h3 contenteditable="true">Meet Your Tutor &mdash; Daniel Mercer, M.S.</h3>
-                            <p style="margin-top:6px;" contenteditable="true">8+ years teaching STEM &amp; test prep with 94% of students raising grades by at least one full letter within 6 weeks. Custom practice worksheets &amp; parent progress notes included after every session.</p>
-                        </div>
-
-                        <div class="fl-cta-bar" style="margin-top:20px;">
-                            <div>
-                                <div style="font-size:12px; font-weight:800; color:#fde68a; text-transform:uppercase; letter-spacing:0.12em;" contenteditable="true">BOOK YOUR FREE 30-MIN DIAGNOSTIC CALL</div>
-                                <div style="font-family:var(--head-font); font-size:26px; font-weight:900; margin-top:3px;" contenteditable="true">(312) 555-0148 &bull; daniel@mercertutoring.com</div>
+                        <div>
+                            <div style="font-family:var(--head-font); font-size:20px; font-weight:700; color:#0f172a; margin-bottom:10px;" contenteditable="true">Simple, transparent rates</div>
+                            <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:12px;">
+                                <div style="background:#bbf7d0; border-radius:20px; padding:16px 12px; text-align:center;"><div style="font-size:11px; font-weight:800; letter-spacing:0.1em; color:#166534;">TRIAL (30M)</div><div style="font-family:var(--head-font); font-size:34px; font-weight:700; color:#14532d;" contenteditable="true">FREE</div></div>
+                                <div style="background:#bae6fd; border-radius:20px; padding:16px 12px; text-align:center;"><div style="font-size:11px; font-weight:800; letter-spacing:0.1em; color:#075985;">SINGLE 60M</div><div style="font-family:var(--head-font); font-size:34px; font-weight:700; color:#0c4a6e;" contenteditable="true">$55</div></div>
+                                <div style="background:var(--accent); border-radius:20px; padding:16px 12px; text-align:center; color:#ffffff; transform:translateY(-8px); box-shadow:0 10px 20px rgba(0,0,0,0.15);"><div style="font-size:11px; font-weight:800; letter-spacing:0.1em;">MONTHLY 4-PACK</div><div style="font-family:var(--head-font); font-size:34px; font-weight:700;" contenteditable="true">$195</div><div style="font-size:11px; font-weight:700;">Save $25!</div></div>
+                                <div style="background:#fbcfe8; border-radius:20px; padding:16px 12px; text-align:center;"><div style="font-size:11px; font-weight:800; letter-spacing:0.1em; color:#9d174d;">EXAM 8-PACK</div><div style="font-family:var(--head-font); font-size:34px; font-weight:700; color:#831843;" contenteditable="true">$360</div></div>
                             </div>
+                        </div>
+                        <div style="background:#ffffff; border-radius:24px; padding:22px 26px; border:3px solid #0f172a; box-shadow:8px 8px 0 var(--accent);">
+                            <div style="font-family:var(--head-font); font-size:21px; font-weight:700;" contenteditable="true">Meet your tutor &mdash; Daniel Mercer, M.S.</div>
+                            <p style="font-size:13.5px; color:#475569; margin-top:6px;" contenteditable="true">8+ years teaching STEM &amp; test prep. 94% of students raised their grade by a full letter in 6 weeks. Custom worksheets and parent progress notes after every session.</p>
+                        </div>
+                        <div style="background:#0f172a; color:#ffffff; border-radius:24px; padding:20px 28px; display:flex; justify-content:space-between; align-items:center;">
+                            <div><div style="font-size:12px; font-weight:800; letter-spacing:0.12em; color:#fde68a;" contenteditable="true">BOOK YOUR FREE 30-MIN DIAGNOSTIC CALL</div><div style="font-family:var(--head-font); font-size:26px; font-weight:700;" contenteditable="true">(312) 555-0148</div></div>
+                            <div style="font-size:13.5px; color:#cbd5e1; text-align:right;" contenteditable="true">daniel@mercertutoring.com</div>
                         </div>
                     </div>
                 </div>`
@@ -748,7 +704,7 @@
                 `;
                 const scaler = card.querySelector('.thumb-paper-scaler');
                 scaler.innerHTML = saved ? saved.html : tpl.html;
-                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'bold');
+                applyStyleToSheet(scaler.querySelector('.a4-sheet'), saved ? saved.color : tpl.defaultColor, saved ? saved.font : (tpl.defaultFont || 'bold'));
                 scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
                 card.addEventListener('click', () => openStudio(tpl));
                 galleryGrid.appendChild(card);
@@ -765,7 +721,7 @@
             activeTpl = tpl;
             const saved = getSavedState(tpl.id);
             activeColor = saved ? saved.color : tpl.defaultColor;
-            activeFont = saved ? saved.font : 'bold';
+            activeFont = saved ? saved.font : (tpl.defaultFont || 'bold');
             studioTitle.textContent = tpl.name;
             studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
@@ -808,7 +764,7 @@
             if (!activeTpl) return;
             try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
             activeColor = activeTpl.defaultColor;
-            activeFont = 'bold';
+            activeFont = activeTpl.defaultFont || 'bold';
             studioPaperHost.innerHTML = activeTpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             applyStyleToSheet(sheet, activeColor, activeFont);
