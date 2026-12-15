@@ -18,7 +18,7 @@
     <meta property="og:url" content="https://template.jetpap.com/social-media">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Anton&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <style>
@@ -251,6 +251,80 @@
         .sm-vs-box.good { background: #ecfdf5; border: 2px solid #6ee7b7; }
         .sm-vs-item { font-size: 16px; font-weight: 600; margin-top: 12px; line-height: 1.4; }
 
+
+        /* =========================================================
+           PER-TEMPLATE THEMES — each post gets a distinct, scroll-stopping look
+           ========================================================= */
+        .social-canvas[class*="sx-"] .sm-h1, .social-canvas[class*="sx-"] .sm-h2 { font-family: var(--sx-head, var(--head-font)); }
+
+        /* 1. Carousel hook — midnight, glowing orbs, gradient headline */
+        .sx-carousel { --sx-head: 'Syne', sans-serif; background: radial-gradient(circle at 88% 6%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 42%), radial-gradient(circle at 0% 100%, rgba(99,102,241,0.35), transparent 45%), #0a0f1f !important; }
+        .sx-carousel::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,0.09) 1.3px, transparent 1.3px); background-size: 26px 26px; z-index: 1; }
+        .sx-carousel .sm-h1 { font-size: 50px; line-height: 1.08; font-weight: 800; background: linear-gradient(180deg, #fff 30%, #fda4af 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .sx-carousel .sm-pill { box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 60%, transparent); }
+        .sx-carousel .sm-sub { border-left: 4px solid var(--accent); padding-left: 18px; }
+
+        /* 2. Checklist — neo-brutalist sticker cards on graph paper */
+        .sx-checklist { --sx-head: 'Space Grotesk', sans-serif; background-color: #fffbeb !important; }
+        .sx-checklist .sm-h2 { font-size: 48px; font-weight: 700; }
+        .sx-checklist .sm-pill-outline { background: #0f172a; color: #fff; border: none; border-radius: 6px; transform: rotate(-2deg); box-shadow: 4px 4px 0 var(--accent); }
+        .sx-checklist .sm-step-item { border: 2.5px solid #0f172a; border-radius: 14px; box-shadow: 6px 6px 0 #0f172a; background: #fff; }
+        .sx-checklist .sm-step-item:nth-child(2) { margin-left: 22px; }
+        .sx-checklist .sm-step-num { border: 2.5px solid #0f172a; border-radius: 50%; width: 42px; height: 42px; box-shadow: 3px 3px 0 #0f172a; }
+        .sx-checklist .sm-foot { border-top: 2.5px dashed #0f172a; }
+
+        /* 3. Do / Don't — split tones, tilted cards */
+        .sx-versus { --sx-head: 'Anton', Impact, sans-serif; background: linear-gradient(100deg, #fff1f2 0 50%, #ecfdf5 50% 100%) !important; }
+        .sx-versus .sm-h2 { font-size: 58px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.01em; }
+        .sx-versus .sm-vs-box { border-width: 3px; box-shadow: 0 14px 28px rgba(15,23,42,0.12); background: #fff; }
+        .sx-versus .sm-vs-box.bad { transform: rotate(-2.2deg); border-color: #f87171; }
+        .sx-versus .sm-vs-box.good { transform: rotate(1.8deg) translateY(-6px); border-color: var(--accent); }
+        .sx-versus .sm-vs-box.good::after { content: 'WINNER'; position: absolute; }
+        .sx-versus .sm-vs-box { position: relative; }
+        .sx-versus .sm-vs-box.good::after { top: -12px; right: 14px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; padding: 4px 10px; border-radius: 999px; }
+        .sx-versus .sm-pill { background: #0f172a; }
+
+        /* 4. Flash sale — sunburst rays, outlined mega text */
+        .sx-sale { --sx-head: 'Anton', Impact, sans-serif; background: repeating-conic-gradient(from 0deg at 50% 46%, color-mix(in srgb, var(--accent) 100%, #fff 0%) 0 7.5deg, color-mix(in srgb, var(--accent) 82%, #000) 7.5deg 15deg) !important; }
+        .sx-sale::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255,255,255,0.28), transparent 55%); z-index: 1; }
+        .sx-sale .sm-pill-light { background: #fde047; color: #0f172a; border: none; transform: rotate(-3deg); box-shadow: 0 6px 0 rgba(0,0,0,0.25); }
+        .sx-sale [style*="132px"] { font-family: 'Anton', Impact, sans-serif !important; font-weight: 400 !important; font-size: 168px !important; color: #fff; text-shadow: 6px 7px 0 #0f172a; letter-spacing: 0 !important; }
+        .sx-sale [style*="32px; font-weight:800"] { font-family: 'Anton', sans-serif !important; font-weight: 400 !important; background: #0f172a; display: inline-block; padding: 6px 20px; transform: rotate(-1.5deg); }
+        .sx-sale [style*="border-radius:16px; padding:18px 36px"] { border: 3px dashed var(--accent); }
+
+        /* 5. Product launch — aurora glow + glass stat cards */
+        .sx-launch { --sx-head: 'Space Grotesk', sans-serif; background: radial-gradient(circle at 15% 10%, rgba(124,58,237,0.65), transparent 40%), radial-gradient(circle at 95% 55%, rgba(14,165,233,0.40), transparent 42%), radial-gradient(circle at 30% 105%, rgba(236,72,153,0.40), transparent 45%), #07061a !important; }
+        .sx-launch .sm-h1 { font-weight: 700; letter-spacing: -0.04em; }
+        .sx-launch .sm-stat-card { background: rgba(255,255,255,0.08); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.25); box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 12px 28px rgba(0,0,0,0.35); border-radius: 20px; }
+        .sx-launch .sm-pill { background: linear-gradient(90deg, var(--accent), #ec4899); }
+
+        /* 6. Webinar — bold shapes + sticker cards */
+        .sx-webinar { --sx-head: 'Syne', sans-serif; background: #f6f1e7 !important; }
+        .sx-webinar::before { content: ''; position: absolute; width: 360px; height: 360px; border-radius: 50%; right: -110px; top: -90px; background: var(--accent); opacity: 0.92; z-index: 1; }
+        .sx-webinar::after { content: ''; position: absolute; width: 170px; height: 170px; border-radius: 28px; right: 40px; top: 120px; border: 4px solid #0f172a; transform: rotate(18deg); z-index: 1; }
+        .sx-webinar .sm-h1 { font-size: 42px !important; font-weight: 800; letter-spacing: -0.03em; max-width: 470px; line-height: 1.1; }
+        .sx-webinar .sm-pill { background: #0f172a; }
+        .sx-webinar [style*="grid-template-columns:1fr 1fr"] > div { border: 2.5px solid #0f172a !important; box-shadow: 5px 5px 0 var(--accent); border-radius: 12px !important; }
+
+        /* 7. Quote — giant watermark mark, serif italic */
+        .sx-quote { --sx-head: 'DM Serif Display', Georgia, serif; background: radial-gradient(circle at 100% 100%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 50%), #fbf6ea !important; }
+        .sx-quote::before { content: '\201D'; position: absolute; right: 24px; bottom: -150px; font-family: 'DM Serif Display', serif; font-size: 640px; line-height: 1; color: var(--accent); opacity: 0.14; z-index: 1; }
+        .sx-quote::after { content: ''; position: absolute; inset: 20px; border: 1.5px solid color-mix(in srgb, var(--accent) 55%, transparent); z-index: 1; pointer-events: none; }
+        .sx-quote [style*="font-size:44px"] { font-family: 'DM Serif Display', Georgia, serif !important; font-weight: 400 !important; font-style: italic; font-size: 45px !important; }
+
+        /* 8. Testimonial — soft gradient, floating review card */
+        .sx-review { --sx-head: 'Space Grotesk', sans-serif; background: radial-gradient(circle at 0% 0%, color-mix(in srgb, var(--accent) 28%, #fff), transparent 55%), radial-gradient(circle at 100% 100%, #fde68a, transparent 50%), #f8fafc !important; }
+        .sx-review [style*="border-left:6px"] { background: #fff !important; border: none !important; border-radius: 28px !important; box-shadow: 0 24px 50px rgba(15,23,42,0.16); position: relative; }
+        .sx-review [style*="border-left:6px"]::before { content: '\201C'; position: absolute; top: -26px; left: 24px; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; font-family: 'DM Serif Display', serif; font-size: 52px; line-height: 70px; text-align: center; }
+        .sx-review .sm-pill { background: #0f172a; }
+
+        /* 9. Hiring — dark with diagonal accent beam */
+        .sx-hiring { --sx-head: 'Bebas Neue', Impact, sans-serif; background: #070b17 !important; }
+        .sx-hiring::before { content: ''; position: absolute; width: 520px; height: 900px; right: -140px; top: -80px; background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 30%, #000)); transform: rotate(24deg); opacity: 0.9; z-index: 1; }
+        .sx-hiring::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #070b17 38%, transparent 85%); z-index: 1; }
+        .sx-hiring .sm-h1 { font-size: 112px; font-weight: 400; letter-spacing: 0.01em; line-height: 0.95; text-transform: uppercase; max-width: 470px; }
+        .sx-hiring .sm-pill { background: #fff; color: #0f172a; }
+
         /* Studio Modal */
         .studio-overlay {
             position: fixed; inset: 0; z-index: 9999;
@@ -367,6 +441,7 @@
                     <button type="button" class="swatch" data-color="#d97706" style="background:#d97706;" aria-label="Amber"></button>
                 </div>
                 <select id="studio-font-select" class="studio-select" aria-label="Font Family">
+                    <option value="auto">Template Default</option>
                     <option value="bold">Outfit Bold</option>
                     <option value="editorial">Playfair Editorial</option>
                     <option value="clean">Inter Clean</option>
@@ -394,8 +469,9 @@
     (function () {
         'use strict';
 
-        const STORAGE_PREFIX = 'jetpap_tpl_social_v1_';
+        const STORAGE_PREFIX = 'jetpap_tpl_social_v2_';
         const FONT_PRESETS = {
+            auto: null,
             bold: { body: "'Inter', sans-serif", head: "'Outfit', sans-serif" },
             editorial: { body: "'Inter', sans-serif", head: "'Playfair Display', Georgia, serif" },
             clean: { body: "'Inter', sans-serif", head: "'Inter', sans-serif" },
@@ -411,7 +487,7 @@
                 desc: 'Bold dark hook cover designed for high-save Instagram & LinkedIn carousels.',
                 defaultColor: '#ee4d2d',
                 html: `
-                <div class="social-canvas sm-dark">
+                <div class="social-canvas sm-dark sx-carousel">
                     <div style="height:10px; background:var(--accent);"></div>
                     <div class="sm-pad">
                         <div style="display:flex; justify-content:space-between; align-items:center;">
@@ -437,7 +513,7 @@
                 desc: 'Grid-paper numbered checklist slide built for saves & shares.',
                 defaultColor: '#2563eb',
                 html: `
-                <div class="social-canvas sm-grid-bg">
+                <div class="social-canvas sm-grid-bg sx-checklist">
                     <div style="height:10px; background:var(--accent);"></div>
                     <div class="sm-pad" style="padding:46px 50px;">
                         <div>
@@ -482,7 +558,7 @@
                 desc: 'High-engagement Do vs. Don\'t side-by-side comparison graphic.',
                 defaultColor: '#059669',
                 html: `
-                <div class="social-canvas">
+                <div class="social-canvas sx-versus">
                     <div class="sm-pad" style="padding:46px 48px;">
                         <div style="text-align:center;">
                             <span class="sm-pill" style="margin:0 auto;" contenteditable="true">COLD EMAIL UPGRADE</span>
@@ -519,7 +595,7 @@
                 desc: 'High-impact bold accent sale post with coupon code & urgency bar.',
                 defaultColor: '#db2777',
                 html: `
-                <div class="social-canvas sm-accent-bg">
+                <div class="social-canvas sm-accent-bg sx-sale">
                     <div class="sm-pad" style="text-align:center; align-items:center;">
                         <span class="sm-pill sm-pill-light" style="align-self:center;" contenteditable="true">48-HOUR FLASH SALE</span>
                         <div>
@@ -543,7 +619,7 @@
                 desc: 'Sleek dark launch announcement with 3 feature badges & release date.',
                 defaultColor: '#7c3aed',
                 html: `
-                <div class="social-canvas sm-dark">
+                <div class="social-canvas sm-dark sx-launch">
                     <div class="sm-pad">
                         <div style="display:flex; justify-content:space-between; align-items:center;">
                             <span class="sm-pill" contenteditable="true">NEW RELEASE v3.0</span>
@@ -582,7 +658,7 @@
                 desc: 'Clean speaker & date announcement post for workshops & live streams.',
                 defaultColor: '#2563eb',
                 html: `
-                <div class="social-canvas sm-cream">
+                <div class="social-canvas sm-cream sx-webinar">
                     <div style="height:12px; background:var(--accent);"></div>
                     <div class="sm-pad">
                         <span class="sm-pill" contenteditable="true">FREE LIVE WORKSHOP</span>
@@ -617,7 +693,7 @@
                 desc: 'Minimalist warm ivory typography quote for thought leadership.',
                 defaultColor: '#d97706',
                 html: `
-                <div class="social-canvas sm-cream">
+                <div class="social-canvas sm-cream sx-quote">
                     <div class="sm-pad" style="padding:62px;">
                         <div style="font-family:'Playfair Display', serif; font-size:96px; line-height:0.6; color:var(--accent); font-weight:800;">&ldquo;</div>
                         <div style="font-family:var(--head-font); font-size:44px; font-weight:700; line-height:1.25; color:#0f172a; letter-spacing:-0.015em;" contenteditable="true">
@@ -644,7 +720,7 @@
                 desc: 'Trust-building 5-star review graphic with metric highlight pill.',
                 defaultColor: '#059669',
                 html: `
-                <div class="social-canvas">
+                <div class="social-canvas sx-review">
                     <div style="height:12px; background:var(--accent);"></div>
                     <div class="sm-pad" style="padding:52px;">
                         <div style="display:flex; justify-content:space-between; align-items:center;">
@@ -674,7 +750,7 @@
                 desc: 'Crisp remote hiring graphic for LinkedIn & X recruitment posts.',
                 defaultColor: '#2563eb',
                 html: `
-                <div class="social-canvas sm-dark">
+                <div class="social-canvas sm-dark sx-hiring">
                     <div class="sm-pad">
                         <span class="sm-pill" contenteditable="true">WE'RE HIRING &bull; REMOTE</span>
                         <div>
@@ -708,7 +784,7 @@
         let activeFilter = 'all';
         let activeTpl = null;
         let activeColor = '#db2777';
-        let activeFont = 'bold';
+        let activeFont = 'auto';
         let toastTimer = null;
 
         function showToast(msg) {
@@ -740,8 +816,9 @@
 
         function applyStyleToSheet(sheet, color, fontKey) {
             if (!sheet) return;
-            const fp = FONT_PRESETS[fontKey] || FONT_PRESETS.bold;
             sheet.style.setProperty('--accent', color);
+            const fp = FONT_PRESETS[fontKey];
+            if (!fp) { sheet.style.removeProperty('--doc-font'); sheet.style.removeProperty('--head-font'); return; }
             sheet.style.setProperty('--doc-font', fp.body);
             sheet.style.setProperty('--head-font', fp.head);
         }
@@ -773,7 +850,7 @@
                 const scaler = card.querySelector('.thumb-paper-scaler');
                 scaler.innerHTML = saved ? saved.html : tpl.html;
                 const sheet = scaler.querySelector('.social-canvas');
-                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'bold');
+                applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'auto');
                 scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
                 card.addEventListener('click', () => openStudio(tpl));
                 galleryGrid.appendChild(card);
@@ -792,7 +869,7 @@
             activeTpl = tpl;
             const saved = getSavedState(tpl.id);
             activeColor = saved ? saved.color : tpl.defaultColor;
-            activeFont = saved ? saved.font : 'bold';
+            activeFont = saved ? saved.font : 'auto';
             studioTitle.textContent = tpl.name;
             studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
             const sheet = studioPaperHost.querySelector('.social-canvas');
@@ -847,7 +924,7 @@
             if (!activeTpl) return;
             try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
             activeColor = activeTpl.defaultColor;
-            activeFont = 'bold';
+            activeFont = 'auto';
             studioPaperHost.innerHTML = activeTpl.html;
             const sheet = studioPaperHost.querySelector('.social-canvas');
             applyStyleToSheet(sheet, activeColor, activeFont);
