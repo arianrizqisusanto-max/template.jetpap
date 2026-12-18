@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Stickers &amp; Motion — Free Editable GIF &amp; Video Templates | Jetpap</title>
+    <meta name="description" content="9 free animated cartoon stickers, motion promo cards, and creator badges. Customize text, colors, speed & transparent background live in your browser and export Animated GIF, WebM Video, or PNG — zero signup, no watermarks.">
+    <link rel="canonical" href="https://template.jetpap.com/animated-stickers">
+    <meta property="og:title" content="Animated Stickers & Motion — Free Editable GIF Templates | Jetpap">
+    <meta property="og:description" content="Customize animated cartoon stickers, promos & YouTube badges live and export transparent GIF or 60fps Video instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://template.jetpap.com/animated-stickers">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --muted: #64748b;
+            --border: rgba(15, 23, 42, 0.08);
+            --brand-orange: #ee4d2d;
+            --brand-blue: #2563eb;
+            --brand-purple: #9333ea;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background:
+                radial-gradient(circle at 8% 0%, rgba(147, 51, 234, 0.07), transparent 32%),
+                radial-gradient(circle at 92% 0%, rgba(238, 77, 45, 0.06), transparent 32%),
+                var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Slim Navbar matching jetpap.com */
+        .navbar {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1240px; margin: 0 auto; padding: 0.35rem 1.5rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+        }
+        .nav-left { display: flex; align-items: center; gap: 0.65rem; }
+        .brand {
+            display: inline-flex; align-items: center; gap: 0.45rem;
+            text-decoration: none; font-family: 'Outfit', sans-serif;
+            font-weight: 900; font-size: 1.95rem; line-height: 1; color: var(--ink); letter-spacing: -0.03em;
+        }
+        .brand-orange { color: var(--brand-orange); }
+        .brand-pill {
+            font-family: 'Inter', sans-serif; font-size: 0.74rem; font-weight: 800; line-height: 1;
+            text-transform: uppercase; letter-spacing: 0.06em; color: var(--brand-blue);
+            background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.22rem 0.55rem; border-radius: 6px;
+        }
+        .nav-sep { color: #cbd5e1; font-size: 1.05rem; }
+        .nav-crumb { font-size: 0.96rem; font-weight: 700; color: #334155; }
+        .nav-actions { display: flex; align-items: center; gap: 0.45rem; }
+        .nav-btn {
+            display: inline-flex; align-items: center; gap: 0.38rem;
+            padding: 0.42rem 0.95rem; border-radius: 8px; border: 1px solid var(--border);
+            background: #ffffff; color: var(--ink); font-size: 0.88rem; font-weight: 700;
+            line-height: 1.1; text-decoration: none; transition: all 0.18s ease;
+        }
+        .nav-btn:hover { border-color: rgba(147, 51, 234, 0.4); color: var(--brand-purple); transform: translateY(-1px); }
+        .nav-btn.primary { background: #faf5ff; border-color: #e9d5ff; color: #7e22ce; }
+
+        /* Page Bar */
+        .page-bar {
+            max-width: 1240px; width: 100%; margin: 0 auto;
+            padding: 1rem 1.5rem 0.75rem;
+            display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem;
+        }
+        .page-bar-title { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+        .page-bar h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.35rem, 2.3vw, 1.8rem); font-weight: 900; letter-spacing: -0.025em; line-height: 1.15; }
+        .page-bar-hint { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
+        .filter-pills { display: flex; flex-wrap: wrap; gap: 0.38rem; }
+        .filter-pill {
+            border: 1px solid var(--border); background: #ffffff; color: #475569;
+            font-family: inherit; font-size: 0.78rem; font-weight: 700;
+            padding: 0.36rem 0.78rem; border-radius: 999px; cursor: pointer;
+            transition: all 0.16s ease; display: inline-flex; align-items: center; gap: 0.35rem;
+        }
+        .filter-pill:hover { border-color: #d8b4fe; color: var(--brand-purple); }
+        .filter-pill.active { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+        .filter-count { font-size: 0.68rem; opacity: 0.78; }
+
+        /* Gallery */
+        main { flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; padding: 0.25rem 1.5rem 2.5rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+        @media (max-width: 980px) { .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 620px) { .gallery-grid { grid-template-columns: 1fr; } .nav-sep, .nav-crumb { display: none; } }
+
+        .tpl-showcase-card {
+            background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
+            box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease; cursor: pointer;
+        }
+        .tpl-showcase-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(15, 23, 42, 0.11); border-color: rgba(147, 51, 234, 0.42); }
+
+        .thumb-stage {
+            position: relative; height: 280px;
+            background-color: #f1f5f9;
+            background-image:
+                linear-gradient(45deg, #e2e8f0 25%, transparent 25%),
+                linear-gradient(-45deg, #e2e8f0 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #e2e8f0 75%),
+                linear-gradient(-45deg, transparent 75%, #e2e8f0 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+            display: flex; align-items: center; justify-content: center; overflow: hidden;
+        }
+        .thumb-canvas {
+            width: 248px; height: 248px; border-radius: 14px;
+            display: block;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.16);
+        }
+        .thumb-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 50%, rgba(15,23,42,0.58) 100%);
+            display: flex; align-items: flex-end; justify-content: center; padding-bottom: 14px;
+            opacity: 0; transition: opacity 0.2s ease;
+        }
+        .tpl-showcase-card:hover .thumb-overlay { opacity: 1; }
+        .thumb-cta-pill {
+            background: #ffffff; color: #0f172a; font-weight: 800; font-size: 0.8rem;
+            padding: 0.45rem 1rem; border-radius: 999px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            display: inline-flex; align-items: center; gap: 0.4rem;
+        }
+        .thumb-cat-badge {
+            position: absolute; top: 10px; left: 10px; font-size: 0.65rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.52rem; border-radius: 6px;
+            background: rgba(15, 23, 42, 0.84); color: #ffffff; backdrop-filter: blur(4px);
+        }
+        .thumb-live-dot {
+            position: absolute; top: 10px; right: 10px; font-size: 0.65rem; font-weight: 800;
+            padding: 0.18rem 0.5rem; border-radius: 6px; background: #faf5ff; color: #7e22ce; border: 1px solid #d8b4fe;
+            display: inline-flex; align-items: center; gap: 0.3rem;
+        }
+        .thumb-live-dot::before {
+            content: ''; width: 6px; height: 6px; border-radius: 50%; background: #9333ea;
+            animation: pulseDot 1.4s infinite;
+        }
+        @keyframes pulseDot { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.75); } }
+
+        .card-foot {
+            padding: 0.8rem 1rem; display: flex; align-items: center; justify-content: space-between;
+            gap: 0.65rem; border-top: 1px solid rgba(15, 23, 42, 0.06);
+        }
+        .card-foot-info { min-width: 0; }
+        .card-foot h2 { font-family: 'Outfit', sans-serif; font-size: 0.96rem; font-weight: 800; color: var(--ink); line-height: 1.2; }
+        .card-foot p { font-size: 0.76rem; color: var(--muted); margin-top: 0.16rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .card-use-btn {
+            flex-shrink: 0; border: 1px solid #e9d5ff; background: #faf5ff; color: #7e22ce;
+            font-family: inherit; font-size: 0.76rem; font-weight: 800; padding: 0.36rem 0.72rem;
+            border-radius: 8px; cursor: pointer; transition: all 0.16s ease;
+        }
+        .tpl-showcase-card:hover .card-use-btn { background: var(--brand-purple); border-color: var(--brand-purple); color: #ffffff; }
+
+        /* =========================================================
+           MOTION STUDIO MODAL
+           ========================================================= */
+        .studio-overlay {
+            position: fixed; inset: 0; z-index: 9999;
+            background: rgba(15, 23, 42, 0.86); backdrop-filter: blur(8px);
+            display: none; flex-direction: column;
+        }
+        .studio-overlay.active { display: flex; }
+        .studio-topbar {
+            background: #0f172a; color: #ffffff; padding: 0.55rem 1.15rem;
+            display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .studio-left { display: flex; align-items: center; gap: 0.65rem; }
+        .studio-title { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 800; }
+        .studio-tip {
+            font-size: 0.74rem; color: #e9d5ff; background: rgba(147, 51, 234, 0.25);
+            border: 1px solid rgba(192, 132, 252, 0.4); padding: 0.18rem 0.58rem; border-radius: 999px; font-weight: 600;
+        }
+        .studio-actions { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+        .studio-btn {
+            border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.09); color: #ffffff;
+            font-family: inherit; font-size: 0.8rem; font-weight: 700; padding: 0.42rem 0.82rem; border-radius: 8px;
+            cursor: pointer; display: inline-flex; align-items: center; gap: 0.38rem; transition: all 0.15s ease;
+        }
+        .studio-btn:hover { background: rgba(255, 255, 255, 0.18); }
+        .studio-btn:disabled { opacity: 0.6; cursor: wait; }
+        .studio-btn.gif { background: linear-gradient(135deg, #9333ea, #ec4899); border-color: transparent; }
+        .studio-btn.vid { background: linear-gradient(135deg, #2563eb, #4f46e5); border-color: transparent; }
+        .studio-btn.png { background: linear-gradient(135deg, #10b981, #059669); border-color: transparent; }
+        .studio-btn.close-btn { background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.45); color: #fecaca; }
+        .studio-btn.close-btn:hover { background: #dc2626; color: #ffffff; }
+
+        .studio-workspace {
+            flex: 1; overflow: auto;
+            display: grid; grid-template-columns: 1fr 340px;
+            gap: 1.5rem; max-width: 1080px; width: 100%; margin: 0 auto;
+            padding: 1.5rem 1.25rem 2.5rem; align-items: center;
+        }
+        @media (max-width: 860px) {
+            .studio-workspace { grid-template-columns: 1fr; align-items: start; }
+        }
+        .studio-stage-wrap {
+            display: flex; flex-direction: column; align-items: center; gap: 0.85rem;
+        }
+        .studio-canvas-frame {
+            padding: 14px; border-radius: 22px;
+            background-color: #1e293b;
+            background-image:
+                linear-gradient(45deg, #334155 25%, transparent 25%),
+                linear-gradient(-45deg, #334155 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #334155 75%),
+                linear-gradient(-45deg, transparent 75%, #334155 75%);
+            background-size: 24px 24px;
+            background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+            box-shadow: 0 28px 60px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+        }
+        #studio-canvas {
+            width: min(480px, 84vw); height: min(480px, 84vw);
+            display: block; border-radius: 14px;
+        }
+        .stage-meta {
+            font-size: 0.78rem; color: #94a3b8; font-weight: 600;
+            display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; justify-content: center;
+        }
+        .stage-meta span { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+        .studio-panel {
+            background: #ffffff; border-radius: 18px; padding: 1.25rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+            display: flex; flex-direction: column; gap: 1rem;
+        }
+        .panel-group label {
+            display: block; font-size: 0.72rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.08em; color: #475569; margin-bottom: 0.38rem;
+        }
+        .panel-input {
+            width: 100%; border: 1.5px solid #e2e8f0; border-radius: 10px;
+            padding: 0.58rem 0.78rem; font-size: 0.9rem; font-weight: 600;
+            font-family: inherit; color: #0f172a; outline: none; transition: border-color 0.15s ease;
+        }
+        .panel-input:focus { border-color: var(--brand-purple); box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.12); }
+        .swatch-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .swatch {
+            width: 28px; height: 28px; border-radius: 50%; border: 3px solid transparent;
+            cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+        }
+        .swatch:hover { transform: scale(1.12); }
+        .swatch.active { border-color: #0f172a; transform: scale(1.12); }
+
+        .seg-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+        .seg-row.two { grid-template-columns: 1fr 1fr; }
+        .seg-btn {
+            border: 1.5px solid #e2e8f0; background: #f8fafc; color: #475569;
+            font-family: inherit; font-size: 0.78rem; font-weight: 700;
+            padding: 0.45rem 0.4rem; border-radius: 9px; cursor: pointer; transition: all 0.15s ease;
+        }
+        .seg-btn.active { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+
+        .export-note {
+            background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 10px;
+            padding: 0.7rem 0.85rem; font-size: 0.75rem; color: #6b21a8; line-height: 1.5;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed; top: 68px; right: 20px; z-index: 10050;
+            background: #0f172a; color: #ffffff; padding: 0.6rem 1.05rem; border-radius: 10px;
+            font-size: 0.84rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+            display: none; align-items: center; gap: 0.48rem;
+        }
+        .toast.show { display: flex; }
+
+        footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
+        footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <a href="/" class="brand">
+                    <span>JET<span class="brand-orange">PAP</span></span>
+                    <span class="brand-pill">Templates</span>
+                </a>
+                <span class="nav-sep">/</span>
+                <span class="nav-crumb">Animated Stickers &amp; Motion</span>
+            </div>
+            <div class="nav-actions">
+                <a href="/" class="nav-btn"><i class="fa-solid fa-table-cells-large"></i> All Kits</a>
+                <a href="https://jetpap.com" class="nav-btn primary"><i class="fa-solid fa-bolt"></i> Jetpap Tools</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-bar">
+        <div class="page-bar-title">
+            <h1>Animated Stickers &amp; Motion</h1>
+            <span class="page-bar-hint">Live moving cartoons, promos &amp; creator badges &rarr; edit text &amp; export GIF, Video or Transparent PNG</span>
+        </div>
+        <div class="filter-pills" id="filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(9)</span></button>
+            <button type="button" class="filter-pill" data-cat="sticker">Cartoon Stickers <span class="filter-count">(4)</span></button>
+            <button type="button" class="filter-pill" data-cat="motion">Motion Promos <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill" data-cat="creator">Creator Badges <span class="filter-count">(2)</span></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="gallery-grid" id="gallery-grid"></div>
+    </main>
+
+    <!-- Interactive Motion Studio Modal -->
+    <div id="studio-overlay" class="studio-overlay" role="dialog" aria-modal="true" aria-label="Animated Sticker & Motion Studio">
+        <div class="studio-topbar">
+            <div class="studio-left">
+                <span class="studio-title" id="studio-title">Motion Studio</span>
+                <span class="studio-tip"><i class="fa-solid fa-film"></i> Live 60fps Canvas &bull; Seamless Loop</span>
+            </div>
+            <div class="studio-actions">
+                <button type="button" class="studio-btn" id="studio-play-btn"><i class="fa-solid fa-pause"></i> Pause</button>
+                <button type="button" class="studio-btn" id="studio-reset-btn"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                <button type="button" class="studio-btn png" id="studio-png-btn"><i class="fa-solid fa-image"></i> PNG</button>
+                <button type="button" class="studio-btn vid" id="studio-vid-btn"><i class="fa-solid fa-video"></i> Video</button>
+                <button type="button" class="studio-btn gif" id="studio-gif-btn"><i class="fa-solid fa-wand-magic-sparkles"></i> Download GIF</button>
+                <button type="button" class="studio-btn close-btn" id="studio-close-btn" aria-label="Close Studio"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+
+        <div class="studio-workspace">
+            <div class="studio-stage-wrap">
+                <div class="studio-canvas-frame">
+                    <canvas id="studio-canvas" width="600" height="600"></canvas>
+                </div>
+                <div class="stage-meta">
+                    <span><i class="fa-solid fa-expand"></i> 600 &times; 600 px</span>
+                    <span><i class="fa-solid fa-repeat"></i> Seamless 3s Loop</span>
+                    <span><i class="fa-solid fa-shield-halved"></i> 100% Browser Export</span>
+                </div>
+            </div>
+
+            <aside class="studio-panel">
+                <div class="panel-group">
+                    <label for="inp-title">Main Text / Reaction</label>
+                    <input id="inp-title" class="panel-input" type="text" maxlength="28" placeholder="HELLO!">
+                </div>
+                <div class="panel-group">
+                    <label for="inp-sub">Subtitle / Tagline</label>
+                    <input id="inp-sub" class="panel-input" type="text" maxlength="38" placeholder="Optional subtitle">
+                </div>
+                <div class="panel-group">
+                    <label>Accent Color</label>
+                    <div class="swatch-row" id="swatch-row">
+                        <button type="button" class="swatch" data-color="#f97316" style="background:#f97316;" aria-label="Tangerine"></button>
+                        <button type="button" class="swatch" data-color="#ec4899" style="background:#ec4899;" aria-label="Hot Pink"></button>
+                        <button type="button" class="swatch" data-color="#2563eb" style="background:#2563eb;" aria-label="Electric Blue"></button>
+                        <button type="button" class="swatch" data-color="#10b981" style="background:#10b981;" aria-label="Mint Emerald"></button>
+                        <button type="button" class="swatch" data-color="#9333ea" style="background:#9333ea;" aria-label="Purple"></button>
+                        <button type="button" class="swatch" data-color="#ef4444" style="background:#ef4444;" aria-label="Bright Red"></button>
+                        <button type="button" class="swatch" data-color="#eab308" style="background:#eab308;" aria-label="Sunny Yellow"></button>
+                    </div>
+                </div>
+                <div class="panel-group">
+                    <label>Background Mode</label>
+                    <div class="seg-row two" id="bg-mode-row">
+                        <button type="button" class="seg-btn active" data-bg="card"><i class="fa-solid fa-square"></i> Card BG</button>
+                        <button type="button" class="seg-btn" data-bg="transparent"><i class="fa-solid fa-chess-board"></i> Transparent</button>
+                    </div>
+                </div>
+                <div class="panel-group">
+                    <label>Animation Speed</label>
+                    <div class="seg-row" id="speed-row">
+                        <button type="button" class="seg-btn" data-speed="0.7">Slow</button>
+                        <button type="button" class="seg-btn active" data-speed="1">Normal</button>
+                        <button type="button" class="seg-btn" data-speed="1.5">Fast</button>
+                    </div>
+                </div>
+                <div class="export-note">
+                    <strong><i class="fa-solid fa-circle-info"></i> Ready to share:</strong> Export <strong>Animated GIF</strong> (supports transparent stickers for WhatsApp, Discord &amp; Telegram) or <strong>WebM Video</strong> for Reels &amp; TikTok.
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+
+    <footer>
+        &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        const STORAGE_PREFIX = 'jetpap_tpl_anim_v1_';
+
+        /* =========================================================
+           PURE-JS ANIMATED GIF89a ENCODER (Supports Transparency!)
+           6x6x6 Web-Safe Cube (216) + 39 Extra Grays/Pastels + Index 255 Transparent
+           ========================================================= */
+        const GifEncoder = (function () {
+            const palette = new Uint8Array(256 * 3);
+            let pi = 0;
+            // 0..215: 6x6x6 RGB color cube
+            for (let r = 0; r < 6; r++) {
+                for (let g = 0; g < 6; g++) {
+                    for (let b = 0; b < 6; b++) {
+                        palette[pi++] = Math.round(r * 51);
+                        palette[pi++] = Math.round(g * 51);
+                        palette[pi++] = Math.round(b * 51);
+                    }
+                }
+            }
+            // 216..254: 39 smooth grayscale ramp entries for clean antialiasing & ink
+            for (let i = 0; i < 39; i++) {
+                const v = Math.round((i / 38) * 255);
+                palette[pi++] = v;
+                palette[pi++] = v;
+                palette[pi++] = v;
+            }
+            // 255: transparent chroma slot
+            palette[255 * 3] = 0;
+            palette[255 * 3 + 1] = 255;
+            palette[255 * 3 + 2] = 0;
+
+            function rgbaToIndexed(rgba, width, height) {
+                const out = new Uint8Array(width * height);
+                for (let i = 0, p = 0; i < out.length; i++, p += 4) {
+                    const a = rgba[p + 3];
+                    if (a < 96) {
+                        out[i] = 255;
+                        continue;
+                    }
+                    const r = rgba[p], g = rgba[p + 1], b = rgba[p + 2];
+                    // If near-grayscale, use smooth gray ramp 216..254
+                    const maxC = Math.max(r, g, b);
+                    const minC = Math.min(r, g, b);
+                    if (maxC - minC <= 12) {
+                        const gray = Math.round((r + g + b) / 3);
+                        out[i] = 216 + Math.round((gray / 255) * 38);
+                    } else {
+                        const ri = Math.round(r / 51);
+                        const gi = Math.round(g / 51);
+                        const bi = Math.round(b / 51);
+                        out[i] = ri * 36 + gi * 6 + bi;
+                    }
+                }
+                return out;
+            }
+
+            function lzwEncode(indices, minCodeSize) {
+                const clearCode = 1 << minCodeSize;
+                const eoiCode = clearCode + 1;
+                const out = [];
+                let subBlock = [];
+                let curByte = 0;
+                let curBit = 0;
+
+                function flushSubBlock() {
+                    if (subBlock.length > 0) {
+                        out.push(subBlock.length);
+                        for (let i = 0; i < subBlock.length; i++) out.push(subBlock[i]);
+                        subBlock = [];
+                    }
+                }
+
+                function writeBits(code, size) {
+                    curByte |= (code << curBit);
+                    curBit += size;
+                    while (curBit >= 8) {
+                        subBlock.push(curByte & 0xff);
+                        if (subBlock.length === 255) flushSubBlock();
+                        curByte >>= 8;
+                        curBit -= 8;
+                    }
+                }
+
+                let codeSize = minCodeSize + 1;
+                let nextCode = eoiCode + 1;
+                let dict = new Map();
+
+                function resetDict() {
+                    dict = new Map();
+                    codeSize = minCodeSize + 1;
+                    nextCode = eoiCode + 1;
+                }
+
+                writeBits(clearCode, codeSize);
+                let prefix = indices[0];
+
+                for (let i = 1; i < indices.length; i++) {
+                    const k = indices[i];
+                    const key = (prefix << 8) | k;
+                    const found = dict.get(key);
+                    if (found !== undefined) {
+                        prefix = found;
+                    } else {
+                        writeBits(prefix, codeSize);
+                        if (nextCode < 4096) {
+                            dict.set(key, nextCode++);
+                            if (nextCode > (1 << codeSize) && codeSize < 12) {
+                                codeSize++;
+                            }
+                        } else {
+                            writeBits(clearCode, codeSize);
+                            resetDict();
+                        }
+                        prefix = k;
+                    }
+                }
+                writeBits(prefix, codeSize);
+                writeBits(eoiCode, codeSize);
+                if (curBit > 0) subBlock.push(curByte & 0xff);
+                flushSubBlock();
+                out.push(0); // block terminator
+                return out;
+            }
+
+            function encode(framesRGBA, width, height, delayCs, transparent) {
+                const bytes = [];
+                function pushStr(s) { for (let i = 0; i < s.length; i++) bytes.push(s.charCodeAt(i)); }
+                function push16(v) { bytes.push(v & 0xff, (v >> 8) & 0xff); }
+
+                // Header
+                pushStr('GIF89a');
+                // Logical Screen Descriptor
+                push16(width);
+                push16(height);
+                bytes.push(0xf7); // GCT flag=1, color res=7, sort=0, size=7 (256 colors)
+                bytes.push(transparent ? 255 : 0); // bg color index
+                bytes.push(0); // pixel aspect ratio
+
+                // Global Color Table (768 bytes)
+                for (let i = 0; i < palette.length; i++) bytes.push(palette[i]);
+
+                // NETSCAPE2.0 Infinite Loop Application Extension
+                bytes.push(0x21, 0xff, 0x0b);
+                pushStr('NETSCAPE2.0');
+                bytes.push(0x03, 0x01, 0x00, 0x00, 0x00);
+
+                // Frames
+                for (let f = 0; f < framesRGBA.length; f++) {
+                    const indexed = rgbaToIndexed(framesRGBA[f], width, height);
+                    // Graphic Control Extension
+                    bytes.push(0x21, 0xf9, 0x04);
+                    // Disposal method 2 (restore to bg) if transparent, else 1; transparent flag bit 0
+                    bytes.push(transparent ? 0x09 : 0x04);
+                    push16(delayCs);
+                    bytes.push(transparent ? 255 : 0);
+                    bytes.push(0x00);
+
+                    // Image Descriptor
+                    bytes.push(0x2c);
+                    push16(0);
+                    push16(0);
+                    push16(width);
+                    push16(height);
+                    bytes.push(0x00); // no local color table
+
+                    // Image Data (LZW min code size = 8)
+                    bytes.push(8);
+                    const lzw = lzwEncode(indexed, 8);
+                    for (let j = 0; j < lzw.length; j++) bytes.push(lzw[j]);
+                }
+
+                bytes.push(0x3b); // GIF Trailer
+                return new Uint8Array(bytes);
+            }
+
+            return { encode };
+        })();
+
+        /* =========================================================
+           CANVAS DRAWING HELPERS (Crisp Vector Cartoons & Motion)
+           ========================================================= */
+        const TAU = Math.PI * 2;
+
+        function roundRectPath(ctx, x, y, w, h, r) {
+            const rr = Math.min(r, w / 2, h / 2);
+            ctx.beginPath();
+            ctx.moveTo(x + rr, y);
+            ctx.arcTo(x + w, y, x + w, y + h, rr);
+            ctx.arcTo(x + w, y + h, x, y + h, rr);
+            ctx.arcTo(x, y + h, x, y, rr);
+            ctx.arcTo(x, y, x + w, y, rr);
+            ctx.closePath();
+        }
+
+        function drawHeart(ctx, x, y, size, color, alpha) {
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.translate(x, y);
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.moveTo(0, size * 0.3);
+            ctx.bezierCurveTo(-size, -size * 0.35, -size * 0.55, -size * 1.15, 0, -size * 0.45);
+            ctx.bezierCurveTo(size * 0.55, -size * 1.15, size, -size * 0.35, 0, size * 0.3);
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function drawStar(ctx, cx, cy, spikes, outerR, innerR, color, strokeColor, lineWidth) {
+            ctx.save();
+            ctx.beginPath();
+            let rot = -Math.PI / 2;
+            const step = Math.PI / spikes;
+            for (let i = 0; i < spikes; i++) {
+                ctx.lineTo(cx + Math.cos(rot) * outerR, cy + Math.sin(rot) * outerR);
+                rot += step;
+                ctx.lineTo(cx + Math.cos(rot) * innerR, cy + Math.sin(rot) * innerR);
+                rot += step;
+            }
+            ctx.closePath();
+            if (color) { ctx.fillStyle = color; ctx.fill(); }
+            if (strokeColor) { ctx.strokeStyle = strokeColor; ctx.lineWidth = lineWidth || 4; ctx.lineJoin = 'round'; ctx.stroke(); }
+            ctx.restore();
+        }
+
+        function drawStickerText(ctx, text, x, y, size, fill, stroke, strokeW) {
+            if (!text) return;
+            ctx.save();
+            ctx.font = `900 ${size}px 'Fredoka', 'Outfit', sans-serif`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.lineJoin = 'round';
+            if (stroke) {
+                ctx.strokeStyle = stroke;
+                ctx.lineWidth = strokeW || 12;
+                ctx.strokeText(text, x, y, 520);
+            }
+            ctx.fillStyle = fill;
+            ctx.fillText(text, x, y, 520);
+            ctx.restore();
+        }
+
+        function drawBgCard(ctx, bg, colorTop, colorBot) {
+            if (bg === 'transparent') return;
+            const g = ctx.createLinearGradient(0, 0, 600, 600);
+            g.addColorStop(0, colorTop);
+            g.addColorStop(1, colorBot);
+            ctx.fillStyle = g;
+            roundRectPath(ctx, 0, 0, 600, 600, 36);
+            ctx.fill();
+        }
+
+        function hexShade(hex, amt) {
+            const c = hex.replace('#', '');
+            const num = parseInt(c, 16);
+            const r = Math.max(0, Math.min(255, ((num >> 16) & 255) + amt));
+            const g = Math.max(0, Math.min(255, ((num >> 8) & 255) + amt));
+            const b = Math.max(0, Math.min(255, (num & 255) + amt));
+            return `rgb(${r},${g},${b})`;
+        }
+
+        /* =========================================================
+           9 ANIMATED TEMPLATES (All seamlessly loop p in [0, 1))
+           ========================================================= */
+        const TEMPLATES = [
+            {
+                id: 'anim-cat-wave',
+                name: 'Happy Cat Waving',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Blinking cartoon cat waving paw with floating hearts & speech bubble.',
+                defaultTitle: 'HELLO!',
+                defaultSub: 'Have an awesome day',
+                defaultColor: '#f97316',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fff7ed', '#ffedd5');
+                    const bob = Math.sin(p * TAU * 2) * 8;
+                    const blink = (p > 0.44 && p < 0.50) || (p > 0.88 && p < 0.93);
+                    const wave = Math.sin(p * TAU * 4) * 0.42;
+
+                    // Soft ground shadow
+                    ctx.save();
+                    ctx.fillStyle = 'rgba(15,23,42,0.12)';
+                    ctx.beginPath();
+                    ctx.ellipse(300, 496, 130 - bob * 0.6, 18, 0, 0, TAU);
+                    ctx.fill();
+                    ctx.restore();
+
+                    // Floating hearts
+                    for (let i = 0; i < 3; i++) {
+                        const hp = (p + i * 0.33) % 1;
+                        const hx = 125 + i * 180 + Math.sin(hp * TAU) * 18;
+                        const hy = 250 - hp * 150;
+                        const ha = Math.sin(hp * Math.PI);
+                        drawHeart(ctx, hx, hy, 18 + (i % 2) * 5, i === 1 ? '#fb7185' : '#f43f5e', ha * 0.9);
+                    }
+
+                    // Cartoon Cat Group
+                    ctx.save();
+                    ctx.translate(300, 345 + bob);
+
+                    // Tail wagging
+                    ctx.save();
+                    ctx.translate(92, 62);
+                    ctx.rotate(Math.sin(p * TAU * 2) * 0.25);
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 28;
+                    ctx.lineCap = 'round';
+                    ctx.beginPath();
+                    ctx.moveTo(0, 0);
+                    ctx.quadraticCurveTo(60, -25, 48, -82);
+                    ctx.stroke();
+                    ctx.strokeStyle = cfg.color;
+                    ctx.lineWidth = 16;
+                    ctx.stroke();
+                    ctx.restore();
+
+                    // Body
+                    ctx.fillStyle = cfg.color;
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    roundRectPath(ctx, -96, 12, 192, 128, 70);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // White belly patch
+                    ctx.fillStyle = '#fff7ed';
+                    ctx.beginPath();
+                    ctx.ellipse(0, 86, 56, 44, 0, 0, TAU);
+                    ctx.fill();
+
+                    // Ears
+                    [-1, 1].forEach(dir => {
+                        ctx.save();
+                        ctx.rotate(dir * (Math.sin(p * TAU * 2) * 0.04));
+                        ctx.fillStyle = cfg.color;
+                        ctx.strokeStyle = '#0f172a';
+                        ctx.lineWidth = 8;
+                        ctx.beginPath();
+                        ctx.moveTo(dir * 34, -85);
+                        ctx.lineTo(dir * 92, -148);
+                        ctx.lineTo(dir * 102, -46);
+                        ctx.closePath();
+                        ctx.fill();
+                        ctx.stroke();
+                        ctx.fillStyle = '#fda4af';
+                        ctx.beginPath();
+                        ctx.moveTo(dir * 52, -88);
+                        ctx.lineTo(dir * 84, -124);
+                        ctx.lineTo(dir * 88, -64);
+                        ctx.closePath();
+                        ctx.fill();
+                        ctx.restore();
+                    });
+
+                    // Head
+                    ctx.fillStyle = cfg.color;
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    ctx.beginPath();
+                    ctx.ellipse(0, -34, 112, 92, 0, 0, TAU);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Forehead stripes
+                    ctx.fillStyle = hexShade(cfg.color, -38);
+                    [-24, 0, 24].forEach((sx, idx) => {
+                        roundRectPath(ctx, sx - 6, -122 + (idx === 1 ? 0 : 6), 12, idx === 1 ? 30 : 22, 6);
+                        ctx.fill();
+                    });
+
+                    // Rosy cheeks
+                    ctx.fillStyle = 'rgba(251, 113, 133, 0.55)';
+                    ctx.beginPath(); ctx.ellipse(-62, -16, 18, 11, 0, 0, TAU); ctx.fill();
+                    ctx.beginPath(); ctx.ellipse(62, -16, 18, 11, 0, 0, TAU); ctx.fill();
+
+                    // Eyes
+                    ctx.fillStyle = '#0f172a';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 6;
+                    ctx.lineCap = 'round';
+                    [-42, 42].forEach(ex => {
+                        if (blink) {
+                            ctx.beginPath();
+                            ctx.arc(ex, -36, 13, 0.1 * Math.PI, 0.9 * Math.PI);
+                            ctx.stroke();
+                        } else {
+                            ctx.beginPath(); ctx.arc(ex, -40, 14, 0, TAU); ctx.fill();
+                            ctx.fillStyle = '#ffffff';
+                            ctx.beginPath(); ctx.arc(ex - 4, -45, 5, 0, TAU); ctx.fill();
+                            ctx.fillStyle = '#0f172a';
+                        }
+                    });
+
+                    // Cute nose & w-mouth
+                    ctx.fillStyle = '#fb7185';
+                    ctx.beginPath();
+                    ctx.moveTo(-9, -22); ctx.lineTo(9, -22); ctx.lineTo(0, -12); ctx.closePath();
+                    ctx.fill();
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 5;
+                    ctx.beginPath();
+                    ctx.arc(-11, -10, 11, 0.1 * Math.PI, 0.9 * Math.PI);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.arc(11, -10, 11, 0.1 * Math.PI, 0.9 * Math.PI);
+                    ctx.stroke();
+
+                    // Waving Left Paw
+                    ctx.save();
+                    ctx.translate(-86, 48);
+                    ctx.rotate(-0.65 + wave);
+                    ctx.fillStyle = cfg.color;
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    roundRectPath(ctx, -22, -62, 44, 72, 22);
+                    ctx.fill();
+                    ctx.stroke();
+                    ctx.fillStyle = '#fda4af';
+                    ctx.beginPath(); ctx.arc(0, -40, 10, 0, TAU); ctx.fill();
+                    ctx.restore();
+
+                    ctx.restore();
+
+                    // Speech Bubble Top
+                    ctx.save();
+                    const sc = 1 + Math.sin(p * TAU * 2) * 0.04;
+                    ctx.translate(300, 104);
+                    ctx.scale(sc, sc);
+                    ctx.fillStyle = '#ffffff';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 7;
+                    roundRectPath(ctx, -185, -46, 370, 86, 42);
+                    ctx.fill();
+                    ctx.stroke();
+                    drawStickerText(ctx, cfg.title, 0, -2, 46, cfg.color, '#0f172a', 6);
+                    ctx.restore();
+
+                    if (cfg.sub) {
+                        drawStickerText(ctx, cfg.sub, 300, 548, 28, '#ffffff', '#0f172a', 8);
+                    }
+                }
+            },
+            {
+                id: 'anim-coffee',
+                name: 'Smiling Coffee Cup',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Kawaii takeaway coffee cup bouncing with animated rising steam curls.',
+                defaultTitle: 'COFFEE TIME!',
+                defaultSub: 'Fueling up...',
+                defaultColor: '#9333ea',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#faf5ff', '#f3e8ff');
+                    const bounce = Math.abs(Math.sin(p * TAU * 2));
+                    const squashX = 1 + (1 - bounce) * 0.06;
+                    const squashY = 1 - (1 - bounce) * 0.05;
+                    const blink = p > 0.58 && p < 0.65;
+
+                    // Rising Steam Curls
+                    ctx.save();
+                    for (let i = -1; i <= 1; i++) {
+                        const sp = (p + (i + 1) * 0.28) % 1;
+                        const sx = 300 + i * 54;
+                        const sy = 205 - sp * 95;
+                        ctx.globalAlpha = Math.sin(sp * Math.PI) * 0.85;
+                        ctx.strokeStyle = '#ffffff';
+                        ctx.lineWidth = 12;
+                        ctx.lineCap = 'round';
+                        ctx.beginPath();
+                        ctx.moveTo(sx, sy + 28);
+                        ctx.quadraticCurveTo(sx + Math.sin(sp * TAU) * 18, sy, sx - Math.sin(sp * TAU) * 12, sy - 26);
+                        ctx.stroke();
+                        ctx.strokeStyle = '#94a3b8';
+                        ctx.lineWidth = 5;
+                        ctx.stroke();
+                    }
+                    ctx.restore();
+
+                    // Shadow
+                    ctx.fillStyle = 'rgba(15,23,42,0.14)';
+                    ctx.beginPath();
+                    ctx.ellipse(300, 488, 108 - bounce * 18, 16, 0, 0, TAU);
+                    ctx.fill();
+
+                    // Cup body
+                    ctx.save();
+                    ctx.translate(300, 472 - bounce * 26);
+                    ctx.scale(squashX, squashY);
+
+                    // Cup trapezoid
+                    ctx.fillStyle = '#ffffff';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    ctx.lineJoin = 'round';
+                    ctx.beginPath();
+                    ctx.moveTo(-104, -220);
+                    ctx.lineTo(104, -220);
+                    ctx.lineTo(78, 0);
+                    ctx.lineTo(-78, 0);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Colored Sleeve
+                    ctx.fillStyle = cfg.color;
+                    ctx.beginPath();
+                    ctx.moveTo(-98, -162);
+                    ctx.lineTo(98, -162);
+                    ctx.lineTo(87, -56);
+                    ctx.lineTo(-87, -56);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Lid
+                    ctx.fillStyle = '#f8fafc';
+                    roundRectPath(ctx, -116, -248, 232, 34, 14);
+                    ctx.fill();
+                    ctx.stroke();
+                    roundRectPath(ctx, -96, -274, 192, 30, 12);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Kawaii Face on Sleeve
+                    ctx.fillStyle = 'rgba(255,255,255,0.35)';
+                    ctx.beginPath(); ctx.ellipse(-48, -96, 15, 9, 0, 0, TAU); ctx.fill();
+                    ctx.beginPath(); ctx.ellipse(48, -96, 15, 9, 0, 0, TAU); ctx.fill();
+
+                    ctx.fillStyle = '#0f172a';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 6;
+                    ctx.lineCap = 'round';
+                    [-34, 34].forEach(ex => {
+                        if (blink) {
+                            ctx.beginPath(); ctx.moveTo(ex - 10, -112); ctx.lineTo(ex + 10, -112); ctx.stroke();
+                        } else {
+                            ctx.beginPath(); ctx.arc(ex, -114, 11, 0, TAU); ctx.fill();
+                            ctx.fillStyle = '#ffffff';
+                            ctx.beginPath(); ctx.arc(ex - 3, -118, 4, 0, TAU); ctx.fill();
+                            ctx.fillStyle = '#0f172a';
+                        }
+                    });
+                    // Happy smile
+                    ctx.beginPath();
+                    ctx.arc(0, -102, 16, 0.15 * Math.PI, 0.85 * Math.PI);
+                    ctx.stroke();
+
+                    ctx.restore();
+
+                    drawStickerText(ctx, cfg.title, 300, 74, 52, cfg.color, '#0f172a', 10);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 548, 28, '#ffffff', '#0f172a', 8);
+                }
+            },
+            {
+                id: 'anim-rocket',
+                name: 'Rocket Blast-Off',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Chunky cartoon rocket launching with flickering flames & passing stars.',
+                defaultTitle: "LET'S GO!",
+                defaultSub: 'To the moon!',
+                defaultColor: '#2563eb',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#0f172a', '#1e1b4b');
+
+                    // Passing star streaks
+                    ctx.save();
+                    for (let i = 0; i < 10; i++) {
+                        const sp = (p + i * 0.17) % 1;
+                        const sx = 60 + ((i * 97) % 480);
+                        const sy = sp * 620;
+                        ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+                        ctx.lineWidth = 3;
+                        ctx.lineCap = 'round';
+                        ctx.beginPath();
+                        ctx.moveTo(sx, sy);
+                        ctx.lineTo(sx - 18, sy + 24);
+                        ctx.stroke();
+                    }
+                    ctx.restore();
+
+                    // Rocket group (tilted 38 deg)
+                    const jitterX = Math.sin(p * TAU * 6) * 4;
+                    const jitterY = Math.cos(p * TAU * 4) * 7;
+                    ctx.save();
+                    ctx.translate(310 + jitterX, 280 + jitterY);
+                    ctx.rotate(0.62);
+
+                    // Animated multi-layer flame
+                    const flameLen = 78 + Math.sin(p * TAU * 8) * 24;
+                    ctx.fillStyle = '#f97316';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 7;
+                    ctx.beginPath();
+                    ctx.moveTo(-34, 88);
+                    ctx.quadraticCurveTo(0, 88 + flameLen * 1.35, 34, 88);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.stroke();
+
+                    ctx.fillStyle = '#fde047';
+                    ctx.beginPath();
+                    ctx.moveTo(-18, 88);
+                    ctx.quadraticCurveTo(0, 88 + flameLen * 0.85, 18, 88);
+                    ctx.closePath();
+                    ctx.fill();
+
+                    // Left & Right Fins
+                    ctx.fillStyle = cfg.color;
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    ctx.lineJoin = 'round';
+                    [-1, 1].forEach(dir => {
+                        ctx.beginPath();
+                        ctx.moveTo(dir * 52, 24);
+                        ctx.lineTo(dir * 102, 92);
+                        ctx.lineTo(dir * 46, 86);
+                        ctx.closePath();
+                        ctx.fill();
+                        ctx.stroke();
+                    });
+
+                    // Rocket Hull
+                    ctx.fillStyle = '#f8fafc';
+                    ctx.beginPath();
+                    ctx.moveTo(0, -138);
+                    ctx.bezierCurveTo(72, -62, 68, 38, 48, 88);
+                    ctx.lineTo(-48, 88);
+                    ctx.bezierCurveTo(-68, 38, -72, -62, 0, -138);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Nose Cone
+                    ctx.save();
+                    ctx.clip();
+                    ctx.fillStyle = cfg.color;
+                    ctx.fillRect(-80, -150, 160, 76);
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    ctx.beginPath(); ctx.moveTo(-80, -74); ctx.lineTo(80, -74); ctx.stroke();
+                    ctx.restore();
+
+                    // Window
+                    ctx.fillStyle = '#38bdf8';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    ctx.beginPath(); ctx.arc(0, -12, 32, 0, TAU); ctx.fill(); ctx.stroke();
+                    ctx.fillStyle = 'rgba(255,255,255,0.65)';
+                    ctx.beginPath(); ctx.arc(-10, -22, 9, 0, TAU); ctx.fill();
+
+                    ctx.restore();
+
+                    const pop = 1 + Math.sin(p * TAU * 2) * 0.05;
+                    ctx.save();
+                    ctx.translate(300, 494);
+                    ctx.scale(pop, pop);
+                    drawStickerText(ctx, cfg.title, 0, 0, 62, '#fde047', '#0f172a', 12);
+                    ctx.restore();
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 554, 26, '#ffffff', '#0f172a', 7);
+                }
+            },
+            {
+                id: 'anim-wow-pop',
+                name: 'Pop-Art Starburst WOW',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Comic-book rotating starburst with elastic bouncing pop-art text.',
+                defaultTitle: 'WOW!',
+                defaultSub: 'SO GOOD!',
+                defaultColor: '#ec4899',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fef08a', '#fde047');
+
+                    // Rotating outer starburst
+                    ctx.save();
+                    ctx.translate(300, 290);
+                    ctx.rotate(p * TAU * 0.25);
+                    drawStar(ctx, 0, 0, 14, 245, 178, cfg.color, '#0f172a', 9);
+                    ctx.restore();
+
+                    // Counter-rotating inner burst
+                    ctx.save();
+                    ctx.translate(300, 290);
+                    ctx.rotate(-p * TAU * 0.25);
+                    drawStar(ctx, 0, 0, 10, 176, 130, '#ffffff', '#0f172a', 8);
+                    ctx.restore();
+
+                    // Popping comic sparks around
+                    for (let i = 0; i < 6; i++) {
+                        const ang = (i / 6) * TAU + p * TAU * 0.5;
+                        const dist = 235 + Math.sin(p * TAU * 3 + i) * 18;
+                        drawStar(ctx, 300 + Math.cos(ang) * dist, 290 + Math.sin(ang) * dist, 4, 20, 7, '#fde047', '#0f172a', 4);
+                    }
+
+                    // Elastic bouncing comic text
+                    const bounce = 1 + Math.sin(p * TAU * 3) * 0.1;
+                    const tilt = Math.sin(p * TAU * 2) * 0.08;
+                    ctx.save();
+                    ctx.translate(300, 286);
+                    ctx.rotate(tilt);
+                    ctx.scale(bounce, bounce);
+                    drawStickerText(ctx, cfg.title, 5, 8, 92, '#0f172a', '#0f172a', 14);
+                    drawStickerText(ctx, cfg.title, 0, 0, 92, '#fde047', '#0f172a', 14);
+                    ctx.restore();
+
+                    if (cfg.sub) {
+                        ctx.save();
+                        ctx.translate(300, 526);
+                        ctx.rotate(-0.04);
+                        ctx.fillStyle = '#0f172a';
+                        roundRectPath(ctx, -150, -30, 300, 56, 16);
+                        ctx.fill();
+                        drawStickerText(ctx, cfg.sub, 0, -1, 30, '#ffffff', null, 0);
+                        ctx.restore();
+                    }
+                }
+            },
+            {
+                id: 'anim-bday-cake',
+                name: 'Dancing Birthday Cake',
+                cat: 'motion',
+                catLabel: 'Motion Greeting',
+                desc: 'Kawaii frosted birthday cake dancing with flickering candles & confetti.',
+                defaultTitle: 'HAPPY BDAY!',
+                defaultSub: 'Make a wish!',
+                defaultColor: '#ec4899',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fdf2f8', '#fce7f3');
+
+                    // Falling confetti loop
+                    const confColors = ['#f43f5e', '#f59e0b', '#3b82f6', '#10b981', '#a855f7'];
+                    for (let i = 0; i < 18; i++) {
+                        const cp = (p + i * 0.13) % 1;
+                        const cx = 40 + ((i * 83) % 520) + Math.sin(cp * TAU + i) * 20;
+                        const cy = cp * 620 - 10;
+                        ctx.save();
+                        ctx.translate(cx, cy);
+                        ctx.rotate(cp * TAU * 2 + i);
+                        ctx.fillStyle = confColors[i % confColors.length];
+                        ctx.fillRect(-7, -4, 14, 8);
+                        ctx.restore();
+                    }
+
+                    // Dancing cake
+                    const sway = Math.sin(p * TAU * 2) * 0.06;
+                    const hop = Math.abs(Math.sin(p * TAU * 2)) * 16;
+
+                    ctx.fillStyle = 'rgba(15,23,42,0.12)';
+                    ctx.beginPath(); ctx.ellipse(300, 474, 145 - hop * 0.6, 18, 0, 0, TAU); ctx.fill();
+
+                    ctx.save();
+                    ctx.translate(300, 458 - hop);
+                    ctx.rotate(sway);
+
+                    // Plate
+                    ctx.fillStyle = '#ffffff';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 7;
+                    ctx.beginPath(); ctx.ellipse(0, 0, 142, 22, 0, 0, TAU); ctx.fill(); ctx.stroke();
+
+                    // Bottom tier
+                    ctx.fillStyle = '#fde68a';
+                    roundRectPath(ctx, -116, -98, 232, 98, 18);
+                    ctx.fill(); ctx.stroke();
+
+                    // Bottom frosting drip
+                    ctx.fillStyle = cfg.color;
+                    ctx.beginPath();
+                    ctx.moveTo(-116, -98);
+                    ctx.lineTo(116, -98);
+                    ctx.lineTo(116, -68);
+                    for (let x = 116; x >= -116; x -= 38) {
+                        ctx.quadraticCurveTo(x - 19, -46, x - 38, -68);
+                    }
+                    ctx.closePath();
+                    ctx.fill(); ctx.stroke();
+
+                    // Top tier
+                    ctx.fillStyle = '#fffbeb';
+                    roundRectPath(ctx, -78, -172, 156, 76, 16);
+                    ctx.fill(); ctx.stroke();
+
+                    // Top frosting
+                    ctx.fillStyle = cfg.color;
+                    roundRectPath(ctx, -82, -178, 164, 30, 14);
+                    ctx.fill(); ctx.stroke();
+
+                    // 3 Candles + flickering flames
+                    [-42, 0, 42].forEach((cx, idx) => {
+                        ctx.fillStyle = idx === 1 ? '#38bdf8' : '#a855f7';
+                        ctx.strokeStyle = '#0f172a';
+                        ctx.lineWidth = 5;
+                        roundRectPath(ctx, cx - 9, -228, 18, 52, 6);
+                        ctx.fill(); ctx.stroke();
+
+                        const flicker = Math.sin(p * TAU * 6 + idx * 2) * 3;
+                        ctx.fillStyle = '#f97316';
+                        ctx.beginPath();
+                        ctx.ellipse(cx + flicker * 0.5, -246, 11, 18, flicker * 0.04, 0, TAU);
+                        ctx.fill();
+                        ctx.fillStyle = '#fde047';
+                        ctx.beginPath();
+                        ctx.ellipse(cx + flicker * 0.4, -243, 6, 10, 0, 0, TAU);
+                        ctx.fill();
+                    });
+
+                    // Cute smiling face on cake
+                    ctx.fillStyle = '#0f172a';
+                    ctx.beginPath(); ctx.arc(-32, -124, 9, 0, TAU); ctx.fill();
+                    ctx.beginPath(); ctx.arc(32, -124, 9, 0, TAU); ctx.fill();
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 5;
+                    ctx.lineCap = 'round';
+                    ctx.beginPath(); ctx.arc(0, -120, 14, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+
+                    ctx.restore();
+
+                    drawStickerText(ctx, cfg.title, 300, 74, 54, cfg.color, '#0f172a', 10);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 546, 28, '#ffffff', '#0f172a', 8);
+                }
+            },
+            {
+                id: 'anim-flash-sale',
+                name: 'Flash Sale Kinetic Promo',
+                cat: 'motion',
+                catLabel: 'Motion Promo',
+                desc: 'Rotating sunburst, pulsing discount badge & glossy light sweep for ads.',
+                defaultTitle: '50% OFF',
+                defaultSub: 'FLASH SALE • TODAY ONLY',
+                defaultColor: '#ef4444',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, cfg.color, hexShade(cfg.color, -55));
+
+                    // Rotating sunburst rays
+                    ctx.save();
+                    ctx.translate(300, 300);
+                    ctx.rotate(p * TAU * 0.25);
+                    ctx.fillStyle = 'rgba(255,255,255,0.12)';
+                    for (let i = 0; i < 12; i++) {
+                        ctx.beginPath();
+                        ctx.moveTo(0, 0);
+                        ctx.arc(0, 0, 440, (i * 2) * (Math.PI / 12), (i * 2 + 1) * (Math.PI / 12));
+                        ctx.closePath();
+                        ctx.fill();
+                    }
+                    ctx.restore();
+
+                    // Pulsing yellow tag badge
+                    const pulse = 1 + Math.sin(p * TAU * 3) * 0.06;
+                    ctx.save();
+                    ctx.translate(300, 275);
+                    ctx.scale(pulse, pulse);
+                    ctx.rotate(Math.sin(p * TAU * 2) * 0.04);
+                    ctx.fillStyle = '#0f172a';
+                    roundRectPath(ctx, -225, -96, 450, 192, 30);
+                    ctx.fill();
+
+                    ctx.fillStyle = '#fde047';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    roundRectPath(ctx, -235, -106, 450, 192, 30);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Glossy sheen sweep across badge
+                    ctx.save();
+                    ctx.clip();
+                    const sweepX = -320 + ((p * 2) % 1) * 760;
+                    ctx.fillStyle = 'rgba(255,255,255,0.5)';
+                    ctx.beginPath();
+                    ctx.moveTo(sweepX, -130);
+                    ctx.lineTo(sweepX + 65, -130);
+                    ctx.lineTo(sweepX + 15, 130);
+                    ctx.lineTo(sweepX - 50, 130);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.restore();
+
+                    drawStickerText(ctx, cfg.title, -10, -8, 90, '#0f172a', null, 0);
+                    ctx.restore();
+
+                    // Top lightning tag
+                    ctx.save();
+                    ctx.fillStyle = '#0f172a';
+                    roundRectPath(ctx, 165, 62, 270, 50, 25);
+                    ctx.fill();
+                    drawStickerText(ctx, 'LIMITED TIME', 300, 88, 24, '#fde047', null, 0);
+                    ctx.restore();
+
+                    // Bottom sub banner
+                    if (cfg.sub) {
+                        const subY = 478 + Math.sin(p * TAU * 2) * 6;
+                        ctx.fillStyle = '#ffffff';
+                        ctx.strokeStyle = '#0f172a';
+                        ctx.lineWidth = 7;
+                        roundRectPath(ctx, 76, subY - 36, 448, 72, 36);
+                        ctx.fill(); ctx.stroke();
+                        drawStickerText(ctx, cfg.sub, 300, subY + 1, 28, '#0f172a', null, 0);
+                    }
+                }
+            },
+            {
+                id: 'anim-congrats',
+                name: 'Jumping Trophy Congrats',
+                cat: 'motion',
+                catLabel: 'Motion Celebration',
+                desc: 'Cheerful bouncing golden trophy with orbiting stars & celebration ribbon.',
+                defaultTitle: 'CONGRATS!',
+                defaultSub: 'You crushed it!',
+                defaultColor: '#eab308',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#1e1b4b', '#312e81');
+
+                    // Orbiting sparkling stars
+                    for (let i = 0; i < 6; i++) {
+                        const a = (i / 6) * TAU + p * TAU * 0.5;
+                        const rx = 300 + Math.cos(a) * 195;
+                        const ry = 270 + Math.sin(a) * 145;
+                        const sz = 16 + Math.sin(p * TAU * 3 + i) * 6;
+                        drawStar(ctx, rx, ry, 5, sz, sz * 0.45, i % 2 ? '#fde047' : '#38bdf8', '#0f172a', 3);
+                    }
+
+                    const jump = Math.abs(Math.sin(p * TAU * 2)) * 28;
+                    ctx.fillStyle = 'rgba(0,0,0,0.28)';
+                    ctx.beginPath(); ctx.ellipse(300, 460, 100 - jump * 0.7, 15, 0, 0, TAU); ctx.fill();
+
+                    ctx.save();
+                    ctx.translate(300, 320 - jump);
+                    ctx.rotate(Math.sin(p * TAU * 2) * 0.06);
+
+                    // Handles
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 24;
+                    ctx.beginPath(); ctx.arc(-88, -58, 36, 0.5 * Math.PI, 1.5 * Math.PI); ctx.stroke();
+                    ctx.beginPath(); ctx.arc(88, -58, 36, -0.5 * Math.PI, 0.5 * Math.PI); ctx.stroke();
+                    ctx.strokeStyle = cfg.color;
+                    ctx.lineWidth = 12;
+                    ctx.beginPath(); ctx.arc(-88, -58, 36, 0.5 * Math.PI, 1.5 * Math.PI); ctx.stroke();
+                    ctx.beginPath(); ctx.arc(88, -58, 36, -0.5 * Math.PI, 0.5 * Math.PI); ctx.stroke();
+
+                    // Pedestal
+                    ctx.fillStyle = '#0f172a';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    roundRectPath(ctx, -64, 72, 128, 42, 10);
+                    ctx.fill(); ctx.stroke();
+                    ctx.fillStyle = cfg.color;
+                    roundRectPath(ctx, -20, 12, 40, 64, 8);
+                    ctx.fill(); ctx.stroke();
+
+                    // Cup body
+                    ctx.fillStyle = cfg.color;
+                    ctx.beginPath();
+                    ctx.moveTo(-92, -124);
+                    ctx.lineTo(92, -124);
+                    ctx.bezierCurveTo(92, 18, 45, 34, 0, 34);
+                    ctx.bezierCurveTo(-45, 34, -92, 18, -92, -124);
+                    ctx.closePath();
+                    ctx.fill(); ctx.stroke();
+
+                    // Kawaii smiling face on trophy
+                    ctx.fillStyle = '#0f172a';
+                    ctx.beginPath(); ctx.arc(-28, -54, 10, 0, TAU); ctx.fill();
+                    ctx.beginPath(); ctx.arc(28, -54, 10, 0, TAU); ctx.fill();
+                    ctx.fillStyle = '#ffffff';
+                    ctx.beginPath(); ctx.arc(-31, -58, 3.5, 0, TAU); ctx.fill();
+                    ctx.beginPath(); ctx.arc(25, -58, 3.5, 0, TAU); ctx.fill();
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 6;
+                    ctx.lineCap = 'round';
+                    ctx.beginPath(); ctx.arc(0, -46, 16, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+
+                    ctx.restore();
+
+                    drawStickerText(ctx, cfg.title, 300, 82, 60, '#fde047', '#0f172a', 12);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 536, 30, '#ffffff', '#0f172a', 8);
+                }
+            },
+            {
+                id: 'anim-subscribe',
+                name: 'Subscribe & Bell Click',
+                cat: 'creator',
+                catLabel: 'Creator Badge',
+                desc: 'Animated YouTube/TikTok button with clicking cursor, ringing bell & burst.',
+                defaultTitle: 'SUBSCRIBE',
+                defaultSub: 'TAP THE BELL!',
+                defaultColor: '#ef4444',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#f8fafc', '#e2e8f0');
+
+                    // Click phase: cursor moves in [0..0.35], clicks at 0.38, bell rings [0.42..0.85]
+                    const clicked = p >= 0.38 && p < 0.88;
+                    const press = (p >= 0.35 && p < 0.43) ? 0.92 : 1;
+
+                    // Button pill
+                    ctx.save();
+                    ctx.translate(300, 280);
+                    ctx.scale(press, press);
+
+                    ctx.fillStyle = 'rgba(15,23,42,0.14)';
+                    roundRectPath(ctx, -225, -62, 450, 140, 70);
+                    ctx.fill();
+
+                    ctx.fillStyle = clicked ? '#0f172a' : cfg.color;
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 8;
+                    roundRectPath(ctx, -230, -72, 460, 140, 70);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    // Text inside button
+                    const label = clicked ? (cfg.title + 'D ✓') : cfg.title;
+                    drawStickerText(ctx, label, -38, 2, 46, '#ffffff', null, 0);
+
+                    // Ringing Bell inside right side
+                    ctx.save();
+                    ctx.translate(152, 0);
+                    const ring = clicked ? Math.sin(p * TAU * 10) * 0.28 : 0;
+                    ctx.rotate(ring);
+                    ctx.fillStyle = '#fde047';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 6;
+                    ctx.beginPath();
+                    ctx.arc(0, -10, 22, Math.PI, 0);
+                    ctx.lineTo(28, 22);
+                    ctx.lineTo(-28, 22);
+                    ctx.closePath();
+                    ctx.fill(); ctx.stroke();
+                    ctx.beginPath(); ctx.arc(0, 26, 8, 0, TAU); ctx.fill(); ctx.stroke();
+
+                    if (clicked) {
+                        ctx.strokeStyle = '#fde047';
+                        ctx.lineWidth = 5;
+                        ctx.lineCap = 'round';
+                        ctx.beginPath(); ctx.arc(0, -4, 38, -0.35, 0.35); ctx.stroke();
+                        ctx.beginPath(); ctx.arc(0, -4, 38, Math.PI - 0.35, Math.PI + 0.35); ctx.stroke();
+                    }
+                    ctx.restore();
+                    ctx.restore();
+
+                    // Celebration spark burst right after click
+                    if (p >= 0.38 && p < 0.72) {
+                        const bp = (p - 0.38) / 0.34;
+                        for (let i = 0; i < 8; i++) {
+                            const a = (i / 8) * TAU;
+                            const d = 60 + bp * 150;
+                            ctx.save();
+                            ctx.globalAlpha = 1 - bp;
+                            drawStar(ctx, 300 + Math.cos(a) * d, 280 + Math.sin(a) * d, 4, 18, 7, i % 2 ? '#fde047' : cfg.color, '#0f172a', 3);
+                            ctx.restore();
+                        }
+                    }
+
+                    // Animated Cartoon Cursor Pointer
+                    let cx = 480, cy = 480;
+                    if (p < 0.35) {
+                        const t = p / 0.35;
+                        const ease = 1 - Math.pow(1 - t, 3);
+                        cx = 480 - ease * 155;
+                        cy = 480 - ease * 165;
+                    } else if (p < 0.85) {
+                        cx = 325;
+                        cy = 315 + (p < 0.43 ? 8 : 0);
+                    } else {
+                        const t = (p - 0.85) / 0.15;
+                        cx = 325 + t * 155;
+                        cy = 315 + t * 165;
+                    }
+                    ctx.save();
+                    ctx.translate(cx, cy);
+                    ctx.fillStyle = '#ffffff';
+                    ctx.strokeStyle = '#0f172a';
+                    ctx.lineWidth = 6;
+                    ctx.lineJoin = 'round';
+                    ctx.beginPath();
+                    ctx.moveTo(0, 0);
+                    ctx.lineTo(0, 56);
+                    ctx.lineTo(15, 42);
+                    ctx.lineTo(28, 66);
+                    ctx.lineTo(39, 60);
+                    ctx.lineTo(26, 36);
+                    ctx.lineTo(44, 34);
+                    ctx.closePath();
+                    ctx.fill(); ctx.stroke();
+                    ctx.restore();
+
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 122, 34, cfg.color, '#0f172a', 8);
+                }
+            },
+            {
+                id: 'anim-live-now',
+                name: 'LIVE NOW Radar & Audio',
+                cat: 'creator',
+                catLabel: 'Creator Badge',
+                desc: 'Broadcast alert with pulsing radar rings, blinking dot & dancing audio bars.',
+                defaultTitle: 'LIVE NOW',
+                defaultSub: 'Join the stream!',
+                defaultColor: '#ef4444',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#0f172a', '#1e293b');
+
+                    // Expanding radar rings
+                    for (let i = 0; i < 3; i++) {
+                        const rp = (p + i * 0.33) % 1;
+                        ctx.save();
+                        ctx.globalAlpha = (1 - rp) * 0.55;
+                        ctx.strokeStyle = cfg.color;
+                        ctx.lineWidth = 6;
+                        ctx.beginPath();
+                        ctx.arc(300, 240, 70 + rp * 190, 0, TAU);
+                        ctx.stroke();
+                        ctx.restore();
+                    }
+
+                    // Main LIVE pill
+                    ctx.save();
+                    const pulse = 1 + Math.sin(p * TAU * 2) * 0.04;
+                    ctx.translate(300, 240);
+                    ctx.scale(pulse, pulse);
+                    ctx.fillStyle = cfg.color;
+                    ctx.strokeStyle = '#ffffff';
+                    ctx.lineWidth = 6;
+                    roundRectPath(ctx, -190, -60, 380, 120, 60);
+                    ctx.fill(); ctx.stroke();
+
+                    // Blinking white recording dot
+                    const dotAlpha = 0.4 + 0.6 * Math.abs(Math.sin(p * TAU * 3));
+                    ctx.save();
+                    ctx.globalAlpha = dotAlpha;
+                    ctx.fillStyle = '#ffffff';
+                    ctx.beginPath(); ctx.arc(-132, 0, 18, 0, TAU); ctx.fill();
+                    ctx.restore();
+
+                    drawStickerText(ctx, cfg.title, 22, 2, 54, '#ffffff', null, 0);
+                    ctx.restore();
+
+                    // Dancing Audio Equalizer Bars
+                    const barCount = 9;
+                    const barW = 24, gap = 14;
+                    const startX = 300 - ((barCount * barW + (barCount - 1) * gap) / 2);
+                    for (let i = 0; i < barCount; i++) {
+                        const h = 22 + Math.abs(Math.sin(p * TAU * 3 + i * 0.85)) * 78;
+                        ctx.fillStyle = i % 2 === 0 ? cfg.color : '#38bdf8';
+                        roundRectPath(ctx, startX + i * (barW + gap), 448 - h, barW, h, 12);
+                        ctx.fill();
+                    }
+
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 520, 30, '#ffffff', '#0f172a', 8);
+                }
+            }
+        ];
+
+        /* =========================================================
+           GALLERY + STUDIO STATE & ANIMATION LOOP
+           ========================================================= */
+        const galleryGrid = document.getElementById('gallery-grid');
+        const filterPills = document.querySelectorAll('#filter-pills .filter-pill');
+        const studioOverlay = document.getElementById('studio-overlay');
+        const studioTitle = document.getElementById('studio-title');
+        const studioCanvas = document.getElementById('studio-canvas');
+        const studioCtx = studioCanvas.getContext('2d');
+        const inpTitle = document.getElementById('inp-title');
+        const inpSub = document.getElementById('inp-sub');
+        const swatches = document.querySelectorAll('#swatch-row .swatch');
+        const bgBtns = document.querySelectorAll('#bg-mode-row .seg-btn');
+        const speedBtns = document.querySelectorAll('#speed-row .seg-btn');
+        const playBtn = document.getElementById('studio-play-btn');
+        const toastEl = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-msg');
+
+        let activeFilter = 'all';
+        let activeTpl = null;
+        let activeCfg = null;
+        let isPlaying = true;
+        let studioPhase = 0;
+        let lastTs = 0;
+        let thumbEntries = [];
+        let toastTimer = null;
+
+        function showToast(msg) {
+            toastMsg.textContent = msg;
+            toastEl.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+        }
+
+        function loadCfg(tpl) {
+            const def = {
+                title: tpl.defaultTitle,
+                sub: tpl.defaultSub,
+                color: tpl.defaultColor,
+                bg: 'card',
+                speed: 1
+            };
+            try {
+                const raw = localStorage.getItem(STORAGE_PREFIX + tpl.id);
+                return raw ? Object.assign(def, JSON.parse(raw)) : def;
+            } catch (_) { return def; }
+        }
+
+        function saveCfg() {
+            if (!activeTpl || !activeCfg) return;
+            try {
+                localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify(activeCfg));
+            } catch (_) {}
+        }
+
+        function renderGallery() {
+            const list = activeFilter === 'all' ? TEMPLATES : TEMPLATES.filter(t => t.cat === activeFilter);
+            galleryGrid.innerHTML = '';
+            thumbEntries = [];
+
+            list.forEach(tpl => {
+                const cfg = loadCfg(tpl);
+                const card = document.createElement('article');
+                card.className = 'tpl-showcase-card';
+                card.innerHTML = `
+                    <div class="thumb-stage">
+                        <canvas class="thumb-canvas" width="300" height="300"></canvas>
+                        <span class="thumb-cat-badge">${tpl.catLabel}</span>
+                        <span class="thumb-live-dot">LIVE</span>
+                        <div class="thumb-overlay">
+                            <span class="thumb-cta-pill"><i class="fa-solid fa-wand-magic-sparkles"></i> Edit &amp; Export GIF</span>
+                        </div>
+                    </div>
+                    <div class="card-foot">
+                        <div class="card-foot-info">
+                            <h2>${tpl.name}</h2>
+                            <p>${tpl.desc}</p>
+                        </div>
+                        <button type="button" class="card-use-btn">Animate</button>
+                    </div>
+                `;
+                const canvas = card.querySelector('.thumb-canvas');
+                const ctx = canvas.getContext('2d');
+                thumbEntries.push({ tpl, cfg, ctx });
+                card.addEventListener('click', () => openStudio(tpl));
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function syncPanelUI() {
+            if (!activeCfg) return;
+            inpTitle.value = activeCfg.title;
+            inpSub.value = activeCfg.sub;
+            swatches.forEach(s => s.classList.toggle('active', s.dataset.color === activeCfg.color));
+            bgBtns.forEach(b => b.classList.toggle('active', b.dataset.bg === activeCfg.bg));
+            speedBtns.forEach(b => b.classList.toggle('active', Number(b.dataset.speed) === Number(activeCfg.speed)));
+        }
+
+        function openStudio(tpl) {
+            activeTpl = tpl;
+            activeCfg = loadCfg(tpl);
+            studioTitle.textContent = tpl.name;
+            isPlaying = true;
+            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i> Pause';
+            syncPanelUI();
+            studioOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeStudio() {
+            saveCfg();
+            studioOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            activeTpl = null;
+            renderGallery();
+        }
+
+        function drawFrame(ctx, size, tpl, phase, cfg) {
+            ctx.save();
+            ctx.clearRect(0, 0, size, size);
+            const scale = size / 600;
+            ctx.scale(scale, scale);
+            tpl.draw(ctx, phase, cfg);
+            ctx.restore();
+        }
+
+        // Single unified animation loop
+        function tick(ts) {
+            if (!lastTs) lastTs = ts;
+            const dt = Math.min(0.1, (ts - lastTs) / 1000);
+            lastTs = ts;
+
+            if (activeTpl && studioOverlay.classList.contains('active')) {
+                if (isPlaying) {
+                    studioPhase = (studioPhase + (dt * (activeCfg.speed || 1)) / 3.0) % 1;
+                }
+                drawFrame(studioCtx, 600, activeTpl, studioPhase, activeCfg);
+            } else {
+                const gPhase = (ts / 3000) % 1;
+                for (let i = 0; i < thumbEntries.length; i++) {
+                    const entry = thumbEntries[i];
+                    drawFrame(entry.ctx, 300, entry.tpl, (gPhase + i * 0.11) % 1, entry.cfg);
+                }
+            }
+            requestAnimationFrame(tick);
+        }
+
+        // Controls wiring
+        filterPills.forEach(btn => btn.addEventListener('click', () => {
+            filterPills.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            activeFilter = btn.dataset.cat;
+            renderGallery();
+        }));
+
+        inpTitle.addEventListener('input', () => { if (activeCfg) { activeCfg.title = inpTitle.value; saveCfg(); } });
+        inpSub.addEventListener('input', () => { if (activeCfg) { activeCfg.sub = inpSub.value; saveCfg(); } });
+
+        swatches.forEach(btn => btn.addEventListener('click', () => {
+            if (!activeCfg) return;
+            activeCfg.color = btn.dataset.color;
+            swatches.forEach(s => s.classList.toggle('active', s === btn));
+            saveCfg();
+        }));
+
+        bgBtns.forEach(btn => btn.addEventListener('click', () => {
+            if (!activeCfg) return;
+            activeCfg.bg = btn.dataset.bg;
+            bgBtns.forEach(b => b.classList.toggle('active', b === btn));
+            saveCfg();
+        }));
+
+        speedBtns.forEach(btn => btn.addEventListener('click', () => {
+            if (!activeCfg) return;
+            activeCfg.speed = Number(btn.dataset.speed) || 1;
+            speedBtns.forEach(b => b.classList.toggle('active', b === btn));
+            saveCfg();
+        }));
+
+        playBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            playBtn.innerHTML = isPlaying
+                ? '<i class="fa-solid fa-pause"></i> Pause'
+                : '<i class="fa-solid fa-play"></i> Play';
+        });
+
+        document.getElementById('studio-reset-btn').addEventListener('click', () => {
+            if (!activeTpl) return;
+            try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
+            activeCfg = loadCfg(activeTpl);
+            syncPanelUI();
+            showToast('Restored default animation settings.');
+        });
+
+        // 1. Export Transparent PNG Snapshot
+        document.getElementById('studio-png-btn').addEventListener('click', () => {
+            if (!activeTpl || !activeCfg) return;
+            drawFrame(studioCtx, 600, activeTpl, studioPhase, activeCfg);
+            const a = document.createElement('a');
+            a.href = studioCanvas.toDataURL('image/png');
+            a.download = `Jetpap_${activeTpl.id}.png`;
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+            showToast('Crisp 600x600 PNG frame downloaded!');
+        });
+
+        // 2. Export Animated GIF89a (Pure JS, Transparent Support!)
+        document.getElementById('studio-gif-btn').addEventListener('click', async () => {
+            if (!activeTpl || !activeCfg) return;
+            const btn = document.getElementById('studio-gif-btn');
+            const orig = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Rendering GIF...';
+
+            await new Promise(r => setTimeout(r, 30));
+            try {
+                const size = 360; // crisp & lightweight for WhatsApp/Discord/Web
+                const frameCount = 30;
+                const durationSec = 3.0 / (activeCfg.speed || 1);
+                const delayCs = Math.max(3, Math.round((durationSec / frameCount) * 100));
+
+                const off = document.createElement('canvas');
+                off.width = size;
+                off.height = size;
+                const octx = off.getContext('2d', { willReadFrequently: true });
+
+                const frames = [];
+                for (let f = 0; f < frameCount; f++) {
+                    const ph = f / frameCount;
+                    drawFrame(octx, size, activeTpl, ph, activeCfg);
+                    frames.push(octx.getImageData(0, 0, size, size).data);
+                }
+
+                const transparent = activeCfg.bg === 'transparent';
+                const gifBytes = GifEncoder.encode(frames, size, size, delayCs, transparent);
+                const blob = new Blob([gifBytes], { type: 'image/gif' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl.id}.gif`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => {
+                    if (a.parentNode) document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 4000);
+                showToast(`Animated GIF downloaded (${(gifBytes.length / 1024).toFixed(0)} KB)!`);
+            } catch (err) {
+                console.error(err);
+                showToast('GIF export failed — please try Video or PNG.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = orig;
+            }
+        });
+
+        // 3. Export Seamless Video (WebM via MediaRecorder)
+        document.getElementById('studio-vid-btn').addEventListener('click', () => {
+            if (!activeTpl || !activeCfg) return;
+            if (typeof MediaRecorder === 'undefined' || !studioCanvas.captureStream) {
+                showToast('Video recording is not supported in this browser — use Download GIF!');
+                return;
+            }
+            const btn = document.getElementById('studio-vid-btn');
+            const orig = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-circle-dot fa-fade"></i> Recording 3s...';
+
+            const wasPlaying = isPlaying;
+            isPlaying = true;
+            studioPhase = 0;
+
+            const stream = studioCanvas.captureStream(30);
+            const mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9')
+                ? 'video/webm;codecs=vp9'
+                : 'video/webm';
+            const recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 3500000 });
+            const chunks = [];
+            recorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+            recorder.onstop = () => {
+                const blob = new Blob(chunks, { type: 'video/webm' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `Jetpap_${activeTpl.id}.webm`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => {
+                    if (a.parentNode) document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 4000);
+                isPlaying = wasPlaying;
+                btn.disabled = false;
+                btn.innerHTML = orig;
+                showToast('Seamless 600x600 WebM video downloaded!');
+            };
+
+            const durationMs = Math.round((3000 / (activeCfg.speed || 1)));
+            recorder.start();
+            setTimeout(() => { if (recorder.state === 'recording') recorder.stop(); }, durationMs);
+        });
+
+        document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio(); });
+
+        renderGallery();
+        requestAnimationFrame(tick);
+    })();
+    </script>
+</body>
+</html>
