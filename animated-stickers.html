@@ -10,7 +10,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animated Stickers &amp; Motion — Free Editable GIF &amp; Video Templates | Jetpap</title>
-    <meta name="description" content="14 free animated cartoon stickers, motion promo cards, and creator badges. Customize text, colors, speed & transparent background live in your browser and export Animated GIF, WebM Video, or PNG — zero signup, no watermarks.">
+    <meta name="description" content="19 free animated cartoon stickers, motion promo cards, and creator badges. Customize text, colors, speed & transparent background live in your browser and export Animated GIF, WebM Video, or PNG — zero signup, no watermarks.">
     <link rel="canonical" href="https://template.jetpap.com/animated-stickers">
     <meta property="og:title" content="Animated Stickers & Motion — Free Editable GIF Templates | Jetpap">
     <meta property="og:description" content="Customize animated cartoon stickers, promos & YouTube badges live and export transparent GIF or 60fps Video instantly.">
@@ -319,10 +319,10 @@
             <span class="page-bar-hint">Live moving cartoons, promos &amp; creator badges &rarr; edit text &amp; export GIF, Video or Transparent PNG</span>
         </div>
         <div class="filter-pills" id="filter-pills" role="tablist">
-            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(14)</span></button>
-            <button type="button" class="filter-pill" data-cat="sticker">Cartoon Stickers <span class="filter-count">(6)</span></button>
-            <button type="button" class="filter-pill" data-cat="motion">Motion Promos <span class="filter-count">(5)</span></button>
-            <button type="button" class="filter-pill" data-cat="creator">Creator Badges <span class="filter-count">(3)</span></button>
+            <button type="button" class="filter-pill active" data-cat="all">All <span class="filter-count">(19)</span></button>
+            <button type="button" class="filter-pill" data-cat="sticker">Cartoon Stickers <span class="filter-count">(8)</span></button>
+            <button type="button" class="filter-pill" data-cat="motion">Motion Promos <span class="filter-count">(7)</span></button>
+            <button type="button" class="filter-pill" data-cat="creator">Creator Badges <span class="filter-count">(4)</span></button>
         </div>
     </section>
 
@@ -673,7 +673,7 @@
         }
 
         /* =========================================================
-           14 ANIMATED TEMPLATES (All seamlessly loop p in [0, 1))
+           19 ANIMATED TEMPLATES (All seamlessly loop p in [0, 1))
            ========================================================= */
         const TEMPLATES = [
             {
@@ -1828,6 +1828,249 @@
                     ctx.moveTo(0, 0); ctx.lineTo(0, 44); ctx.lineTo(12, 34); ctx.lineTo(20, 54); ctx.lineTo(30, 49); ctx.lineTo(22, 30); ctx.lineTo(38, 30); ctx.closePath();
                     ctx.fill(); ctx.stroke();
                     ctx.restore();
+                }
+            },
+            {
+                id: 'anim-party-popper',
+                name: 'Party Popper Confetti',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Party cone that shakes & blasts rainbow confetti in a never-ending loop.',
+                defaultTitle: 'PARTY!',
+                defaultSub: "Let's celebrate",
+                defaultColor: '#f59e0b',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fdf4ff', '#fae8ff');
+                    const colors = ['#f43f5e', '#3b82f6', '#22c55e', '#fde047', '#a855f7', '#f97316'];
+                    const mx = 290, my = 250;
+                    // confetti
+                    for (let i = 0; i < 26; i++) {
+                        const t = (p + i / 26) % 1;
+                        const e = 1 - Math.pow(1 - t, 3);
+                        const a = -1.7 + ((i * 37) % 26) / 26 * 1.6;
+                        const d = 60 + (i % 5) * 52 + e * 150;
+                        const x = mx + Math.cos(a) * d * 1.2;
+                        const y = my + Math.sin(a) * d + t * t * 130;
+                        ctx.save();
+                        ctx.globalAlpha = 1 - t * t;
+                        ctx.translate(x, y);
+                        ctx.rotate(t * 8 + i);
+                        ctx.fillStyle = colors[i % colors.length];
+                        if (i % 3 === 0) { ctx.beginPath(); ctx.arc(0, 0, 7, 0, TAU); ctx.fill(); }
+                        else ctx.fillRect(-7, -4, 14, 8);
+                        ctx.restore();
+                    }
+                    // cone
+                    const shake = Math.sin(p * TAU * 8) * 0.05;
+                    ctx.save();
+                    ctx.translate(mx - 129, my + 139);
+                    ctx.rotate(Math.PI + 0.75 + shake);
+                    ctx.lineJoin = 'round'; ctx.lineWidth = 8; ctx.strokeStyle = '#0f172a';
+                    ctx.fillStyle = cfg.color;
+                    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-70, 190); ctx.lineTo(70, 190); ctx.closePath(); ctx.fill(); ctx.stroke();
+                    ctx.fillStyle = '#ffffff';
+                    for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(-24 + i * 24, 120 + (i % 2) * 28, 9, 0, TAU); ctx.fill(); }
+                    ctx.fillStyle = '#f43f5e';
+                    roundRectPath(ctx, -84, 176, 168, 30, 12); ctx.fill(); ctx.stroke();
+                    ctx.restore();
+                    drawStickerText(ctx, cfg.title, 300, 495, 72, '#ffffff', '#0f172a', 14);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 558, 26, '#a21caf', null, 0);
+                }
+            },
+            {
+                id: 'anim-fire-streak',
+                name: 'On Fire Streak Flame',
+                cat: 'sticker',
+                catLabel: 'Cartoon Sticker',
+                desc: 'Flickering cartoon flame with rising embers for streaks & hot deals.',
+                defaultTitle: '7 DAY STREAK',
+                defaultSub: "You're on fire!",
+                defaultColor: '#f97316',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#1c1917', '#431407');
+                    // embers
+                    for (let i = 0; i < 9; i++) {
+                        const t = (p + i / 9) % 1;
+                        ctx.save();
+                        ctx.globalAlpha = Math.sin(t * Math.PI);
+                        ctx.fillStyle = i % 2 ? '#fde047' : cfg.color;
+                        ctx.beginPath(); ctx.arc(300 + Math.sin(t * TAU * 2 + i * 2) * (80 + (i % 4) * 25), 420 - t * 340, 5 + (i % 3) * 2, 0, TAU); ctx.fill();
+                        ctx.restore();
+                    }
+                    const flick = 1 + Math.sin(p * TAU * 4) * 0.04;
+                    const sway = Math.sin(p * TAU * 2) * 14;
+                    const drawFlame = (sc, fill, dy) => {
+                        ctx.save();
+                        ctx.translate(300, 270 + dy);
+                        ctx.scale(sc * (2 - flick) * 0.98, sc * flick);
+                        ctx.fillStyle = fill;
+                        ctx.beginPath();
+                        ctx.moveTo(sway, -150);
+                        ctx.bezierCurveTo(60, -80, 110, -20, 100, 50);
+                        ctx.bezierCurveTo(95, 130, 40, 160, 0, 160);
+                        ctx.bezierCurveTo(-40, 160, -95, 130, -100, 50);
+                        ctx.bezierCurveTo(-110, -20, -40, -90, sway, -150);
+                        ctx.closePath(); ctx.fill();
+                        ctx.restore();
+                    };
+                    drawFlame(1, cfg.color, 0);
+                    drawFlame(0.7, '#fde047', 40);
+                    drawFlame(0.4, '#fff7ed', 76);
+                    // eyes
+                    const blink = (p > 0.3 && p < 0.34) || (p > 0.8 && p < 0.84);
+                    ctx.fillStyle = '#0f172a';
+                    ctx.save(); ctx.translate(300, 290);
+                    if (blink) { ctx.fillRect(-46, -2, 24, 6); ctx.fillRect(22, -2, 24, 6); }
+                    else { ctx.beginPath(); ctx.ellipse(-34, 0, 10, 15, 0, 0, TAU); ctx.fill(); ctx.beginPath(); ctx.ellipse(34, 0, 10, 15, 0, 0, TAU); ctx.fill(); }
+                    ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 7; ctx.lineCap = 'round';
+                    ctx.beginPath(); ctx.arc(0, 18, 20, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+                    ctx.restore();
+                    drawStickerText(ctx, cfg.title, 300, 495, 52, '#ffffff', '#7c2d12', 12);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 556, 26, '#fdba74', null, 0);
+                }
+            },
+            {
+                id: 'anim-swing-tag',
+                name: 'Swinging Price Tag',
+                cat: 'motion',
+                catLabel: 'Motion Promo',
+                desc: 'Hanging sale tag that swings on its string with twinkling sparkles.',
+                defaultTitle: 'SALE',
+                defaultSub: 'UP TO 50% OFF',
+                defaultColor: '#ef4444',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fef3c7', '#fde68a');
+                    for (let i = 0; i < 6; i++) {
+                        const tw = 0.5 + 0.5 * Math.sin(p * TAU * 2 + i * 1.1);
+                        const ang = (i / 6) * TAU;
+                        drawStar(ctx, 300 + Math.cos(ang) * 230, 300 + Math.sin(ang) * 220, 4, 6 + tw * 14, 3 + tw * 4, '#ffffff', '#f59e0b', 3);
+                    }
+                    const rot = Math.sin(p * TAU * 2) * 0.22;
+                    ctx.save();
+                    ctx.translate(300, 30);
+                    ctx.rotate(rot);
+                    ctx.lineJoin = 'round';
+                    ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 6;
+                    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 70); ctx.stroke();
+                    ctx.translate(0, 70);
+                    ctx.fillStyle = cfg.color; ctx.lineWidth = 8;
+                    ctx.beginPath();
+                    ctx.moveTo(-60, 0); ctx.lineTo(60, 0); ctx.lineTo(130, 60); ctx.lineTo(130, 400); ctx.lineTo(-130, 400); ctx.lineTo(-130, 60);
+                    ctx.closePath(); ctx.fill(); ctx.stroke();
+                    ctx.fillStyle = '#fef3c7';
+                    ctx.beginPath(); ctx.arc(0, 36, 16, 0, TAU); ctx.fill(); ctx.stroke();
+                    ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 4; ctx.setLineDash([12, 10]);
+                    roundRectPath(ctx, -105, 84, 210, 290, 14); ctx.stroke(); ctx.setLineDash([]);
+                    drawStickerText(ctx, cfg.title, 0, 190, 76, '#ffffff', '#0f172a', 12);
+                    if (cfg.sub) {
+                        ctx.fillStyle = '#ffffff';
+                        roundRectPath(ctx, -92, 262, 184, 62, 14); ctx.fill();
+                        drawStickerText(ctx, cfg.sub, 0, 294, 24, cfg.color, null, 0);
+                    }
+                    ctx.restore();
+                }
+            },
+            {
+                id: 'anim-level-up',
+                name: 'LEVEL UP XP Bar',
+                cat: 'motion',
+                catLabel: 'Motion Promo',
+                desc: 'Game-style XP bar fills up then bursts into a LEVEL UP star explosion.',
+                defaultTitle: 'LEVEL UP!',
+                defaultSub: '+500 XP',
+                defaultColor: '#22c55e',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#1e1b4b', '#4c1d95');
+                    const ease = (t) => t * t * (3 - 2 * t);
+                    const clamp = (t) => Math.max(0, Math.min(1, t));
+                    let fill = clamp(p / 0.6);
+                    if (p > 0.9) fill = 1 - ease((p - 0.9) / 0.1);
+                    const burst = p > 0.6 && p < 0.92 ? (p - 0.6) / 0.32 : 0;
+
+                    // burst rays
+                    if (burst > 0) {
+                        for (let i = 0; i < 10; i++) {
+                            const a = (i / 10) * TAU;
+                            const d = 80 + burst * 190;
+                            ctx.save(); ctx.globalAlpha = 1 - burst;
+                            drawStar(ctx, 300 + Math.cos(a) * d, 230 + Math.sin(a) * d * 0.8, 4, 22, 8, '#fde047', null, 0);
+                            ctx.restore();
+                        }
+                    }
+                    // title
+                    const pop = burst > 0 ? 1 + Math.sin(Math.min(burst * 3, 1) * Math.PI) * 0.22 : 0.85;
+                    ctx.save();
+                    ctx.globalAlpha = burst > 0 || p > 0.9 ? 1 : 0.4;
+                    ctx.translate(300, 230); ctx.scale(pop, pop);
+                    drawStickerText(ctx, cfg.title, 0, 0, 82, '#fde047', '#0f172a', 14);
+                    ctx.restore();
+
+                    // xp bar
+                    ctx.save();
+                    ctx.lineWidth = 6; ctx.strokeStyle = '#ffffff';
+                    ctx.fillStyle = 'rgba(15,23,42,0.7)';
+                    roundRectPath(ctx, 80, 350, 440, 52, 26); ctx.fill(); ctx.stroke();
+                    ctx.save();
+                    roundRectPath(ctx, 80, 350, 440, 52, 26); ctx.clip();
+                    ctx.fillStyle = cfg.color;
+                    ctx.fillRect(80, 350, 440 * fill, 52);
+                    ctx.fillStyle = 'rgba(255,255,255,0.28)';
+                    ctx.fillRect(80, 356, 440 * fill, 12);
+                    ctx.restore();
+                    ctx.restore();
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 470, 36, '#ffffff', '#0f172a', 8);
+                }
+            },
+            {
+                id: 'anim-bell-notify',
+                name: 'Notification Bell Ring',
+                cat: 'creator',
+                catLabel: 'Creator Badge',
+                desc: 'Swinging bell with a pulsing red alert badge — perfect for new post calls.',
+                defaultTitle: 'NEW POST',
+                defaultSub: 'Turn on notifications',
+                defaultColor: '#f59e0b',
+                draw(ctx, p, cfg) {
+                    drawBgCard(ctx, cfg.bg, '#fffbeb', '#fef3c7');
+                    const m = 0.5 + 0.5 * Math.cos(p * TAU);
+                    const rot = Math.sin(p * TAU * 4) * 0.36 * m;
+                    // sound waves
+                    for (let i = 0; i < 2; i++) {
+                        const rp = (p * 2 + i * 0.5) % 1;
+                        ctx.save();
+                        ctx.globalAlpha = (1 - rp) * 0.5 * m;
+                        ctx.strokeStyle = cfg.color; ctx.lineWidth = 6;
+                        ctx.beginPath(); ctx.arc(300, 250, 130 + rp * 90, -0.6, 0.6 - 0.0); ctx.stroke();
+                        ctx.beginPath(); ctx.arc(300, 250, 130 + rp * 90, Math.PI - 0.6, Math.PI + 0.6); ctx.stroke();
+                        ctx.restore();
+                    }
+                    ctx.save();
+                    ctx.translate(300, 150);
+                    ctx.rotate(rot);
+                    ctx.lineJoin = 'round'; ctx.lineWidth = 8; ctx.strokeStyle = '#0f172a';
+                    ctx.fillStyle = cfg.color;
+                    ctx.beginPath(); ctx.arc(0, -4, 14, 0, TAU); ctx.fill(); ctx.stroke();
+                    ctx.translate(0, 80);
+                    ctx.beginPath();
+                    ctx.moveTo(-80, 0); ctx.arc(0, 0, 80, Math.PI, 0);
+                    ctx.lineTo(88, 70); ctx.quadraticCurveTo(95, 100, 120, 110);
+                    ctx.lineTo(-120, 110); ctx.quadraticCurveTo(-95, 100, -88, 70);
+                    ctx.closePath(); ctx.fill(); ctx.stroke();
+                    ctx.fillStyle = 'rgba(255,255,255,0.5)';
+                    ctx.beginPath(); ctx.ellipse(-40, -20, 14, 30, 0.4, 0, TAU); ctx.fill();
+                    ctx.fillStyle = '#0f172a';
+                    ctx.beginPath(); ctx.arc(Math.sin(p * TAU * 4 + 1) * 10 * m, 128, 18, 0, TAU); ctx.fill();
+                    ctx.restore();
+                    // badge
+                    const bs = 1 + Math.sin(p * TAU * 2) * 0.1;
+                    ctx.save();
+                    ctx.translate(385, 150); ctx.scale(bs, bs);
+                    ctx.fillStyle = '#ef4444'; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 6;
+                    ctx.beginPath(); ctx.arc(0, 0, 30, 0, TAU); ctx.fill(); ctx.stroke();
+                    drawStickerText(ctx, '1', 0, 2, 36, '#ffffff', null, 0);
+                    ctx.restore();
+                    drawStickerText(ctx, cfg.title, 300, 462, 66, '#ffffff', '#0f172a', 14);
+                    if (cfg.sub) drawStickerText(ctx, cfg.sub, 300, 535, 28, '#b45309', null, 0);
                 }
             }
         ];
