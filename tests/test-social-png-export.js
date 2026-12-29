@@ -2,9 +2,9 @@
 'use strict';
 
 /**
- * Automated End-to-End Social PNG Export Test (all 9 Social Media templates)
+ * Automated End-to-End Social PNG Export Test (all 14 Social Media templates)
  * Uses Node.js built-ins + local Chrome/Edge headless over DevTools Protocol (CDP).
- * Fails with exit code 1 if ANY of the 9 Social templates fails to download a valid 1440x1440 PNG.
+ * Fails with exit code 1 if ANY of the 14 Social templates fails to download a valid 1440x1440 PNG.
  */
 
 const fs = require('fs');
@@ -23,7 +23,12 @@ const EXPECTED_SOCIAL_IDS = [
     'sm-webinar-promo',
     'sm-editorial-quote',
     'sm-client-review',
-    'sm-we-are-hiring'
+    'sm-we-are-hiring',
+    'sm-podcast-episode',
+    'sm-myth-fact',
+    'sm-giveaway',
+    'sm-stat-spotlight',
+    'sm-team-welcome'
 ];
 
 function findBrowserBinary() {
@@ -219,7 +224,7 @@ async function main() {
         await cdp.send('Page.navigate', { url: `http://127.0.0.1:${port}/social-media` });
         // Wait for gallery cards and html2canvas to be ready
         for (let i = 0; i < 60; i++) {
-            const ready = await cdp.evaluate(`Boolean(document.querySelectorAll('.tpl-showcase-card').length === 9 && typeof window.html2canvas === 'function')`);
+            const ready = await cdp.evaluate(`Boolean(document.querySelectorAll('.tpl-showcase-card').length === 14 && typeof window.html2canvas === 'function')`);
             if (ready) break;
             await sleep(250);
         }
@@ -230,8 +235,8 @@ async function main() {
                 name: (el.querySelector('h2') || {}).textContent || ''
             }))
         `);
-        if (!Array.isArray(cardsInfo) || cardsInfo.length !== 9) {
-            throw new Error(`Expected 9 Social cards, found ${cardsInfo ? cardsInfo.length : 0}`);
+        if (!Array.isArray(cardsInfo) || cardsInfo.length !== 14) {
+            throw new Error(`Expected 14 Social cards, found ${cardsInfo ? cardsInfo.length : 0}`);
         }
 
         console.log(`\nRunning automated 1440x1440 PNG export test across all ${cardsInfo.length} Social templates:\n`);
@@ -256,7 +261,7 @@ async function main() {
             const newErrors = cdp.consoleErrors.slice(errStart);
             if (!downloaded || toastState.isError || newErrors.length > 0) {
                 failed++;
-                console.error(`  FAIL  [${card.idx + 1}/9] ${card.name} — file=${downloaded || 'NONE'} toast="${toastState.text}" errors=${JSON.stringify(newErrors)}`);
+                console.error(`  FAIL  [${card.idx + 1}/14] ${card.name} — file=${downloaded || 'NONE'} toast="${toastState.text}" errors=${JSON.stringify(newErrors)}`);
                 continue;
             }
 
@@ -264,13 +269,13 @@ async function main() {
                 const info = parsePngDimensions(downloaded);
                 if (info.width !== 1440 || info.height !== 1440) {
                     failed++;
-                    console.error(`  FAIL  [${card.idx + 1}/9] ${card.name} — expected 1440x1440, got ${info.width}x${info.height}`);
+                    console.error(`  FAIL  [${card.idx + 1}/14] ${card.name} — expected 1440x1440, got ${info.width}x${info.height}`);
                 } else {
-                    console.log(`  PASS  [${card.idx + 1}/9] ${card.name.padEnd(32)} ${path.basename(downloaded)} (${info.width}x${info.height}, ${(info.size / 1024).toFixed(1)} KB)`);
+                    console.log(`  PASS  [${card.idx + 1}/14] ${card.name.padEnd(32)} ${path.basename(downloaded)} (${info.width}x${info.height}, ${(info.size / 1024).toFixed(1)} KB)`);
                 }
             } catch (parseErr) {
                 failed++;
-                console.error(`  FAIL  [${card.idx + 1}/9] ${card.name} — ${parseErr.message}`);
+                console.error(`  FAIL  [${card.idx + 1}/14] ${card.name} — ${parseErr.message}`);
             }
         }
 
