@@ -1003,7 +1003,7 @@
             if (typeof window.html2canvas !== 'function') {
                 const err = new Error('html2canvas renderer unavailable');
                 console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
-                showToast(`PNG export failed (${tplName}): renderer not loaded yet. Please retry or use Save PDF.`, 'error');
+                showToast(`PNG export failed (${tplName}): renderer not loaded yet. Please retry or click PDF.`, 'error');
                 return;
             }
             const btn = document.getElementById('studio-png-btn');
@@ -1049,7 +1049,7 @@
                 showToast(`${canvas.width}x${canvas.height} PNG downloaded!`, 'success');
             } catch (err) {
                 console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
-                showToast(`PNG export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected renderer error.'} Try Save PDF instead.`, 'error');
+                showToast(`PNG export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected renderer error.'} Try PDF instead.`, 'error');
             } finally {
                 studioPaperHost.style.transform = prevTransform;
                 // Clean up any leaked html2canvas iframe clones if rendering threw mid-way
