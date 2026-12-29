@@ -938,16 +938,19 @@
             z-index: 10050;
             background: #0f172a;
             color: #ffffff;
-            padding: 0.55rem 1rem;
+            padding: 0.65rem 1.05rem;
             border-radius: 10px;
             font-size: 0.82rem;
             font-weight: 600;
             box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             display: none;
             align-items: center;
-            gap: 0.45rem;
+            gap: 0.5rem;
+            max-width: 420px;
         }
         .toast.show { display: flex; }
+        .toast.error { background: #991b1b; border-color: #ef4444; color: #ffffff; }
 
         footer {
             background: #0f172a;
@@ -1057,7 +1060,7 @@
         </div>
     </div>
 
-    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"><i id="toast-icon" class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
 
     <footer>
         &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
@@ -2048,19 +2051,28 @@
         const addRowBtn = document.getElementById('studio-add-row-btn');
         const swatches = document.querySelectorAll('#swatch-row .swatch');
         const toastEl = document.getElementById('toast');
+        const toastIcon = document.getElementById('toast-icon');
         const toastMsg = document.getElementById('toast-msg');
 
         let activeFilter = 'all';
         let activeTpl = null;
         let activeColor = '#059669';
         let activeFont = 'sans';
+        let isDirty = false;
         let toastTimer = null;
 
-        function showToast(msg) {
+        function showToast(msg, type = 'success') {
+            const isError = type === 'error';
+            toastEl.classList.toggle('error', isError);
+            toastEl.setAttribute('role', isError ? 'alert' : 'status');
+            if (toastIcon) {
+                toastIcon.className = isError ? 'fa-solid fa-circle-exclamation' : 'fa-solid fa-circle-check';
+                toastIcon.style.color = isError ? '#fecaca' : '#34d399';
+            }
             toastMsg.textContent = msg;
             toastEl.classList.add('show');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), isError ? 5000 : 2800);
         }
 
         function parseMoney(str) {
@@ -2132,6 +2144,7 @@
             if (!activeTpl) return;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             if (!sheet) return;
+            recalculateSheet(sheet);
             try {
                 localStorage.setItem(STORAGE_PREFIX + activeTpl.id, JSON.stringify({
                     html: sheet.outerHTML,
@@ -2156,6 +2169,7 @@
 
             let saveTimer = null;
             sheet.addEventListener('input', () => {
+                isDirty = true;
                 recalculateSheet(sheet);
                 clearTimeout(saveTimer);
                 saveTimer = setTimeout(saveCurrentState, 300);
@@ -2172,6 +2186,7 @@
                         return;
                     }
                     tr.remove();
+                    isDirty = true;
                     recalculateSheet(sheet);
                     saveCurrentState();
                     showToast('Line item removed.');
@@ -2212,6 +2227,7 @@
                 scaler.innerHTML = saved ? saved.html : tpl.html;
                 const sheet = scaler.querySelector('.a4-sheet');
                 applyStyleToSheet(sheet, saved ? saved.color : tpl.defaultColor, saved ? saved.font : 'sans');
+                recalculateSheet(sheet);
                 scaler.querySelectorAll('[contenteditable]').forEach(n => n.removeAttribute('contenteditable'));
 
                 card.addEventListener('click', () => openStudio(tpl));
@@ -2232,6 +2248,7 @@
             const saved = getSavedState(tpl.id);
             activeColor = saved ? saved.color : tpl.defaultColor;
             activeFont = saved ? saved.font : 'sans';
+            isDirty = false;
 
             studioTitle.textContent = tpl.name;
             studioPaperHost.innerHTML = saved ? saved.html : tpl.html;
@@ -2248,10 +2265,11 @@
         }
 
         function closeStudio() {
-            saveCurrentState();
+            if (isDirty) saveCurrentState();
             studioOverlay.classList.remove('active');
             document.body.style.overflow = '';
             activeTpl = null;
+            isDirty = false;
             renderGallery();
         }
 
@@ -2267,6 +2285,7 @@
         swatches.forEach(btn => {
             btn.addEventListener('click', () => {
                 activeColor = btn.dataset.color;
+                isDirty = true;
                 swatches.forEach(s => s.classList.toggle('active', s === btn));
                 applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
                 saveCurrentState();
@@ -2275,6 +2294,7 @@
 
         studioFontSelect.addEventListener('change', () => {
             activeFont = studioFontSelect.value;
+            isDirty = true;
             applyStyleToSheet(studioPaperHost.querySelector('.a4-sheet'), activeColor, activeFont);
             saveCurrentState();
         });
@@ -2293,6 +2313,7 @@
                 <td class="num amount-cell" data-col="amount">${sym}250.00</td>
             `;
             tbody.appendChild(tr);
+            isDirty = true;
             recalculateSheet(sheet);
             saveCurrentState();
             showToast('New line item row added.');
@@ -2303,6 +2324,7 @@
             try { localStorage.removeItem(STORAGE_PREFIX + activeTpl.id); } catch (_) {}
             activeColor = activeTpl.defaultColor;
             activeFont = 'sans';
+            isDirty = false;
             studioPaperHost.innerHTML = activeTpl.html;
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             applyStyleToSheet(sheet, activeColor, activeFont);
@@ -2315,27 +2337,47 @@
         document.getElementById('studio-copy-btn').addEventListener('click', () => {
             const sheet = studioPaperHost.querySelector('.a4-sheet');
             if (!sheet) return;
+            recalculateSheet(sheet);
             const text = sheet.innerText.replace(/\n{3,}/g, '\n\n').trim();
             navigator.clipboard.writeText(text).then(() => {
                 showToast('Document text copied to clipboard!');
             }).catch(() => {
-                showToast('Unable to copy automatically — select text to copy.');
+                showToast('Unable to copy automatically — select text to copy.', 'error');
             });
         });
 
         document.getElementById('studio-pdf-btn').addEventListener('click', () => {
-            saveCurrentState();
-            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-            const prevTitle = document.title;
-            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
-            window.print();
-            setTimeout(() => { document.title = prevTitle; }, 500);
+            const tplId = activeTpl ? activeTpl.id : 'business';
+            const tplName = activeTpl ? activeTpl.name : 'Document';
+            try {
+                const sheet = studioPaperHost.querySelector('.a4-sheet');
+                if (sheet) recalculateSheet(sheet);
+                if (isDirty) saveCurrentState();
+                if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+                const prevTitle = document.title;
+                if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+                window.print();
+                setTimeout(() => { document.title = prevTitle; }, 500);
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${tplId} format=PDF`, err);
+                showToast(`PDF export failed (${tplName}): ${err && err.message ? err.message : 'Unable to open print dialog.'}`, 'error');
+            }
         });
 
         document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const tplId = activeTpl ? activeTpl.id : 'business';
+            const tplName = activeTpl ? activeTpl.name : 'Document';
             const sheet = studioPaperHost.querySelector('.a4-sheet');
-            if (!sheet || typeof window.html2canvas !== 'function') {
-                showToast('PNG renderer is loading, please try again in a second.');
+            if (!sheet) {
+                const err = new Error('Document sheet not found');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): sheet not ready.`, 'error');
+                return;
+            }
+            if (typeof window.html2canvas !== 'function') {
+                const err = new Error('html2canvas renderer unavailable');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): renderer not loaded yet. Please retry or use Save PDF.`, 'error');
                 return;
             }
             const btn = document.getElementById('studio-png-btn');
@@ -2343,26 +2385,41 @@
             btn.disabled = true;
             btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
             if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            recalculateSheet(sheet);
+            if (isDirty) saveCurrentState();
             const delBtns = sheet.querySelectorAll('.row-del-btn');
             delBtns.forEach(b => b.style.display = 'none');
+            const prevTransform = studioPaperHost.style.transform;
             try {
-                const prevTransform = studioPaperHost.style.transform;
+                if (document.fonts && document.fonts.ready) await document.fonts.ready;
                 studioPaperHost.style.transform = 'none';
-                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
-                studioPaperHost.style.transform = prevTransform;
-                const url = canvas.toDataURL('image/png');
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff', logging: false });
+                if (!canvas || canvas.width <= 0 || canvas.height <= 0) {
+                    throw new Error('Rendered PNG canvas was empty');
+                }
+                const blob = await new Promise((resolve, reject) => {
+                    try {
+                        canvas.toBlob(b => b ? resolve(b) : reject(new Error('Canvas PNG encoding returned null')), 'image/png');
+                    } catch (e) { reject(e); }
+                });
+                const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'template'}.png`;
+                a.download = `Jetpap_${tplId}.png`;
                 document.body.appendChild(a);
                 a.click();
-                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
-                showToast('High-res PNG downloaded!');
+                setTimeout(() => {
+                    if (a.parentNode) document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 5000);
+                showToast('High-res PNG downloaded!', 'success');
             } catch (err) {
-                console.error(err);
-                showToast('PNG export failed — use Save PDF instead.');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected renderer error.'} Use Save PDF instead.`, 'error');
             } finally {
+                studioPaperHost.style.transform = prevTransform;
                 delBtns.forEach(b => b.style.display = '');
+                document.querySelectorAll('iframe.html2canvas-container').forEach(n => { if (n.parentNode) n.parentNode.removeChild(n); });
                 btn.disabled = false;
                 btn.innerHTML = origHtml;
             }

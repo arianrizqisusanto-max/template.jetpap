@@ -288,6 +288,7 @@
             display: none; align-items: center; gap: 0.48rem;
         }
         .toast.show { display: flex; }
+        .toast.error { background: #991b1b; border-color: #ef4444; color: #ffffff; }
 
         footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
         footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
@@ -401,7 +402,7 @@
         </div>
     </div>
 
-    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"><i id="toast-icon" class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
 
     <footer>
         &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
@@ -1591,11 +1592,19 @@
         let thumbEntries = [];
         let toastTimer = null;
 
-        function showToast(msg) {
+        function showToast(msg, type = 'success') {
+            const isError = type === 'error';
+            const toastIcon = document.getElementById('toast-icon');
+            toastEl.classList.toggle('error', isError);
+            toastEl.setAttribute('role', isError ? 'alert' : 'status');
+            if (toastIcon) {
+                toastIcon.className = isError ? 'fa-solid fa-circle-exclamation' : 'fa-solid fa-circle-check';
+                toastIcon.style.color = isError ? '#fecaca' : '#34d399';
+            }
             toastMsg.textContent = msg;
             toastEl.classList.add('show');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), isError ? 5000 : 2800);
         }
 
         function loadCfg(tpl) {
@@ -1761,19 +1770,28 @@
         // 1. Export Transparent PNG Snapshot
         document.getElementById('studio-png-btn').addEventListener('click', () => {
             if (!activeTpl || !activeCfg) return;
-            drawFrame(studioCtx, 600, activeTpl, studioPhase, activeCfg);
-            const a = document.createElement('a');
-            a.href = studioCanvas.toDataURL('image/png');
-            a.download = `Jetpap_${activeTpl.id}.png`;
-            document.body.appendChild(a);
-            a.click();
-            setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
-            showToast('Crisp 600x600 PNG frame downloaded!');
+            try {
+                drawFrame(studioCtx, 600, activeTpl, studioPhase, activeCfg);
+                const dataUrl = studioCanvas.toDataURL('image/png');
+                if (!dataUrl || !dataUrl.startsWith('data:image/png')) throw new Error('Canvas PNG snapshot failed');
+                const a = document.createElement('a');
+                a.href = dataUrl;
+                a.download = `Jetpap_${activeTpl.id}.png`;
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
+                showToast('Crisp 600x600 PNG frame downloaded!', 'success');
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${activeTpl.id} format=PNG`, err);
+                showToast(`PNG export failed (${activeTpl.name}): ${err && err.message ? err.message : 'Unexpected error.'}`, 'error');
+            }
         });
 
         // 2. Export Animated GIF89a (Pure JS, Transparent Support!)
         document.getElementById('studio-gif-btn').addEventListener('click', async () => {
             if (!activeTpl || !activeCfg) return;
+            const tplId = activeTpl.id;
+            const tplName = activeTpl.name;
             const btn = document.getElementById('studio-gif-btn');
             const orig = btn.innerHTML;
             btn.disabled = true;
@@ -1804,17 +1822,17 @@
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = `Jetpap_${activeTpl.id}.gif`;
+                a.download = `Jetpap_${tplId}.gif`;
                 document.body.appendChild(a);
                 a.click();
                 setTimeout(() => {
                     if (a.parentNode) document.body.removeChild(a);
                     URL.revokeObjectURL(url);
                 }, 4000);
-                showToast(`Animated GIF downloaded (${(gifBytes.length / 1024).toFixed(0)} KB)!`);
+                showToast(`Animated GIF downloaded (${(gifBytes.length / 1024).toFixed(0)} KB)!`, 'success');
             } catch (err) {
-                console.error(err);
-                showToast('GIF export failed — please try Video or PNG.');
+                console.error(`[Jetpap Export Error] template=${tplId} format=GIF`, err);
+                showToast(`GIF export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected error.'} Try Video or PNG.`, 'error');
             } finally {
                 btn.disabled = false;
                 btn.innerHTML = orig;
@@ -1824,8 +1842,12 @@
         // 3. Export Seamless Video (WebM via MediaRecorder)
         document.getElementById('studio-vid-btn').addEventListener('click', () => {
             if (!activeTpl || !activeCfg) return;
+            const tplId = activeTpl.id;
+            const tplName = activeTpl.name;
             if (typeof MediaRecorder === 'undefined' || !studioCanvas.captureStream) {
-                showToast('Video recording is not supported in this browser — use Download GIF!');
+                const err = new Error('MediaRecorder or captureStream unsupported in this browser');
+                console.error(`[Jetpap Export Error] template=${tplId} format=WebM`, err);
+                showToast(`WebM export failed (${tplName}): video recording is not supported in this browser — use Download GIF!`, 'error');
                 return;
             }
             const btn = document.getElementById('studio-vid-btn');
@@ -1837,34 +1859,57 @@
             isPlaying = true;
             studioPhase = 0;
 
-            const stream = studioCanvas.captureStream(30);
-            const mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9')
-                ? 'video/webm;codecs=vp9'
-                : 'video/webm';
-            const recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 3500000 });
-            const chunks = [];
-            recorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
-            recorder.onstop = () => {
-                const blob = new Blob(chunks, { type: 'video/webm' });
-                const url = URL.createObjectURL(blob);
-                const a = document.createElement('a');
-                a.href = url;
-                a.download = `Jetpap_${activeTpl.id}.webm`;
-                document.body.appendChild(a);
-                a.click();
-                setTimeout(() => {
-                    if (a.parentNode) document.body.removeChild(a);
-                    URL.revokeObjectURL(url);
-                }, 4000);
+            try {
+                const stream = studioCanvas.captureStream(30);
+                const mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9')
+                    ? 'video/webm;codecs=vp9'
+                    : 'video/webm';
+                const recorder = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 3500000 });
+                const chunks = [];
+                recorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) chunks.push(e.data); };
+                recorder.onerror = (ev) => {
+                    const err = (ev && ev.error) || new Error('MediaRecorder error');
+                    console.error(`[Jetpap Export Error] template=${tplId} format=WebM`, err);
+                    isPlaying = wasPlaying;
+                    btn.disabled = false;
+                    btn.innerHTML = orig;
+                    showToast(`WebM export failed (${tplName}): ${err.message || 'Recording error.'}`, 'error');
+                };
+                recorder.onstop = () => {
+                    try {
+                        if (!chunks.length) throw new Error('Recorded video stream was empty');
+                        const blob = new Blob(chunks, { type: 'video/webm' });
+                        const url = URL.createObjectURL(blob);
+                        const a = document.createElement('a');
+                        a.href = url;
+                        a.download = `Jetpap_${tplId}.webm`;
+                        document.body.appendChild(a);
+                        a.click();
+                        setTimeout(() => {
+                            if (a.parentNode) document.body.removeChild(a);
+                            URL.revokeObjectURL(url);
+                        }, 4000);
+                        showToast('Seamless 600x600 WebM video downloaded!', 'success');
+                    } catch (err) {
+                        console.error(`[Jetpap Export Error] template=${tplId} format=WebM`, err);
+                        showToast(`WebM export failed (${tplName}): ${err && err.message ? err.message : 'Unable to save video.'}`, 'error');
+                    } finally {
+                        isPlaying = wasPlaying;
+                        btn.disabled = false;
+                        btn.innerHTML = orig;
+                    }
+                };
+
+                const durationMs = Math.round((3000 / (activeCfg.speed || 1)));
+                recorder.start();
+                setTimeout(() => { if (recorder.state === 'recording') recorder.stop(); }, durationMs);
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${tplId} format=WebM`, err);
                 isPlaying = wasPlaying;
                 btn.disabled = false;
                 btn.innerHTML = orig;
-                showToast('Seamless 600x600 WebM video downloaded!');
-            };
-
-            const durationMs = Math.round((3000 / (activeCfg.speed || 1)));
-            recorder.start();
-            setTimeout(() => { if (recorder.state === 'recording') recorder.stop(); }, durationMs);
+                showToast(`WebM export failed (${tplName}): ${err && err.message ? err.message : 'Unable to start recording.'}`, 'error');
+            }
         });
 
         document.getElementById('studio-close-btn').addEventListener('click', closeStudio);

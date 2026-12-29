@@ -165,6 +165,8 @@
            ========================================================= */
         .social-canvas {
             --accent: #db2777;
+            --accent-rgb: 219, 39, 119;
+            --accent-dark: #9d174d;
             --doc-font: 'Inter', sans-serif;
             --head-font: 'Outfit', sans-serif;
             width: 720px; height: 720px;
@@ -257,11 +259,11 @@
            ========================================================= */
         .social-canvas[class*="sx-"] .sm-h1, .social-canvas[class*="sx-"] .sm-h2 { font-family: var(--sx-head, var(--head-font)); }
 
-        /* 1. Carousel hook — midnight, glowing orbs, gradient headline */
-        .sx-carousel { --sx-head: 'Syne', sans-serif; background: radial-gradient(circle at 88% 6%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 42%), radial-gradient(circle at 0% 100%, rgba(99,102,241,0.35), transparent 45%), #0a0f1f !important; }
+        /* 1. Carousel hook — midnight, glowing orbs, crisp high-contrast headline */
+        .sx-carousel { --sx-head: 'Syne', sans-serif; background: radial-gradient(circle at 88% 6%, rgba(var(--accent-rgb), 0.55), transparent 42%), radial-gradient(circle at 0% 100%, rgba(99,102,241,0.35), transparent 45%), #0a0f1f !important; }
         .sx-carousel::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,0.09) 1.3px, transparent 1.3px); background-size: 26px 26px; z-index: 1; }
-        .sx-carousel .sm-h1 { font-size: 50px; line-height: 1.08; font-weight: 800; background: linear-gradient(180deg, #fff 30%, #fda4af 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        .sx-carousel .sm-pill { box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 60%, transparent); }
+        .sx-carousel .sm-h1 { font-size: 50px; line-height: 1.08; font-weight: 800; color: #ffffff; text-shadow: 0 6px 26px rgba(var(--accent-rgb), 0.42); }
+        .sx-carousel .sm-pill { box-shadow: 0 8px 24px rgba(var(--accent-rgb), 0.55); }
         .sx-carousel .sm-sub { border-left: 4px solid var(--accent); padding-left: 18px; }
 
         /* 2. Checklist — neo-brutalist sticker cards on graph paper */
@@ -284,9 +286,9 @@
         .sx-versus .sm-vs-box.good::after { top: -12px; right: 14px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; padding: 4px 10px; border-radius: 999px; }
         .sx-versus .sm-pill { background: #0f172a; }
 
-        /* 4. Flash sale — sunburst rays, outlined mega text */
-        .sx-sale { --sx-head: 'Anton', Impact, sans-serif; background: repeating-conic-gradient(from 0deg at 50% 46%, color-mix(in srgb, var(--accent) 100%, #fff 0%) 0 7.5deg, color-mix(in srgb, var(--accent) 82%, #000) 7.5deg 15deg) !important; }
-        .sx-sale::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255,255,255,0.28), transparent 55%); z-index: 1; }
+        /* 4. Flash sale — bold radial + diagonal stripe accent backdrop (html2canvas-safe) */
+        .sx-sale { --sx-head: 'Anton', Impact, sans-serif; background: radial-gradient(circle at 50% 46%, rgba(255,255,255,0.24), transparent 55%), repeating-linear-gradient(135deg, rgba(0,0,0,0.08) 0 18px, transparent 18px 36px), linear-gradient(145deg, var(--accent) 0%, var(--accent-dark) 100%) !important; }
+        .sx-sale::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255,255,255,0.22), transparent 55%); z-index: 1; }
         .sx-sale .sm-pill-light { background: #fde047; color: #0f172a; border: none; transform: rotate(-3deg); box-shadow: 0 6px 0 rgba(0,0,0,0.25); }
         .sx-sale [style*="132px"] { font-family: 'Anton', Impact, sans-serif !important; font-weight: 400 !important; font-size: 168px !important; color: #fff; text-shadow: 6px 7px 0 #0f172a; letter-spacing: 0 !important; }
         .sx-sale [style*="32px; font-weight:800"] { font-family: 'Anton', sans-serif !important; font-weight: 400 !important; background: #0f172a; display: inline-block; padding: 6px 20px; transform: rotate(-1.5deg); }
@@ -307,20 +309,20 @@
         .sx-webinar [style*="grid-template-columns:1fr 1fr"] > div { border: 2.5px solid #0f172a !important; box-shadow: 5px 5px 0 var(--accent); border-radius: 12px !important; }
 
         /* 7. Quote — giant watermark mark, serif italic */
-        .sx-quote { --sx-head: 'DM Serif Display', Georgia, serif; background: radial-gradient(circle at 100% 100%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 50%), #fbf6ea !important; }
+        .sx-quote { --sx-head: 'DM Serif Display', Georgia, serif; background: radial-gradient(circle at 100% 100%, rgba(var(--accent-rgb), 0.22), transparent 50%), #fbf6ea !important; }
         .sx-quote::before { content: '\201D'; position: absolute; right: 24px; bottom: -150px; font-family: 'DM Serif Display', serif; font-size: 640px; line-height: 1; color: var(--accent); opacity: 0.14; z-index: 1; }
-        .sx-quote::after { content: ''; position: absolute; inset: 20px; border: 1.5px solid color-mix(in srgb, var(--accent) 55%, transparent); z-index: 1; pointer-events: none; }
+        .sx-quote::after { content: ''; position: absolute; inset: 20px; border: 1.5px solid rgba(var(--accent-rgb), 0.55); z-index: 1; pointer-events: none; }
         .sx-quote [style*="font-size:44px"] { font-family: 'DM Serif Display', Georgia, serif !important; font-weight: 400 !important; font-style: italic; font-size: 45px !important; }
 
         /* 8. Testimonial — soft gradient, floating review card */
-        .sx-review { --sx-head: 'Space Grotesk', sans-serif; background: radial-gradient(circle at 0% 0%, color-mix(in srgb, var(--accent) 28%, #fff), transparent 55%), radial-gradient(circle at 100% 100%, #fde68a, transparent 50%), #f8fafc !important; }
+        .sx-review { --sx-head: 'Space Grotesk', sans-serif; background: radial-gradient(circle at 0% 0%, rgba(var(--accent-rgb), 0.28), transparent 55%), radial-gradient(circle at 100% 100%, #fde68a, transparent 50%), #f8fafc !important; }
         .sx-review [style*="border-left:6px"] { background: #fff !important; border: none !important; border-radius: 28px !important; box-shadow: 0 24px 50px rgba(15,23,42,0.16); position: relative; }
         .sx-review [style*="border-left:6px"]::before { content: '\201C'; position: absolute; top: -26px; left: 24px; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; font-family: 'DM Serif Display', serif; font-size: 52px; line-height: 70px; text-align: center; }
         .sx-review .sm-pill { background: #0f172a; }
 
         /* 9. Hiring — dark with diagonal accent beam */
         .sx-hiring { --sx-head: 'Bebas Neue', Impact, sans-serif; background: #070b17 !important; }
-        .sx-hiring::before { content: ''; position: absolute; width: 520px; height: 900px; right: -140px; top: -80px; background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 30%, #000)); transform: rotate(24deg); opacity: 0.9; z-index: 1; }
+        .sx-hiring::before { content: ''; position: absolute; width: 520px; height: 900px; right: -140px; top: -80px; background: linear-gradient(180deg, var(--accent), var(--accent-dark)); transform: rotate(24deg); opacity: 0.9; z-index: 1; }
         .sx-hiring::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #070b17 38%, transparent 85%); z-index: 1; }
         .sx-hiring .sm-h1 { font-size: 112px; font-weight: 400; letter-spacing: 0.01em; line-height: 0.95; text-transform: uppercase; max-width: 470px; }
         .sx-hiring .sm-pill { background: #fff; color: #0f172a; }
@@ -368,11 +370,15 @@
 
         .toast {
             position: fixed; top: 64px; right: 20px; z-index: 10050;
-            background: #0f172a; color: #ffffff; padding: 0.55rem 1rem; border-radius: 10px;
+            background: #0f172a; color: #ffffff; padding: 0.65rem 1.05rem; border-radius: 10px;
             font-size: 0.82rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
-            display: none; align-items: center; gap: 0.45rem;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            display: none; align-items: center; gap: 0.5rem; max-width: 420px;
         }
         .toast.show { display: flex; }
+        .toast.error {
+            background: #991b1b; border-color: #ef4444; color: #ffffff;
+        }
 
         footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
         footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
@@ -459,7 +465,7 @@
         </div>
     </div>
 
-    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"><i id="toast-icon" class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
 
     <footer>
         &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
@@ -779,6 +785,7 @@
         const studioFontSelect = document.getElementById('studio-font-select');
         const swatches = document.querySelectorAll('#swatch-row .swatch');
         const toastEl = document.getElementById('toast');
+        const toastIcon = document.getElementById('toast-icon');
         const toastMsg = document.getElementById('toast-msg');
 
         let activeFilter = 'all';
@@ -787,11 +794,26 @@
         let activeFont = 'auto';
         let toastTimer = null;
 
-        function showToast(msg) {
+        function showToast(msg, type = 'success') {
+            const isError = type === 'error';
+            toastEl.classList.toggle('error', isError);
+            toastEl.setAttribute('role', isError ? 'alert' : 'status');
+            if (toastIcon) {
+                toastIcon.className = isError ? 'fa-solid fa-circle-exclamation' : 'fa-solid fa-circle-check';
+                toastIcon.style.color = isError ? '#fecaca' : '#34d399';
+            }
             toastMsg.textContent = msg;
             toastEl.classList.add('show');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), isError ? 5000 : 2800);
+        }
+
+        function parseHexRgb(hex) {
+            const clean = String(hex || '#db2777').replace('#', '').trim();
+            const full = clean.length === 3 ? clean.split('').map(c => c + c).join('') : clean;
+            const num = parseInt(full, 16);
+            if (Number.isNaN(num)) return { r: 219, g: 39, b: 119 };
+            return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
         }
 
         function getSavedState(id) {
@@ -816,7 +838,13 @@
 
         function applyStyleToSheet(sheet, color, fontKey) {
             if (!sheet) return;
+            const rgb = parseHexRgb(color);
+            const darkR = Math.round(rgb.r * 0.62);
+            const darkG = Math.round(rgb.g * 0.62);
+            const darkB = Math.round(rgb.b * 0.62);
             sheet.style.setProperty('--accent', color);
+            sheet.style.setProperty('--accent-rgb', `${rgb.r}, ${rgb.g}, ${rgb.b}`);
+            sheet.style.setProperty('--accent-dark', `rgb(${darkR}, ${darkG}, ${darkB})`);
             const fp = FONT_PRESETS[fontKey];
             if (!fp) { sheet.style.removeProperty('--doc-font'); sheet.style.removeProperty('--head-font'); return; }
             sheet.style.setProperty('--doc-font', fp.body);
@@ -948,18 +976,34 @@
         });
 
         document.getElementById('studio-pdf-btn').addEventListener('click', () => {
-            saveCurrentState();
-            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-            const prevTitle = document.title;
-            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
-            window.print();
-            setTimeout(() => { document.title = prevTitle; }, 500);
+            const tplId = activeTpl ? activeTpl.id : 'social';
+            try {
+                saveCurrentState();
+                if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+                const prevTitle = document.title;
+                if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+                window.print();
+                setTimeout(() => { document.title = prevTitle; }, 500);
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${tplId} format=PDF`, err);
+                showToast(`PDF export failed (${activeTpl ? activeTpl.name : 'Social'}): ${err && err.message ? err.message : 'Unable to open print dialog.'}`, 'error');
+            }
         });
 
         document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const tplId = activeTpl ? activeTpl.id : 'social';
+            const tplName = activeTpl ? activeTpl.name : 'Social Post';
             const sheet = studioPaperHost.querySelector('.social-canvas');
-            if (!sheet || typeof window.html2canvas !== 'function') {
-                showToast('PNG renderer is loading, please try again in a second.');
+            if (!sheet) {
+                const err = new Error('Canvas element not found');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): canvas not ready.`, 'error');
+                return;
+            }
+            if (typeof window.html2canvas !== 'function') {
+                const err = new Error('html2canvas renderer unavailable');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): renderer not loaded yet. Please retry or use Save PDF.`, 'error');
                 return;
             }
             const btn = document.getElementById('studio-png-btn');
@@ -967,23 +1011,51 @@
             btn.disabled = true;
             btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
             if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTransform = studioPaperHost.style.transform;
             try {
-                const prevTransform = studioPaperHost.style.transform;
+                saveCurrentState();
+                if (document.fonts && document.fonts.ready) {
+                    await document.fonts.ready;
+                }
                 studioPaperHost.style.transform = 'none';
-                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: null });
-                studioPaperHost.style.transform = prevTransform;
-                const url = canvas.toDataURL('image/png');
+                const canvas = await window.html2canvas(sheet, {
+                    scale: 2,
+                    width: 720,
+                    height: 720,
+                    useCORS: true,
+                    backgroundColor: '#ffffff',
+                    logging: false
+                });
+                if (!canvas || canvas.width <= 0 || canvas.height <= 0) {
+                    throw new Error('Rendered PNG canvas was empty');
+                }
+                const blob = await new Promise((resolve, reject) => {
+                    try {
+                        canvas.toBlob(b => b ? resolve(b) : reject(new Error('Canvas PNG encoding returned null')), 'image/png');
+                    } catch (blobErr) {
+                        reject(blobErr);
+                    }
+                });
+                const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'social'}_1440x1440.png`;
+                a.download = `Jetpap_${tplId}_${canvas.width}x${canvas.height}.png`;
                 document.body.appendChild(a);
                 a.click();
-                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
-                showToast('1440x1440 PNG downloaded!');
+                setTimeout(() => {
+                    if (a.parentNode) document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 5000);
+                showToast(`${canvas.width}x${canvas.height} PNG downloaded!`, 'success');
             } catch (err) {
-                console.error(err);
-                showToast('PNG export failed — try Save PDF instead.');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected renderer error.'} Try Save PDF instead.`, 'error');
             } finally {
+                studioPaperHost.style.transform = prevTransform;
+                // Clean up any leaked html2canvas iframe clones if rendering threw mid-way
+                document.querySelectorAll('iframe.html2canvas-container').forEach(node => {
+                    if (node.parentNode) node.parentNode.removeChild(node);
+                });
                 btn.disabled = false;
                 btn.innerHTML = origHtml;
             }

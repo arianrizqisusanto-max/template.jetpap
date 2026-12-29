@@ -144,6 +144,7 @@
 
         .toast { position: fixed; top: 64px; right: 20px; z-index: 10050; background: #0f172a; color: #ffffff; padding: 0.55rem 1rem; border-radius: 10px; font-size: 0.82rem; font-weight: 600; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28); display: none; align-items: center; gap: 0.45rem; }
         .toast.show { display: flex; }
+        .toast.error { background: #991b1b; border-color: #ef4444; color: #ffffff; }
         footer { background: #0f172a; color: #94a3b8; padding: 0.9rem 1.5rem; text-align: center; font-size: 0.8rem; }
         footer a { color: #f8fafc; text-decoration: none; font-weight: 600; }
         footer a:hover { text-decoration: underline; }
@@ -236,7 +237,7 @@
         </div>
     </div>
 
-    <div id="toast" class="toast"><i class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"><i id="toast-icon" class="fa-solid fa-circle-check" style="color:#34d399;"></i><span id="toast-msg">Done</span></div>
 
     <footer>
         &copy; 2026 <a href="https://jetpap.com">Jetpap.com</a> &bull; <a href="/">template.jetpap.com</a>
@@ -661,11 +662,19 @@
         let activeFont = 'bold';
         let toastTimer = null;
 
-        function showToast(msg) {
+        function showToast(msg, type = 'success') {
+            const isError = type === 'error';
+            const toastIcon = document.getElementById('toast-icon');
+            toastEl.classList.toggle('error', isError);
+            toastEl.setAttribute('role', isError ? 'alert' : 'status');
+            if (toastIcon) {
+                toastIcon.className = isError ? 'fa-solid fa-circle-exclamation' : 'fa-solid fa-circle-check';
+                toastIcon.style.color = isError ? '#fecaca' : '#34d399';
+            }
             toastMsg.textContent = msg;
             toastEl.classList.add('show');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+            toastTimer = setTimeout(() => toastEl.classList.remove('show'), isError ? 5000 : 2800);
         }
         function getSavedState(id) {
             try { const raw = localStorage.getItem(STORAGE_PREFIX + id); return raw ? JSON.parse(raw) : null; } catch (_) { return null; }
@@ -782,35 +791,61 @@
             navigator.clipboard.writeText(sheet.innerText.replace(/\n{3,}/g, '\n\n').trim()).then(() => showToast('Flyer text copied!')).catch(() => showToast('Unable to copy automatically.'));
         });
         document.getElementById('studio-pdf-btn').addEventListener('click', () => {
-            saveCurrentState();
-            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-            const prevTitle = document.title;
-            if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
-            window.print();
-            setTimeout(() => { document.title = prevTitle; }, 500);
+            const tplId = activeTpl ? activeTpl.id : 'flyer';
+            const tplName = activeTpl ? activeTpl.name : 'Flyer';
+            try {
+                saveCurrentState();
+                if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+                const prevTitle = document.title;
+                if (activeTpl) document.title = `${activeTpl.name} - Jetpap Templates`;
+                window.print();
+                setTimeout(() => { document.title = prevTitle; }, 500);
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${tplId} format=PDF`, err);
+                showToast(`PDF export failed (${tplName}): ${err && err.message ? err.message : 'Unable to open print dialog.'}`, 'error');
+            }
         });
         document.getElementById('studio-png-btn').addEventListener('click', async () => {
+            const tplId = activeTpl ? activeTpl.id : 'flyer';
+            const tplName = activeTpl ? activeTpl.name : 'Flyer';
             const sheet = studioPaperHost.querySelector('.a4-sheet');
-            if (!sheet || typeof window.html2canvas !== 'function') { showToast('PNG renderer is loading, try again in a second.'); return; }
+            if (!sheet || typeof window.html2canvas !== 'function') {
+                const err = new Error(!sheet ? 'Sheet not found' : 'html2canvas renderer unavailable');
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): renderer not ready. Please retry or use Save PDF.`, 'error');
+                return;
+            }
             const btn = document.getElementById('studio-png-btn');
             const origHtml = btn.innerHTML;
             btn.disabled = true;
             btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Exporting...';
             if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            const prevTransform = studioPaperHost.style.transform;
             try {
-                const prevTransform = studioPaperHost.style.transform;
+                if (document.fonts && document.fonts.ready) await document.fonts.ready;
                 studioPaperHost.style.transform = 'none';
-                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
-                studioPaperHost.style.transform = prevTransform;
+                const canvas = await window.html2canvas(sheet, { scale: 2, useCORS: true, backgroundColor: '#ffffff', logging: false });
+                if (!canvas || canvas.width <= 0 || canvas.height <= 0) throw new Error('Rendered PNG canvas was empty');
+                const blob = await new Promise((resolve, reject) => {
+                    try { canvas.toBlob(b => b ? resolve(b) : reject(new Error('Canvas PNG encoding returned null')), 'image/png'); }
+                    catch (e) { reject(e); }
+                });
+                const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
-                a.href = canvas.toDataURL('image/png');
-                a.download = `Jetpap_${activeTpl ? activeTpl.id : 'flyer'}.png`;
+                a.href = url;
+                a.download = `Jetpap_${tplId}.png`;
                 document.body.appendChild(a);
                 a.click();
-                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); }, 3000);
-                showToast('High-res PNG downloaded!');
-            } catch (err) { console.error(err); showToast('PNG export failed — use Save PDF instead.'); }
-            finally { btn.disabled = false; btn.innerHTML = origHtml; }
+                setTimeout(() => { if (a.parentNode) document.body.removeChild(a); URL.revokeObjectURL(url); }, 5000);
+                showToast('High-res PNG downloaded!', 'success');
+            } catch (err) {
+                console.error(`[Jetpap Export Error] template=${tplId} format=PNG`, err);
+                showToast(`PNG export failed (${tplName}): ${err && err.message ? err.message : 'Unexpected renderer error.'} Use Save PDF instead.`, 'error');
+            } finally {
+                studioPaperHost.style.transform = prevTransform;
+                document.querySelectorAll('iframe.html2canvas-container').forEach(n => { if (n.parentNode) n.parentNode.removeChild(n); });
+                btn.disabled = false; btn.innerHTML = origHtml;
+            }
         });
         document.getElementById('studio-close-btn').addEventListener('click', closeStudio);
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && studioOverlay.classList.contains('active')) closeStudio(); });
